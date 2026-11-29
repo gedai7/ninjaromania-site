@@ -18,7 +18,7 @@
       const b = e.target.closest('button'); if (!b) return;
       bar.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b));
       const f = b.dataset.f;
-      document.querySelectorAll('.ev-card').forEach((c) => (c.hidden = f && !c.classList.contains(f) && !(f === 't-international' && c.classList.contains('t-international-ocr'))));
+      document.querySelectorAll('.ev-card').forEach((c) => (c.hidden = f && !c.classList.contains(f)));
       document.querySelectorAll('section.year').forEach((s) => (s.hidden = ![...s.querySelectorAll('.ev-card')].some((c) => !c.hidden)));
     });
   });

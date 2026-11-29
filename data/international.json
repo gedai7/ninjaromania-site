@@ -1,16 +1,346 @@
 [
  {
+  "id": "2022-valdifiemme-ocr-ec",
+  "date": "2022-06-09",
+  "name": "Campionatul European OCR 2022",
+  "location": "Lago di Tesero, Val di Fiemme (IT)",
+  "type": "ocr",
+  "level": "European",
+  "results": [
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "100m",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2022-06-12",
+  "url": "https://worldobstacle.org/blog/ocrec-2022"
+ },
+ {
+  "id": "2023-swiecie-nwc",
+  "date": "2023-05-20",
+  "name": "Ninja World Cup Europe 2023",
+  "location": "Świecie (PL)",
+  "type": "ninja",
+  "level": "Mondial (etapă)",
+  "results": [
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2023-05-21",
+  "url": "https://worldobstacle.org/?p=6614"
+ },
+ {
+  "id": "2024-plock-jungle-ec",
+  "date": "2024-03-16",
+  "name": "Jungle Ninja European Championship 2024",
+  "location": "Płock (PL)",
+  "type": "ninja",
+  "level": "European",
+  "results": [
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2024-03-18"
+ },
+ {
+  "id": "2024-zarnesti-challenge",
+  "date": "2024-07-05",
+  "name": "Zărnești Challenge 2024",
+  "location": "Zărnești (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "10 / 21 km",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2024-anaheim-unaa-finals",
+  "date": "2024-07-24",
+  "name": "UNAA World Series Finals – Season 9",
+  "location": "Anaheim (US)",
+  "type": "ninja",
+  "level": "Mondial",
+  "results": [
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2024-07-28",
+  "url": "https://www.ultimateninja.net/about/unaa-finals"
+ },
+ {
+  "id": "2024-tohani-dac-warrior",
+  "date": "2024-08-31",
+  "name": "Dac Warrior 2024",
+  "location": "Tohani (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "21 km – grupă vârstă",
+    "sex": "M",
+    "place": 3
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "5 km – grupă vârstă",
+    "sex": "F",
+    "place": 1
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2024-montagnana-fera-tenaci",
+  "date": "2024-09-15",
+  "name": "Fera Tenaci – OCR 100 m 2024",
+  "location": "Montagnana (IT)",
+  "type": "ocr",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "budurusi-nadia",
+    "div": "100m – grupă vârstă",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "100m – grupă vârstă",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "100m – grupă vârstă",
+    "sex": "M",
+    "place": 3
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "100m",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_approx": true
+ },
+ {
+  "id": "2024-miercureaciuc-spartan",
+  "date": "2024-09-21",
+  "name": "Spartan Race Miercurea Ciuc 2024",
+  "location": "Miercurea Ciuc (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "10 km – grupă vârstă",
+    "sex": "M",
+    "place": 12
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "5 km – grupă vârstă",
+    "sex": "F",
+    "place": 1
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2024-herculane-hercutlon",
+  "date": "2024-09-28",
+  "name": "Hercutlon 2024",
+  "location": "Băile Herculane (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2024-hvar-spartan",
+  "date": "2024-10-10",
+  "name": "Spartan 100 m & Sprint World Championship 2024",
+  "location": "Hvar (HR)",
+  "type": "ocr",
+  "level": "Mondial",
+  "results": [
+   {
+    "athlete": "manciu-alexandru",
+    "div": "10 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-eusebio-george",
+    "div": "10 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "10 km",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "100 M",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "100 M",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "100 M",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "100 M",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "madalin-colezea",
+    "div": "21 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "21 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "21 km",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "5K",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "5K",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "5K",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "5K",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2024-10-13",
+  "url": "https://race.spartan.com/en/races/hvar"
+ },
+ {
+  "id": "2024-sovata-spartan",
+  "date": "2024-11-09",
+  "name": "Spartan Race Sovata 2024",
+  "location": "Sovata (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "21 km – grupă vârstă",
+    "sex": "M",
+    "place": 10
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "5 km – grupă vârstă",
+    "sex": "M",
+    "place": 12
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
   "id": "2025-caen-enc2",
   "date": "2025-01-18",
   "name": "European Ninja Challenge 2",
-  "location": "Caen, Franța",
+  "location": "Caen (FR) – District 14",
   "type": "ninja",
+  "level": "European (open)",
   "results": [
+   {
+    "athlete": "manciu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
    {
     "athlete": "budurusi-nadia",
     "div": "Master F",
     "sex": "F",
     "place": 2
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "grupă vârstă",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "dovleacu-florin",
+    "div": "Master M",
+    "sex": "M",
+    "place": 3
    },
    {
     "athlete": "ana-maria-vladescu",
@@ -19,25 +349,19 @@
     "place": 3
    },
    {
-    "athlete": "macari-constantin",
-    "div": "Master M",
-    "sex": "M",
-    "place": 2
-   },
-   {
-    "athlete": "florin-dovleac",
-    "div": "Master M",
-    "sex": "M",
-    "place": 3
-   },
-   {
     "athlete": "dumitru-alexandra",
-    "div": "",
+    "div": "grupă vârstă",
     "sex": "F",
-    "place": null
+    "place": 5
    },
    {
-    "athlete": "vasilescu-dragos-gabriel",
+    "athlete": "matache-cristinel-nicusor",
+    "div": "Elite",
+    "sex": "M",
+    "place": 32
+   },
+   {
+    "athlete": "tudor-eusebio-george",
     "div": "",
     "sex": "M",
     "place": null
@@ -49,38 +373,866 @@
     "place": null
    },
    {
-    "athlete": "alex-manciu",
+    "athlete": "tudor-stefan-dacian",
     "div": "",
     "sex": "M",
     "place": null
    },
    {
-    "athlete": "cristi-matache",
-    "div": "Elite",
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "",
     "sex": "M",
-    "place": 32
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2025-livorno-nc8",
+  "date": "2025-02-16",
+  "name": "Ninja Challenge 8",
+  "location": "Livorno (IT) – Ninja Cave",
+  "type": "ninja",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "budurusi-nadia",
+    "div": "grupă vârstă",
+    "sex": "F",
+    "place": 1
+   },
+   {
+    "athlete": "dovleacu-florin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
    },
    {
     "athlete": "tudor-stefan-dacian",
     "div": "",
     "sex": "M",
     "place": null
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "",
+    "sex": "F",
+    "place": null
    }
   ],
-  "source": "Google Keep – comunicate Ninja Sport România"
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2025-wnag",
+  "date": "2025-03-01",
+  "name": "World Ninja Athlete Games 2025 (Season 10)",
+  "location": "București (RO) – sală gazdă",
+  "type": "ninja",
+  "level": "Mondial",
+  "results": [
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "mondial",
+    "sex": "M",
+    "place": 3
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "mondial",
+    "sex": "M",
+    "place": 5
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "",
+    "sex": "F",
+    "place": 10
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Intermediate",
+    "sex": "M",
+    "place": 20
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dovleacu-florin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-03-09",
+  "url": "https://www.ultimateninja.net/world-ninja-athlete-games"
+ },
+ {
+  "id": "2025-tarquinia-etruscan-1",
+  "date": "2025-03-15",
+  "name": "Etruscan Race 1",
+  "location": "Tarquinia (IT)",
+  "type": "ocr",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "100m - supersprint",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "100m - supersprint",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "400m - sprint",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "400m - sprint",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Short (3k) – grupă vârstă",
+    "sex": "M",
+    "place": 12
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "Short (3k)",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-03-16"
+ },
+ {
+  "id": "2025-plock-jungle",
+  "date": "2025-04-06",
+  "name": "Jungle Ninja 2025",
+  "location": "Płock (PL)",
+  "type": "ninja",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "grupă vârstă",
+    "sex": "F",
+    "place": 5
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "grupă vârstă",
+    "sex": "M",
+    "place": 15
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dovleacu-florin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "tudor-eusebio-george",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_approx": true
+ },
+ {
+  "id": "2025-malta-ocr100",
+  "date": "2025-04-26",
+  "name": "Malta OCR 100",
+  "location": "Malta",
+  "type": "ocr",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "dovleacu-florin",
+    "div": "100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "100m",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2025-tohani-dac-warrior",
+  "date": "2025-05-10",
+  "name": "Dac Warrior 2025",
+  "location": "Tohani (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "dovleacu-florin",
+    "div": "10 km – grupă vârstă",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "21 km – grupă vârstă",
+    "sex": "M",
+    "place": 9
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "6 km – grupă vârstă",
+    "sex": "F",
+    "place": 1
+   },
+   {
+    "athlete": "cristea-iarina",
+    "div": "6 km – grupă vârstă",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "6 km – Open",
+    "sex": "F",
+    "place": 2
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2025-tarquinia-etruscan-2",
+  "date": "2025-05-10",
+  "name": "Etruscan Race 2",
+  "location": "Tarquinia (IT)",
+  "type": "ocr",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "budurusi-nadia",
+    "div": "100m - supersprint",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "100m - supersprint",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "400m - sprint",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "400m - sprint",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-05-11"
+ },
+ {
+  "id": "2025-cluj-heroes",
+  "date": "2025-05-25",
+  "name": "Heroes Challenge 2025",
+  "location": "Cluj (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "12km – grupă vârstă",
+    "sex": "M",
+    "place": 3
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "400m – grupă vârstă",
+    "sex": "F",
+    "place": 1
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "400m – grupă vârstă",
+    "sex": "M",
+    "place": 1
+   },
+   {
+    "athlete": "dovleacu-florin",
+    "div": "400m – grupă vârstă",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "400m – grupă vârstă",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "400m – grupă vârstă",
+    "sex": "M",
+    "place": 3
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-05-26"
+ },
+ {
+  "id": "2025-cheile-gradistei-spartan",
+  "date": "2025-06-21",
+  "name": "Spartan Race Cheile Grădiștei 2025",
+  "location": "Cheile Grădiștei (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "11km – grupă vârstă",
+    "sex": "M",
+    "place": 7
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "21km – Elite",
+    "sex": "M",
+    "place": 12
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "5km – grupă vârstă",
+    "sex": "F",
+    "place": 1
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "5km – grupă vârstă",
+    "sex": "F",
+    "place": 3
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "5km – grupă vârstă",
+    "sex": "M",
+    "place": 11
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "5km",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2025-jamor-ocr-ec",
+  "date": "2025-06-25",
+  "name": "Campionatul European OCR 2025",
+  "location": "Jamor, Lisabona (PT)",
+  "type": "ocr",
+  "level": "European",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "OCR 100m – grupă vârstă",
+    "sex": "M",
+    "place": 21
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "OCR 100m",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "OCR 100m",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "OCR 100m",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "OCR 100m",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "OCR 100m",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "tudor-eusebio-george",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Short Course 3km+ – grupă vârstă",
+    "sex": "M",
+    "place": 61
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "Standard – Standard 5 km – grupa de vârstă",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "Standard – Standard 5 km – grupa de vârstă",
+    "sex": "F",
+    "place": 3
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Standard Course 15km+ – grupă vârstă",
+    "sex": "M",
+    "place": 71
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-06-29"
+ },
+ {
+  "id": "2025-zarnesti-challenge",
+  "date": "2025-07-05",
+  "name": "Zărnești Challenge 2025",
+  "location": "Zărnești (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "16 km – Elite",
+    "sex": "M",
+    "place": 3
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2025-gothenburg-ocr-wc",
+  "date": "2025-09-11",
+  "name": "Campionatul Mondial OCR 2025",
+  "location": "Göteborg (SE)",
+  "type": "ocr",
+  "level": "Mondial",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "OCR 100m – grupă vârstă",
+    "sex": "M",
+    "place": 46
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Short Course 3km+",
+    "sex": "M",
+    "place": null,
+    "status": "DNC"
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Standard Course 12km+ – grupă vârstă",
+    "sex": "M",
+    "place": 65
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-09-14",
+  "url": "https://worldobstacle.org/2025-ocrwch"
+ },
+ {
+  "id": "2025-hvar-spartan",
+  "date": "2025-10-09",
+  "name": "Spartan 100 m & Sprint World Championship 2025",
+  "location": "Hvar (HR)",
+  "type": "ocr",
+  "level": "Mondial",
+  "results": [
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "10 km",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "10 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-eusebio-george",
+    "div": "10 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "100 M",
+    "sex": "F",
+    "place": 44
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "100 M",
+    "sex": "M",
+    "place": 60
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "100 M",
+    "sex": "M",
+    "place": 65
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "100 M",
+    "sex": "M",
+    "place": 76
+   },
+   {
+    "athlete": "madalin-colezea",
+    "div": "100 M",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "100 M",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "100 M",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "100 M",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "21 km – grupă vârstă",
+    "sex": "M",
+    "place": 7
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "21 km – grupă vârstă",
+    "sex": "F",
+    "place": 11
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "5K – grupă vârstă",
+    "sex": "F",
+    "place": 9
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "5K – grupă vârstă",
+    "sex": "M",
+    "place": 11
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "5K – grupă vârstă",
+    "sex": "M",
+    "place": 13
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "5K – grupă vârstă",
+    "sex": "M",
+    "place": 26
+   },
+   {
+    "athlete": "madalin-colezea",
+    "div": "5K",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "5K",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "5K",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "5K",
+    "sex": "F",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-10-12",
+  "url": "https://race.spartan.com/en/race/detail/8768"
+ },
+ {
+  "id": "2025-sovata-spartan",
+  "date": "2025-11-08",
+  "name": "Spartan Race Sovata 2025",
+  "location": "Sovata (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "11km – Elite",
+    "sex": "M",
+    "place": 13
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "5km – grupă vârstă",
+    "sex": "M",
+    "place": 9
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "5km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "5km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "5km",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_approx": true
  },
  {
   "id": "2025-krakow-nec",
-  "date": "2025-11-16",
+  "date": "2025-11-14",
   "name": "Ninja European Championship 2025",
-  "location": "Cracovia, Polonia",
+  "location": "Cracovia (PL) – Hala 100-lecia Cracovia",
   "type": "ninja",
+  "level": "European",
   "results": [
+   {
+    "athlete": "lucas-dragnea",
+    "div": "Youth 10–11",
+    "sex": "M",
+    "place": 27
+   },
    {
     "athlete": "dumitru-alexandra",
     "div": "Women 35–39",
     "sex": "F",
     "place": 2
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "Men 45–49",
+    "sex": "M",
+    "place": 4
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "grupă vârstă 35-39",
+    "sex": "M",
+    "place": 4
    },
    {
     "athlete": "budurusi-nadia",
@@ -89,34 +1241,10 @@
     "place": 5
    },
    {
-    "athlete": "limbovici-florin",
-    "div": "Men 45–49",
-    "sex": "M",
-    "place": 4
-   },
-   {
-    "athlete": "cristi-matache",
+    "athlete": "matache-cristinel-nicusor",
     "div": "Men 45–49",
     "sex": "M",
     "place": 5
-   },
-   {
-    "athlete": "macari-constantin",
-    "div": "Men 35–39",
-    "sex": "M",
-    "place": 4
-   },
-   {
-    "athlete": "stefan-ciprian-popescu",
-    "div": "Men 25–29",
-    "sex": "M",
-    "place": 7
-   },
-   {
-    "athlete": "tudor-stefan-dacian",
-    "div": "Men 18–24",
-    "sex": "M",
-    "place": 12
    },
    {
     "athlete": "elena-spataru",
@@ -125,22 +1253,22 @@
     "place": 6
    },
    {
+    "athlete": "stefan-ciprian-popescu",
+    "div": "Men 25–29",
+    "sex": "M",
+    "place": 7
+   },
+   {
     "athlete": "spataru-andreea",
     "div": "Junior 16–17",
     "sex": "F",
     "place": 9
    },
    {
-    "athlete": "tudor-radu-alexandru",
-    "div": "Junior 16–17",
+    "athlete": "tudor-stefan-dacian",
+    "div": "Men 18–24",
     "sex": "M",
-    "place": 19
-   },
-   {
-    "athlete": "dumitru-luca",
-    "div": "Junior 16–17",
-    "sex": "M",
-    "place": 24
+    "place": 12
    },
    {
     "athlete": "duica-ana",
@@ -149,10 +1277,10 @@
     "place": 16
    },
    {
-    "athlete": "vasilescu-dragos-gabriel",
-    "div": "Youth 14–15",
+    "athlete": "tudor-radu-alexandru",
+    "div": "Junior 16–17",
     "sex": "M",
-    "place": 27
+    "place": 19
    },
    {
     "athlete": "dumitru-eduard",
@@ -161,54 +1289,68 @@
     "place": 24
    },
    {
-    "athlete": "lucas-dragnea",
-    "div": "Youth 10–11",
+    "athlete": "dumitru-luca",
+    "div": "Junior 16–17",
+    "sex": "M",
+    "place": 24
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "Youth 14–15",
     "sex": "M",
     "place": 27
+   },
+   {
+    "athlete": "tudor-eusebio-george",
+    "div": "",
+    "sex": "M",
+    "place": null
    }
   ],
-  "source": "Google Keep – comunicate Ninja Sport România"
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2025-11-16"
  },
  {
   "id": "2026-caen-gnc",
   "date": "2026-01-17",
-  "name": "Global Ninja Challenge",
-  "location": "Caen, Franța",
+  "name": "Global Ninja Challenge 2026",
+  "location": "Caen (FR) – District 14",
   "type": "ninja",
+  "level": "Internațional",
   "results": [
    {
     "athlete": "budurusi-nadia",
-    "div": "Master F (40+)",
+    "div": "Masters F",
     "sex": "F",
     "place": 1
    },
    {
     "athlete": "duica-ana",
-    "div": "Teens F (12–15)",
+    "div": "Teens F",
     "sex": "F",
     "place": 2
    },
    {
     "athlete": "dumitru-alexandra",
-    "div": "Adults F (16–39)",
+    "div": "Adult F",
     "sex": "F",
     "place": 2
    },
    {
-    "athlete": "tudor-radu-alexandru",
-    "div": "Adults M (16–39)",
-    "sex": "M",
-    "place": 2
-   },
-   {
     "athlete": "limbovici-florin",
-    "div": "Master M (40+)",
+    "div": "Masters M",
     "sex": "M",
     "place": 2
    },
    {
-    "athlete": "cristi-matache",
-    "div": "Master M (40+)",
+    "athlete": "tudor-radu-alexandru",
+    "div": "Adult M",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "Masters M",
     "sex": "M",
     "place": 3
    },
@@ -217,117 +1359,415 @@
     "div": "Adults M (16–39)",
     "sex": "M",
     "place": 8
+   },
+   {
+    "athlete": "tudor-eusebio-george",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "",
+    "sex": "M",
+    "place": null
    }
   ],
-  "source": "Google Keep – comunicate Ninja Sport România"
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
  },
  {
-  "id": "2025-jamor-ocr-ec",
-  "date": "2025-06-25",
-  "name": "Campionatul European OCR 2025",
-  "location": "Jamor (Lisabona), Portugalia",
-  "type": "ocr",
+  "id": "2026-wnag",
+  "date": "2026-02-28",
+  "name": "World Ninja Athlete Games 2026 (Season 11)",
+  "location": "București (RO) – Global Ninja Challenge UNAA",
+  "type": "ninja",
+  "level": "Mondial",
   "results": [
    {
-    "athlete": "elena-spataru",
-    "div": "Standard 5 km – grupa de vârstă",
+    "athlete": "budurusi-nadia",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "cismas-andrei-cristian",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "lucas-dragnea",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "matache-sofia-maria",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "mihai-v",
+    "div": "",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2026-03-08",
+  "url": "https://www.ultimateninja.net/wnag"
+ },
+ {
+  "id": "2026-plock-jungle",
+  "date": "2026-05-09",
+  "name": "Jungle Ninja Championship 2026",
+  "location": "Płock (PL)",
+  "type": "ninja",
+  "level": "Internațional",
+  "results": [
+   {
+    "athlete": "duica-ana",
+    "div": "",
     "sex": "F",
     "place": 2
    },
    {
-    "athlete": "spataru-andreea",
-    "div": "Standard 5 km – grupa de vârstă",
-    "sex": "F",
-    "place": 3
-   }
-  ],
-  "source": "Google Keep – comunicate Ninja Sport România"
- },
- {
-  "date_approx": true,
-  "id": "2026-mantova-ocr-400",
-  "date": "2026-06-01",
-  "name": "Campionatul European OCR 400 m",
-  "location": "Mantova, Italia",
-  "type": "ocr",
-  "results": [
+    "athlete": "limbovici-florin",
+    "div": "",
+    "sex": "M",
+    "place": 2
+   },
    {
-    "athlete": "tudor-stefan-dacian",
-    "div": "400 m – grupa de vârstă",
+    "athlete": "tudor-eusebio-george",
+    "div": "",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "",
     "sex": "M",
     "place": 3
-   }
-  ],
-  "source": "Google Keep – comunicate Ninja Sport România"
- },
- {
-  "id": "2025-hvar-spartan",
-  "date": "2025-10-11",
-  "name": "Campionatul Mondial Spartan 100 m & Sprint",
-  "location": "Hvar, Croația",
-  "type": "ocr",
-  "results": [
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "lucas-dragnea",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "iannone-eddie",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "iannone-nathan",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "iannone-siria",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "matache-diana-elena",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "matache-sofia-maria",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "stefan-ciprian-popescu",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
    {
     "athlete": "tudor-radu-alexandru",
-    "div": "100 m",
+    "div": "",
     "sex": "M",
-    "place": 60
+    "place": null
    },
    {
     "athlete": "tudor-stefan-dacian",
-    "div": "100 m",
+    "div": "",
     "sex": "M",
-    "place": 65
+    "place": null
    },
    {
-    "athlete": "alex-manciu",
-    "div": "100 m",
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "",
     "sex": "M",
-    "place": 76
-   },
+    "place": null
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2026-05-10",
+  "date_approx": true
+ },
+ {
+  "id": "2026-tohani-dac-warrior",
+  "date": "2026-05-23",
+  "name": "Dac Warrior 2026",
+  "location": "Tohani (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
    {
-    "athlete": "ana-maria-vladescu",
-    "div": "100 m",
-    "sex": "F",
-    "place": 44
-   },
-   {
-    "athlete": "alex-manciu",
-    "div": "Beast AG",
+    "athlete": "macari-constantin",
+    "div": "11 km – grupă vârstă 40-49",
     "sex": "M",
-    "place": 7
+    "place": 1
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2026-irun-ocr-ec",
+  "date": "2026-05-28",
+  "name": "Campionatul European OCR 2026",
+  "location": "Irun (ES)",
+  "type": "ocr",
+  "level": "European",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "OCR 100m – grupă vârstă 40-59",
+    "sex": "M",
+    "place": 17
    },
    {
-    "athlete": "ana-maria-vladescu",
-    "div": "Beast AG",
-    "sex": "F",
-    "place": 11
+    "athlete": "tudor-eusebio-george",
+    "div": "OCR 100m – 50+",
+    "sex": "M",
+    "place": null
    },
    {
-    "athlete": "ana-maria-vladescu",
-    "div": "Sprint AG",
-    "sex": "F",
+    "athlete": "tudor-radu-alexandru",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "OCR 100m",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Short Course 3km+ – 40-44",
+    "sex": "M",
+    "place": null,
+    "status": "DNF"
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Standard Course 12km+ – 40-44",
+    "sex": "M",
+    "place": null,
+    "status": "DNF"
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_end": "2026-05-31",
+  "url": "https://www.avaibooksports.com/inscripcion/ocr-ec-2026-ocr-100"
+ },
+ {
+  "id": "2026-cheile-gradistei-spartan",
+  "date": "2026-06-20",
+  "name": "Spartan Race Cheile Grădiștei 2026",
+  "location": "Cheile Grădiștei (RO)",
+  "type": "ocr",
+  "level": "Național",
+  "results": [
+   {
+    "athlete": "macari-constantin",
+    "div": "11km – grupă vârstă 40-44",
+    "sex": "M",
+    "place": 10
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "21km – grupă vârstă 40-44",
+    "sex": "M",
+    "place": 6
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "5km – grupă vârstă 40-44",
+    "sex": "M",
     "place": 9
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep"
+ },
+ {
+  "id": "2026-mantova-ocr-400",
+  "date": "2026-07-10",
+  "name": "Campionatul European OCR 400 m 2026",
+  "location": "Mantova (IT)",
+  "type": "ocr",
+  "level": "European",
+  "results": [
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "400m – grupă vârstă",
+    "sex": "M",
+    "place": 3
    },
    {
-    "athlete": "alex-manciu",
-    "div": "Sprint AG",
+    "athlete": "macari-constantin",
+    "div": "400m",
     "sex": "M",
-    "place": 26
+    "place": null
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "400m",
+    "sex": "M",
+    "place": null
    },
    {
     "athlete": "tudor-radu-alexandru",
-    "div": "Sprint AG",
+    "div": "400m",
     "sex": "M",
-    "place": 11
-   },
-   {
-    "athlete": "tudor-stefan-dacian",
-    "div": "Sprint AG",
-    "sex": "M",
-    "place": 13
+    "place": null
    }
   ],
-  "source": "Google Keep – comunicate Ninja Sport România"
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "date_approx": true
+ },
+ {
+  "id": "2026-plzen-nec",
+  "date": "2026-10-30",
+  "name": "Ninja European Championship 2026",
+  "location": "Plzeň (CZ)",
+  "type": "ninja",
+  "level": "European",
+  "results": [
+   {
+    "athlete": "limbovici-florin",
+    "div": "M45-49",
+    "sex": "M",
+    "place": 7,
+    "n": 20
+   },
+   {
+    "athlete": "stefan-ciprian-popescu",
+    "div": "M25-29",
+    "sex": "M",
+    "place": 8,
+    "n": 10
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "M45-49",
+    "sex": "M",
+    "place": 20,
+    "n": 20
+   },
+   {
+    "athlete": "tudorica-beatrix",
+    "div": "F12-13",
+    "sex": "F",
+    "place": 23,
+    "n": 35
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "F14-15",
+    "sex": "F",
+    "place": 24,
+    "n": 26
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "M16-17",
+    "sex": "M",
+    "place": 26,
+    "n": 35
+   },
+   {
+    "athlete": "lucas-dragnea",
+    "div": "M10-11",
+    "sex": "M",
+    "place": 33,
+    "n": 44
+   }
+  ],
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep, ninja-viewer",
+  "date_end": "2026-11-01",
+  "url": "https://ninja-viewer.pages.dev/?event=nec-2026"
  }
 ]

@@ -20,6 +20,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const L = (p) => (p.startsWith('/') ? BASE + p : p);
 const ver = (u) => { try { return L(u) + '?v=' + createHash('md5').update(fs.readFileSync('public' + u)).digest('hex').slice(0, 8); } catch { return L(u); } };
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const frange = (ev) => { if (!ev.date_end || ev.date_approx) return fdate(ev.date, ev.date_approx); const [y, m, z] = ev.date.split('-').map(Number), [y2, m2, z2] = ev.date_end.split('-').map(Number); return y === y2 && m === m2 ? `${z}–${z2} ${LUNI[m - 1]} ${y}` : `${fdate(ev.date)} – ${fdate(ev.date_end)}`; };
 const fdate = (d, approx) => { const [y, m, z] = d.split('-').map(Number); return approx ? `${LUNI[m - 1]} ${y}` : `${z} ${LUNI[m - 1]} ${y}`; };
 const ftime = (s) => { if (s == null) return '–'; const m = Math.floor(s / 60), r = s - m * 60; return `${m}:${r.toFixed(2).padStart(5, '0')}`; };
 const DIVS = Object.fromEntries(seasonsCfg.divisions.map((d) => [d.id, d.label]));
@@ -168,7 +169,7 @@ const page = (p, opts) => (pages[p] = layout({ ...opts, pathName: p }));
 const aLink = (id) => { const a = ath[id]; return a ? `<a href="/sportivi/${a.id}/">${esc(a.name)}</a>` : esc(id); };
 const cLink = (c) => `<a href="/competitii/${c.id}/">${esc(c.name)}</a>`;
 const medal = (p) => (p === 1 ? '<span class="m m1">1</span>' : p === 2 ? '<span class="m m2">2</span>' : p === 3 ? '<span class="m m3">3</span>' : p ?? '–');
-const typeLabel = { etapa: 'Etapă campionat', liga: 'Etapă LRNS', open: 'Competiție open', international: 'Internațional – Ninja', 'international-ocr': 'Internațional – OCR / Spartan' };
+const typeLabel = { etapa: 'Etapă campionat', liga: 'Etapă LRNS', open: 'Competiție open', international: 'Internațional – Ninja', 'international-ocr': 'OCR / Spartan' };
 
 /* ---------- pagini: competiții ---------- */
 function resultsTable(c, list, k) {
@@ -192,20 +193,21 @@ for (const ev of intl) {
     title: ev.name, active: '/competitii/', desc: `${ev.name}, ${ev.location} – rezultatele sportivilor români.`,
     body: `<p class="crumbs"><a href="/competitii/">Competiții</a> › Internațional</p>
 <h1 class="page-title">${esc(ev.name)}</h1>
-<div class="facts"><span><b>Data</b>${fdate(ev.date, ev.date_approx)}</span><span><b>Locație</b>${esc(ev.location)}</span><span><b>Tip</b>${typeLabel[ev.type]}</span><span><b>Sportivi români</b>${new Set(ev.results.map((r) => r.athlete)).size}</span></div>
-<div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th>Categorie / probă</th></tr></thead><tbody>${[...ev.results].sort((a, b) => (a.place ?? 999) - (b.place ?? 999)).map((r) => `<tr><td class="pl">${medal(r.place)}</td><td>${aLink(r.athlete)}</td><td>${esc(r.div || '')}</td></tr>`).join('')}</tbody></table></div>
-<p class="src">Sursa: ${esc(ev.source)}. Clasamentul complet se găsește la organizator.</p>`,
+<div class="facts"><span><b>Data</b>${frange(ev)}</span><span><b>Locație</b>${esc(ev.location)}</span><span><b>Tip</b>${typeLabel[ev.type]}</span>${ev.level ? `<span><b>Nivel</b>${esc(ev.level)}</span>` : ''}<span><b>Sportivi români</b>${new Set(ev.results.map((r) => r.athlete)).size}</span></div>
+${ev.type === 'international-ocr' ? '<p class="rules">Competiție de OCR / curse cu obstacole. Rezultatele apar în categoria separată <a href="/clasamente/ocr/">OCR</a> și nu intră în clasamentele de ninja.</p>' : ''}
+<div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th>Categorie / probă</th></tr></thead><tbody>${[...ev.results].sort((a, b) => (a.div || '').localeCompare(b.div || '') * (ev.type === 'international-ocr' ? 1 : 0) || (a.place ?? 999) - (b.place ?? 999)).map((r) => `<tr><td class="pl">${r.status ? esc(r.status) : medal(r.place)}${r.n ? `<small> / ${r.n}</small>` : ''}</td><td>${aLink(r.athlete)}</td><td>${esc(r.div || '')}</td></tr>`).join('')}</tbody></table></div>
+<p class="src">Sursa: ${esc(ev.source)}.${ev.url ? ` <a href="${esc(ev.url)}" rel="noopener">Pagina competiției</a>.` : ''} Lipsa locului înseamnă participare fără rezultat cunoscut; clasamentul complet se găsește la organizator.</p>`,
   });
 }
 {
   const byYear = {};
   for (const e of allEvents) (byYear[e.date.slice(0, 4)] ||= []).push(e);
-  const card = (e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${fdate(e.date, e.date_approx)}</span><b>${esc(e.name)}</b><small>${esc(e.location || '')}</small><span class="tag">${typeLabel[e.type]}</span></a>`;
+  const card = (e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${e.date_end ? frange(e) : fdate(e.date, e.date_approx)}</span><b>${esc(e.name)}</b><small>${esc(e.location || '')}</small><span class="tag">${typeLabel[e.type]}</span></a>`;
   page('/competitii/', {
     title: 'Competiții', active: '/competitii/', desc: 'Calendarul și arhiva competițiilor de ninja din România, plus participările echipei României la competiții internaționale.',
     body: `<h1 class="page-title">Competiții</h1>
 <section class="next"><h2 class="sub">Calendar 2027</h2><p>Calendarul sezonului 2027 se publică în curând. Între timp, aici găsești arhiva tuturor competițiilor, din 2015 până azi.</p></section>
-<div class="filters" data-filter="ev-card"><button class="on" data-f="">Toate</button><button data-f="t-etapa">Campionat</button><button data-f="t-international">Internațional</button><button data-f="t-open">Open / arhivă</button><button data-f="t-liga">Liga 2019</button></div>
+<div class="filters" data-filter="ev-card"><button class="on" data-f="">Toate</button><button data-f="t-etapa">Campionat</button><button data-f="t-international">Internațional – Ninja</button><button data-f="t-international-ocr">OCR / Spartan</button><button data-f="t-open">Open / arhivă</button><button data-f="t-liga">Liga 2019</button></div>
 ${Object.keys(byYear).sort().reverse().map((y) => `<section class="year"><h2 class="sub">${y}</h2><div class="ev-grid">${byYear[y].map(card).join('')}</div></section>`).join('')}`,
   });
 }
@@ -220,7 +222,7 @@ function standingsHTML(season) {
 <div class="jump">${keys.map((k) => `<a href="#${k.replace('|', '-')}">${divLabel(...k.split('|'))}</a>`).join('')}</div>
 ${keys.map((k) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))}</h2><div class="tw"><table class="res stand"><thead><tr><th>Loc</th><th>Sportiv</th><th>Club</th>${head}<th class="num">Total</th></tr></thead><tbody>${S.tables[k].map((r) => `<tr${r.rank <= 3 ? ` class="top${r.rank}"` : ''}><td class="pl">${medal(r.rank)}</td><td>${aLink(r.athlete)}</td><td class="club">${esc(clubFor(r.athlete, season))}</td>${S.stages.map((s) => { const x = r.per[s.id]; return `<td class="num${r.dropped.has(s.id) ? ' drop' : ''}">${x ? `<span title="Locul ${x.place}">${x.lpts}</span>` : '·'}</td>`; }).join('')}<td class="num tot">${r.total}</td></tr>`).join('')}</tbody></table></div></section>`).join('')}`;
 }
-const tabs = (cur) => `<div class="tabs">${seasons.map((s) => `<a href="/clasamente/${s}/"${s === cur ? ' class="on"' : ''}>${s}</a>`).join('')}<a href="/clasamente/cluburi/"${cur === 'cluburi' ? ' class="on"' : ''}>Cluburi</a><a href="/clasamente/international/"${cur === 'intl' ? ' class="on"' : ''}>Lotul internațional</a></div>`;
+const tabs = (cur) => `<div class="tabs">${seasons.map((s) => `<a href="/clasamente/${s}/"${s === cur ? ' class="on"' : ''}>${s}</a>`).join('')}<a href="/clasamente/cluburi/"${cur === 'cluburi' ? ' class="on"' : ''}>Cluburi</a><a href="/clasamente/international/"${cur === 'intl' ? ' class="on"' : ''}>Lotul internațional</a><a href="/clasamente/ocr/"${cur === 'ocr' ? ' class="on"' : ''}>OCR</a></div>`;
 for (const s of seasons) {
   const body = `<h1 class="page-title">Clasament ${s}</h1>${tabs(s)}${standingsHTML(s)}`;
   page(`/clasamente/${s}/`, { title: `Clasament ${s}`, active: '/clasamente/', body, desc: `Clasamentul Ligii Române de Ninja Sport pe sezonul ${s}, pe categorii de vârstă.` });
@@ -235,7 +237,7 @@ page('/clasamente/', { title: 'Clasamente', active: '/clasamente/', body: `<h1 c
   page('/clasamente/cluburi/', { title: 'Clasament cluburi', active: '/clasamente/', body: `<h1 class="page-title">Clasament cluburi</h1>${tabs('cluburi')}<p class="rules">Suma punctelor LRNS strânse de sportivii fiecărui club în clasamentul pe sezon.</p>${rows}` });
 }
 { // lot internațional
-  const coef = (ev) => (/mondial|world/i.test(ev.name) ? seasonsCfg.international_coef.mondial : /europe|european/i.test(ev.name) ? seasonsCfg.international_coef.european : seasonsCfg.international_coef.international);
+  const coef = (ev) => (/^mondial/i.test(ev.level || '') ? seasonsCfg.international_coef.mondial : /^european/i.test(ev.level || '') ? seasonsCfg.international_coef.european : ev.level ? seasonsCfg.international_coef.international : /mondial|world/i.test(ev.name) ? seasonsCfg.international_coef.mondial : /europe|european/i.test(ev.name) ? seasonsCfg.international_coef.european : seasonsCfg.international_coef.international);
   const t = {};
   for (const ev of intl.filter((e) => e.type === 'international')) for (const r of ev.results) {
     if (r.place == null) continue;
@@ -245,6 +247,22 @@ page('/clasamente/', { title: 'Clasamente', active: '/clasamente/', body: `<h1 c
   const rows = Object.entries(t).sort((a, b) => b[1].pts - a[1].pts);
   page('/clasamente/international/', { title: 'Lotul internațional', active: '/clasamente/', body: `<h1 class="page-title">Lotul internațional</h1>${tabs('intl')}<p class="rules">Rezultatele sportivilor români la competițiile internaționale de ninja. Punctele de pe loc (100 – 80 – 65 …) se înmulțesc cu un coeficient: Mondial ×${seasonsCfg.international_coef.mondial}, European ×${seasonsCfg.international_coef.european}, alte competiții internaționale ×${seasonsCfg.international_coef.international}. Clasamentul e separat de liga națională.</p>
 <div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th class="num">Competiții</th><th>Cel mai bun rezultat</th><th class="num">Puncte</th></tr></thead><tbody>${rows.map(([id, x], i) => `<tr><td class="pl">${medal(i + 1)}</td><td>${aLink(id)}</td><td class="num">${x.n}</td><td>locul ${x.best} – ${cLink(x.bestEv)}</td><td class="num tot">${Math.round(x.pts)}</td></tr>`).join('')}</tbody></table></div>` });
+}
+
+{ // OCR – categorie separată, fără punctaj
+  const ocr = intl.filter((e) => e.type === 'international-ocr').sort((a, b) => b.date.localeCompare(a.date));
+  const t = {};
+  for (const ev of ocr) for (const r of ev.results) {
+    const x = (t[r.athlete] ||= { evs: new Set(), starts: 0, pod: 0, gold: 0, best: null });
+    x.evs.add(ev.id); x.starts++;
+    if (r.place && r.place <= 3) x.pod++;
+    if (r.place === 1) x.gold++;
+    if (r.place && (!x.best || r.place < x.best.place)) x.best = { place: r.place, ev, div: r.div };
+  }
+  const rows = Object.entries(t).sort((a, b) => b[1].gold - a[1].gold || b[1].pod - a[1].pod || b[1].evs.size - a[1].evs.size || (a[1].best?.place ?? 999) - (b[1].best?.place ?? 999));
+  page('/clasamente/ocr/', { title: 'OCR – curse cu obstacole', active: '/clasamente/', desc: 'Participările și rezultatele sportivilor români la competițiile de OCR și Spartan Race.', body: `<h1 class="page-title">OCR – curse cu obstacole</h1>${tabs('ocr')}<p class="rules">Categorie separată: Campionate Europene și Mondiale OCR, Spartan Race, Dac Warrior, Etruscan Race și alte curse cu obstacole. Rezultatele de aici <b>nu intră</b> în clasamentul ligii de ninja și nici în lotul internațional de ninja. Ordinea: victorii, podiumuri, competiții.</p>
+<div class="tw"><table class="res"><thead><tr><th>#</th><th>Sportiv</th><th class="num">Competiții</th><th class="num">Starturi</th><th class="num">Podiumuri</th><th>Cel mai bun rezultat</th></tr></thead><tbody>${rows.map(([id, x], i) => `<tr><td class="pl">${i + 1}</td><td>${aLink(id)}</td><td class="num">${x.evs.size}</td><td class="num">${x.starts}</td><td class="num">${x.pod}</td><td>${x.best ? `${medal(x.best.place)} ${esc(x.best.div)} – ${cLink(x.best.ev)}` : '–'}</td></tr>`).join('')}</tbody></table></div>
+<h2 class="sub">Competiții OCR</h2><div class="ev-grid">${ocr.map((e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${frange(e)}</span><b>${esc(e.name)}</b><small>${esc(e.location)}</small><span class="tag">${new Set(e.results.map((r) => r.athlete)).size} sportivi</span></a>`).join('')}</div>` });
 }
 
 /* ---------- pagini: sportivi ---------- */
@@ -263,8 +281,8 @@ for (const a of athList) {
     body: `<p class="crumbs"><a href="/sportivi/">Sportivi</a></p>
 <h1 class="page-title">${esc(a.name)}</h1>
 <div class="facts">${a.club ? `<span><b>Club</b>${esc(clubFor(a.id, a.years.at(-1)))}</span>` : ''}${a.lastDiv ? `<span><b>Categorie</b>${esc(a.lastDiv)}</span>` : ''}<span><b>Activ</b>${a.years[0]}${a.years.length > 1 ? '–' + a.years.at(-1) : ''}</span>${a.nwr ? '<span><b>TV</b>Ninja Warrior România</span>' : ''}</div>
-<div class="stats"><div><b>${a.results.length}</b>competiții</div><div><b>${wins}</b>victorii</div><div><b>${pod}</b>podiumuri</div><div><b>${a.results.filter((r) => r.intl).length}</b>internaționale</div>${a.perf != null ? `<div title="Media procentului din punctajul câștigătorului categoriei, la etapele de campionat"><b>${a.perf}%</b>indice de performanță</div>` : ''}</div>
-<div class="tw"><table class="res"><thead><tr><th>Data</th><th>Competiție</th><th>Categorie</th><th>Loc</th><th class="num">Puncte</th><th class="num">Timp</th></tr></thead><tbody>${a.results.map(row).join('')}</tbody></table></div>`,
+<div class="stats"><div><b>${a.results.length}</b>competiții</div><div><b>${wins}</b>victorii</div><div><b>${pod}</b>podiumuri</div><div><b>${a.results.filter((r) => r.comp.type === 'international').length}</b>internaționale ninja</div>${a.results.some((r) => r.comp.type === 'international-ocr') ? `<div><b>${a.results.filter((r) => r.comp.type === 'international-ocr').length}</b>starturi OCR</div>` : ''}${a.perf != null ? `<div title="Media procentului din punctajul câștigătorului categoriei, la etapele de campionat"><b>${a.perf}%</b>indice de performanță</div>` : ''}</div>
+<div class="tw"><table class="res"><thead><tr><th>Data</th><th>Competiție</th><th>Categorie</th><th>Loc</th><th class="num">Puncte</th><th class="num">Timp</th></tr></thead><tbody>${a.results.filter((r) => r.comp.type !== 'international-ocr').map(row).join('')}</tbody></table></div>${a.results.some((r) => r.comp.type === 'international-ocr') ? `<h2 class="sub">OCR / Spartan</h2><p class="rules">Categorie separată, nu intră în clasamentele de ninja.</p><div class="tw"><table class="res"><thead><tr><th>Data</th><th>Competiție</th><th>Probă / categorie</th><th>Loc</th></tr></thead><tbody>${a.results.filter((r) => r.comp.type === 'international-ocr').map((r) => `<tr><td>${r.comp.date.split('-').reverse().join('.')}</td><td>${cLink(r.comp)}</td><td>${esc(r.div || '')}</td><td class="pl">${r.status ? esc(r.status) : medal(r.place)}</td></tr>`).join('')}</tbody></table></div>` : ''}`,
   });
 }
 page('/sportivi/', {
@@ -329,7 +347,7 @@ ${site.registration_url ? `<p><a class="btn" href="${site.registration_url}" tar
   const S = standings[seasons[0]];
   const lastStage = [...S.stages].reverse().find((s) => s.hasResults);
   const leaders = Object.keys(S.tables).sort((a, b) => divKey(a) - divKey(b)).map((k) => `<div class="lead-card"><h3>${divLabel(...k.split('|'))}</h3><ol>${S.tables[k].slice(0, 3).map((r) => `<li>${aLink(r.athlete)} <span>${r.total}</span></li>`).join('')}</ol></div>`).join('');
-  const intlLatest = [...intl].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+  const intlLatest = intl.filter((e) => e.type === 'international' && e.results.some((r) => r.place)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
   const podium = (ev) => ev.results.filter((r) => r.place && r.place <= 3).sort((a, b) => a.place - b.place).map((r) => `<li>${medal(r.place)} ${aLink(r.athlete)} <small>${esc(r.div)}</small></li>`).join('') || '<li>fără podium</li>';
   page('/', {
     active: '/', desc: 'Liga Română de Ninja Sport: rezultate, clasamente și sportivi de la competițiile de ninja din România.',
