@@ -13,18 +13,65 @@
     "tiktok": "https://www.tiktok.com/@ninjasport.ro"
   },
   "nav": [
-    { "label": "Acasă", "href": "/" },
-    { "label": "Competiții", "href": "/competitii/" },
-    { "label": "Clasamente", "href": "/clasamente/" },
-    { "label": "Sportivi", "href": "/sportivi/" },
-    { "label": "Istorie", "href": "/istorie/" },
-    { "label": "Liga", "href": "/liga/" },
-    { "label": "Regulament", "href": "/liga/regulament/" },
-    { "label": "Înscriere", "href": "/inscriere/" }
+    {
+      "label": "Acasă",
+      "href": "/"
+    },
+    {
+      "label": "Competiții",
+      "href": "/competitii/"
+    },
+    {
+      "label": "Clasamente",
+      "href": "/clasamente/"
+    },
+    {
+      "label": "Sportivi",
+      "href": "/sportivi/"
+    },
+    {
+      "label": "Istorie",
+      "href": "/istorie/"
+    },
+    {
+      "label": "Știri",
+      "href": "/stiri/"
+    },
+    {
+      "label": "Liga",
+      "href": "/liga/"
+    },
+    {
+      "label": "Înscriere",
+      "href": "/inscriere/"
+    }
   ],
   "redirects": {
     "/leaderboard/": "/clasamente/",
     "/calendar-competitional-2025/": "/competitii/",
-    "/regulament/": "/liga/regulament/"
+    "/regulament/": "/liga/regulament/",
+    "/campionatul-european-ocr-2025/": "/stiri/campionatul-european-ocr-2025/",
+    "/european-ninja-challenge-2-caen-franta/": "/stiri/european-ninja-challenge-2-caen-franta/",
+    "/ozaki-arena-kids-challenge-2021/": "/stiri/ozaki-arena-kids-challenge-2021/",
+    "/dac-warrior-2021/": "/stiri/dac-warrior-2021/",
+    "/clasament-world-ninja-challenge-2021-sibiu-copii/": "/stiri/clasament-world-ninja-challenge-2021-sibiu-copii/",
+    "/clasament-world-ninja-challenge-2021-sibiu-adulti/": "/stiri/clasament-world-ninja-challenge-2021-sibiu-adulti/",
+    "/world-ninja-challenge-2021/": "/stiri/world-ninja-challenge-2021/",
+    "/autumn-ninja-challenge-powered-by-ozaki-arena/": "/stiri/autumn-ninja-challenge-powered-by-ozaki-arena/",
+    "/ozaki-arena/": "/stiri/ozaki-arena/",
+    "/ozaki-arena-ninja-challenge/": "/stiri/ozaki-arena-ninja-challenge/",
+    "/get-warrior-decembrie-2018/": "/stiri/get-warrior-decembrie-2018/",
+    "/ilka-kis/": "/stiri/ilka-kis/",
+    "/nwro-baneasa-20-07-2018/": "/stiri/nwro-baneasa-20-07-2018/",
+    "/antrenamente-de-vara-pentru-nwro-1/": "/stiri/antrenamente-de-vara-pentru-nwro-1/",
+    "/get-warrior-ultimate-mudness-din12-august-2017-circuitul-de-motocross-tcs-ciolpani-ilfov/": "/stiri/get-warrior-ultimate-mudness-din12-august-2017-circuitul-de-motocross-tcs-ciolpani-ilfov/",
+    "/nwr-backyard-2nd-edition-25-09-2016/": "/stiri/nwr-backyard-2nd-edition-25-09-2016/",
+    "/nwr-backyard-ist-edition-20-08-2016/": "/stiri/nwr-backyard-ist-edition-20-08-2016/",
+    "/szekler-ninja-club/": "/stiri/szekler-ninja-club/",
+    "/get-warrior/": "/stiri/get-warrior/",
+    "/sasuke/": "/stiri/sasuke/",
+    "/prima-competitie-stil-ninja-warrior-14-februarie-2015/": "/stiri/prima-competitie-stil-ninja-warrior-14-februarie-2015/",
+    "/sala-crossfit-groove-29-ianuarie-2015/": "/stiri/sala-crossfit-groove-29-ianuarie-2015/",
+    "/competitii/world-ninja-challenge-2021test/": "/competitii/2021-world-ninja-challenge/"
   }
 }

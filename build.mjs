@@ -299,6 +299,20 @@ ${(() => {
   });
 }
 
+/* ---------- știri ---------- */
+const news = fs.existsSync('data/news.json') ? R('data/news.json') : [];
+const newsCard = (n) => `<a class="news-card" href="/stiri/${n.slug}/">${n.image ? `<img src="${n.image}" alt="" loading="lazy">` : '<span class="ph"></span>'}<span class="d">${fdate(n.date)}</span><b>${esc(n.title)}</b><small>${esc(n.excerpt)}</small></a>`;
+for (const n of news) {
+  const body = fs.existsSync(`content/stiri/${n.slug}.html`) ? content(`stiri/${n.slug}.html`) : '';
+  const showImg = n.image && !body.includes(n.image);
+  page(`/stiri/${n.slug}/`, { title: n.title, active: '/stiri/', desc: n.excerpt, body: `<p class="crumbs"><a href="/stiri/">Știri</a> › ${n.date.slice(0, 4)}</p><h1 class="page-title">${esc(n.title)}</h1><p class="lead-in">${fdate(n.date)}</p><article class="prose news-body">${showImg ? `<figure><img src="${n.image}" alt=""></figure>` : ''}${body}</article><p class="cta-row"><a class="btn btn-dark" href="/stiri/">Toate știrile</a></p>` });
+}
+{
+  const byY = {};
+  for (const n of news) (byY[n.date.slice(0, 4)] ||= []).push(n);
+  page('/stiri/', { title: 'Știri', active: '/stiri/', desc: 'Știri și relatări de la competițiile de ninja din România, din 2015 până azi.', body: `<h1 class="page-title">Știri</h1>${Object.keys(byY).sort().reverse().map((y) => `<section><h2 class="sub">${y}</h2><div class="news-grid">${byY[y].map(newsCard).join('')}</div></section>`).join('')}` });
+}
+
 /* ---------- liga, regulament, înscriere ---------- */
 page('/liga/', { title: 'Liga Română de Ninja Sport', active: '/liga/', body: `<h1 class="page-title">Liga Română de Ninja Sport</h1>${content('liga.html')}<p class="cta-row"><a class="btn" href="/liga/regulament/">Regulament</a><a class="btn btn-dark" href="/clasamente/">Clasamente</a></p>` });
 page('/liga/regulament/', { title: 'Regulament LRNS', active: '/liga/regulament/', body: `<h1 class="page-title">Regulament LRNS 2027</h1>${content('regulament.html')}`, desc: 'Regulamentul Ligii Române de Ninja Sport: categorii, punctaj, calificare, arbitraj.' });
@@ -328,6 +342,7 @@ ${site.registration_url ? `<p><a class="btn" href="${site.registration_url}" tar
 ${lastStage ? `<section><h2 class="page-title">Ultima etapă</h2><p class="lead-in">${cLink(lastStage)} · ${fdate(lastStage.date)}</p><div class="winners">${Object.entries(lastStage.groups).sort((a, b) => divKey(a[0]) - divKey(b[0])).map(([k, l]) => `<div><small>${divLabel(...k.split('|'))}</small>${aLink(l[0].athlete)}</div>`).join('')}</div></section>` : ''}
 <section><h2 class="page-title">Liderii sezonului ${seasons[0]}</h2><div class="leaders">${leaders}</div><p><a class="btn" href="/clasamente/">Clasamentul complet</a></p></section>
 <section><h2 class="page-title">Echipa României</h2><div class="ev-grid">${intlLatest.map((ev) => `<div class="intl-card"><span class="d">${fdate(ev.date, ev.date_approx)}</span><a href="/competitii/${ev.id}/"><b>${esc(ev.name)}</b></a><small>${esc(ev.location)}</small><ul>${podium(ev)}</ul></div>`).join('')}</div><p><a class="btn btn-dark" href="/clasamente/international/">Lotul internațional</a></p></section>
+${news.length ? `<section><h2 class="page-title">Știri</h2><div class="news-grid">${news.slice(0, 3).map(newsCard).join('')}</div><p><a class="btn btn-dark" href="/stiri/">Toate știrile</a></p></section>` : ''}
 <section class="hist-teaser"><h2 class="page-title">Din 2014</h2><p>De la prima structură de obstacole construită într-o curte, la emisiunea Ninja Warrior România și la podiumuri europene. <a href="/istorie/">Citește istoria ninja în România →</a></p></section>`,
   });
 }
