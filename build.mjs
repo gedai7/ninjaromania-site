@@ -167,7 +167,8 @@ ${linkify(wrapTitles(body))}
 const pages = {};
 const page = (p, opts) => (pages[p] = layout({ ...opts, pathName: p }));
 const aLink = (id) => { const a = ath[id]; return a ? `<a href="/sportivi/${a.id}/">${esc(a.name)}</a>` : esc(id); };
-const cLink = (c) => `<a href="/competitii/${c.id}/">${esc(c.name)}</a>`;
+const cLabel = (c) => { if (c.label) return c.label; const city = (c.location || '').split(',').pop().trim() || 'București'; const [y, m] = c.date.split('-').map(Number); return `${c.name.replace(/\s*\b(19|20)\d\d\b/g, '').replace(/\s+–\s*$/, '').trim()} (${city}, România, ${LUNI[m - 1]} ${y})`; };
+const cLink = (c) => `<a href="/competitii/${c.id}/">${esc(cLabel(c))}</a>`;
 const medal = (p) => (p === 1 ? '<span class="m m1">1</span>' : p === 2 ? '<span class="m m2">2</span>' : p === 3 ? '<span class="m m3">3</span>' : p ?? '–');
 const typeLabel = { etapa: 'Etapă campionat', liga: 'Etapă LRNS', open: 'Competiție open', international: 'Internațional – Ninja', 'international-ocr': 'OCR / Spartan' };
 
@@ -181,18 +182,18 @@ for (const c of comps) {
   const groups = Object.entries(c.groups).sort((a, b) => divKey(a[0]) - divKey(b[0]));
   const n = groups.reduce((s, [, l]) => s + l.length, 0);
   page(`/competitii/${c.id}/`, {
-    title: c.name, active: '/competitii/', desc: `${c.name} – ${fdate(c.date)}${c.location ? ', ' + c.location : ''}. Rezultate și clasament.`,
+    title: cLabel(c), active: '/competitii/', desc: `${c.name} – ${fdate(c.date)}${c.location ? ', ' + c.location : ''}. Rezultate și clasament.`,
     body: `<p class="crumbs"><a href="/competitii/">Competiții</a> › ${c.season}</p>
-<h1 class="page-title">${esc(c.name)}</h1>
+<h1 class="page-title">${esc(cLabel(c))}</h1>
 <div class="facts"><span><b>Data</b>${fdate(c.date)}</span>${c.location ? `<span><b>Locație</b>${esc(c.location)}</span>` : ''}<span><b>Tip</b>${typeLabel[c.type]}</span>${n ? `<span><b>Participanți</b>${n}</span>` : ''}</div>
 ${groups.length ? `<div class="jump">${groups.map(([k]) => `<a href="#${k.replace('|', '-')}">${divLabel(...k.split('|'))}</a>`).join('')}</div>` + groups.map(([k, list]) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))} <small>${list.length} sportivi</small></h2>${resultsTable(c, list, k)}</section>`).join('') : `<p class="empty">Rezultatele acestei competiții nu au fost încă introduse în baza de date.</p>`}`,
   });
 }
 for (const ev of intl) {
   page(`/competitii/${ev.id}/`, {
-    title: ev.name, active: '/competitii/', desc: `${ev.name}, ${ev.location} – rezultatele sportivilor români.`,
+    title: cLabel(ev), active: '/competitii/', desc: `${cLabel(ev)}, ${ev.location} – rezultatele sportivilor români.`,
     body: `<p class="crumbs"><a href="/competitii/">Competiții</a> › Internațional</p>
-<h1 class="page-title">${esc(ev.name)}</h1>
+<h1 class="page-title">${esc(cLabel(ev))}</h1>
 <div class="facts"><span><b>Data</b>${frange(ev)}</span><span><b>Locație</b>${esc(ev.location)}</span><span><b>Tip</b>${typeLabel[ev.type]}</span>${ev.level ? `<span><b>Nivel</b>${esc(ev.level)}</span>` : ''}<span><b>Sportivi români</b>${new Set(ev.results.map((r) => r.athlete)).size}</span></div>
 ${ev.type === 'international-ocr' ? '<p class="rules">Competiție de OCR / curse cu obstacole. Rezultatele apar în categoria separată <a href="/clasamente/ocr/">OCR</a> și nu intră în clasamentele de ninja.</p>' : ''}
 <div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th>Categorie / probă</th></tr></thead><tbody>${[...ev.results].sort((a, b) => (a.div || '').localeCompare(b.div || '') * (ev.type === 'international-ocr' ? 1 : 0) || (a.place ?? 999) - (b.place ?? 999)).map((r) => `<tr><td class="pl">${r.status ? esc(r.status) : medal(r.place)}${r.n ? `<small> / ${r.n}</small>` : ''}</td><td>${aLink(r.athlete)}</td><td>${esc(r.div || '')}</td></tr>`).join('')}</tbody></table></div>
