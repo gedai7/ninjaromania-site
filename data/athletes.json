@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "adam-ghitiu",
+  "name": "Adam Ghitiu",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "adrian-nistor",
+  "name": "Adrian Nistor",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ozaki Arena",
+  "city": "Sibiu"
+ },
+ {
+  "id": "aleksandr-rukin",
+  "name": "Aleksandr Rukin",
+  "sex": "M",
+  "aliases": [
+   "Rukin Aleksandr"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "alex-m",
+  "name": "Alex M",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "alex-manciu",
+  "name": "Alex Manciu",
+  "sex": "M",
+  "aliases": [
+   "Manciu Alex"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "alex-v",
+  "name": "Alex V",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "alexandru-andrei",
+  "name": "Alexandru Andrei",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "alexe-catalina",
+  "name": "Alexe Catalina",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "ana-maria-vladescu",
+  "name": "Ana-Maria Vlădescu",
+  "sex": "F",
+  "aliases": [
+   "Ana Maria Vladescu",
+   "Vladescu Ana Maria"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "anastasiia-sidorkina",
+  "name": "Anastasiia Sidorkina",
+  "sex": "F",
+  "aliases": [
+   "Sidorkina Anastasiia"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "anca-rosca",
+  "name": "Anca Rosca",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "andrei-canciu",
+  "name": "Andrei Canciu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ozaki Arena",
+  "city": "Sibiu"
+ },
+ {
+  "id": "andrei-deyu",
+  "name": "Andrei Deyu",
+  "sex": "M",
+  "aliases": [],
+  "club": "FLUX Sibiu",
+  "city": "Sibiu"
+ },
+ {
+  "id": "apostol-mihalache-zia",
+  "name": "Apostol-Mihalache Zia",
+  "sex": "F",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "arnautova-stefaniia",
+  "name": "Arnautova Stefaniia",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "arnautu-andrei",
+  "name": "Arnautu Andrei",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "arnautu-alexandru",
+  "name": "Arnăutu Alexandru",
+  "sex": "M",
+  "aliases": [
+   "Arnautu Alexandru"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "atomei-cosmin",
+  "name": "Atomei Cosmin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat",
+  "city": "Bucuresti",
+  "nwr": true
+ },
+ {
+  "id": "baita-ioan-tiberiu",
+  "name": "Baita Ioan Tiberiu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat",
+  "city": "Cluj Napoca"
+ },
+ {
+  "id": "balazs-attila",
+  "name": "Balazs Attila",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "baltaru-stefan",
+  "name": "Baltaru Stefan",
+  "sex": "M",
+  "aliases": [
+   "Stefan Baltaru"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "bandi-dorka",
+  "name": "Bandi Dorka",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "bara-victor",
+  "name": "Bara Victor",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "baraitarus-ambra-stefania",
+  "name": "Baraitarus Ambra Stefania",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "bartalis-henrietta",
+  "name": "Bartalis Henrietta",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "bartis-akos",
+  "name": "Bartis Akos",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "bende-robert",
+  "name": "Bende Robert",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "bokarev-roman",
+  "name": "Bokarev Roman",
+  "sex": "M",
+  "aliases": [
+   "Roman Bokarev"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "borisov-axel",
+  "name": "Borisov Axel",
+  "sex": "M",
+  "aliases": [
+   "Axel Borisov"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "budurusi-nadia",
+  "name": "Budurusi Nadia",
+  "sex": "F",
+  "aliases": [
+   "Nadia Budurusi"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "butucaru-han",
+  "name": "Butucaru Han",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "banica-nicholas",
+  "name": "Bănică Nicholas",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "capatina-mihai",
+  "name": "Capatina Mihai",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "capatina-toma",
+  "name": "Capatina Toma",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "chitu-ioan",
+  "name": "Chitu Ioan",
+  "sex": "M",
+  "aliases": [],
+  "club": "Elite Cornu",
+  "city": "Cornu de Jos"
+ },
+ {
+  "id": "chitu-andrei",
+  "name": "Chițu Andrei",
+  "sex": "M",
+  "aliases": [],
+  "club": "Elite Cornu",
+  "city": "Cornu de Jos"
+ },
+ {
+  "id": "cismaru-bacanu-florentin",
+  "name": "Cismaru-Bacanu Florentin",
+  "sex": "M",
+  "aliases": [],
+  "club": "FLUX Sibiu",
+  "city": "Sibiu"
+ },
+ {
+  "id": "cismas-andrei-cristian",
+  "name": "Cismaș Andrei - Cristian",
+  "sex": "M",
+  "aliases": [
+   "Cismas Andrei - Cristian",
+   "Cismas Andrei Cristian"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "coman-robert",
+  "name": "Coman Robert",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "costache-sorin",
+  "name": "Costache Sorin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "costi",
+  "name": "Costi",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "cristea-iarina",
+  "name": "Cristea Iarina",
+  "sex": "F",
+  "aliases": [
+   "Iarina Cristea"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "cristi-matache",
+  "name": "Cristi Matache",
+  "sex": "M",
+  "aliases": [
+   "Matache Cristi"
+  ],
+  "club": "GET Warrior",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "dacian",
+  "name": "Dacian",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "dancu-matei",
+  "name": "Dancu Matei",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "daniel-crintea",
+  "name": "Daniel Crintea",
+  "sex": "M",
+  "aliases": [
+   "Crintea Daniel"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "daria-scutaru",
+  "name": "Daria Scutaru",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "docze-anita",
+  "name": "Docze Anita",
+  "sex": "F",
+  "aliases": [
+   "DOCZE ANITA"
+  ],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "dovleacu-florin",
+  "name": "Dovleacu Florin",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "dragos",
+  "name": "Dragos",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "duica-ana",
+  "name": "Duică Ana",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "dumitru-albert",
+  "name": "Dumitru Albert",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "dumitru-alexandra",
+  "name": "Dumitru Alexandra",
+  "sex": "F",
+  "aliases": [
+   "Alexandra Dumitru"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "dumitru-davic",
+  "name": "Dumitru Davic",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "dumitru-eduard",
+  "name": "Dumitru Eduard",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "dumitru-luca",
+  "name": "Dumitru Luca",
+  "sex": "M",
+  "aliases": [
+   "Luca Dumitru"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "eker-zeki",
+  "name": "Eker Zeki",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "elena-spataru",
+  "name": "Elena Spătaru",
+  "sex": "F",
+  "aliases": [
+   "Spataru Elena",
+   "Spătaru Elena"
+  ]
+ },
+ {
+  "id": "epurescu-eduard",
+  "name": "Epurescu Eduard",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "farkas-albert",
+  "name": "Farkas Albert",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "fazakas-lara",
+  "name": "Fazakas Lara",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "filip",
+  "name": "Filip",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "florin-dovleac",
+  "name": "Florin Dovleac",
+  "sex": "M",
+  "aliases": [
+   "Dovleac Florin"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "georgescu-emma",
+  "name": "Georgescu Emma",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "georgescu-pavel",
+  "name": "Georgescu Pavel",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "georgescu-vlad",
+  "name": "Georgescu Vlad",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "gherman-eduard-constantin",
+  "name": "Gherman Eduard Constantin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "ghitiu-bratescu-filip",
+  "name": "Ghitiu -Bratescu Filip",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "goroaia-vlad-mihai",
+  "name": "Goroaia Vlad Mihai",
+  "sex": "M",
+  "aliases": [
+   "GOROAIA VLAD MIHAI",
+   "Goroaia Vlad"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "grama-filip-matei",
+  "name": "Grama Filip-Matei",
+  "sex": "M",
+  "aliases": [
+   "Matei Grama"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "grigorescu-razvan",
+  "name": "Grigorescu Razvan",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ozaki Arena",
+  "city": "Sibiu"
+ },
+ {
+  "id": "grosu-mihaita",
+  "name": "Grosu Mihăiță",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "haidu-daria-maria",
+  "name": "Haidu Daria Maria",
+  "sex": "F",
+  "aliases": [
+   "Daria Maria Haidu",
+   "Haidu Daria"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "haidu-darius-matei",
+  "name": "Haidu Darius Matei",
+  "sex": "M",
+  "aliases": [
+   "Darius Matei Haidu",
+   "Haidu Darius",
+   "Haidu Matei"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "iannone-eddie",
+  "name": "Iannone Eddie",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "iannone-nathan",
+  "name": "Iannone Nathan",
+  "sex": "M",
+  "aliases": [
+   "Nathan Iannone"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "iannone-siria",
+  "name": "Iannone Siria",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "ilinca-florin",
+  "name": "Ilinca Florin",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "ilinca-paun",
+  "name": "Ilinca Paun",
+  "sex": "F",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "ionescu-cezar",
+  "name": "Ionescu Cezar",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti",
+  "nwr": true
+ },
+ {
+  "id": "iordan-dan",
+  "name": "Iordan Dan",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "irimia-noris-borali",
+  "name": "Irimia Noris Borali",
+  "sex": "M",
+  "aliases": [
+   "Irimia Noris",
+   "Noris Borali",
+   "Noris Borali Irimia",
+   "Noris Irimia"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "istvanfi-reka",
+  "name": "Istvánfi Réka",
+  "sex": "F",
+  "aliases": [
+   "ISTVÁNFI RÉKA"
+  ],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "iulia-raducea",
+  "name": "Iulia Raducea",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "iulian-ivanus",
+  "name": "Iulian Ivanus",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "kartis-sarah",
+  "name": "Kartis Sarah",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "kerekes-roland",
+  "name": "Kerekes Roland",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "kis-ilka",
+  "name": "Kis Ilka",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc",
+  "nwr": true
+ },
+ {
+  "id": "laszlo-victoria",
+  "name": "Laszlo Victoria",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "leon-arnautov",
+  "name": "Leon Arnautov",
+  "sex": "M",
+  "aliases": [
+   "Arnautov Leon"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lesan-valentin",
+  "name": "Lesan Valentin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "limbovici-florin",
+  "name": "Limbovici Florin",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "lipan-lucas-andrei",
+  "name": "Lipan Lucas-Andrei",
+  "sex": "M",
+  "aliases": [
+   "Lipan Lucas",
+   "Lucas Lipan"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lipan-selena-andreea",
+  "name": "Lipan Selena-Andreea",
+  "sex": "F",
+  "aliases": [
+   "Lipan Selena Andreea"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lucas-dragnea",
+  "name": "Lucas Dragnea",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lungu-cristina",
+  "name": "Lungu Cristina",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lungu-iris",
+  "name": "Lungu Iris",
+  "sex": "F",
+  "aliases": [
+   "Iris Lungu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lungu-iulian",
+  "name": "Lungu Iulian",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lungu-radu-mihai",
+  "name": "Lungu Radu Mihai",
+  "sex": "M",
+  "aliases": [
+   "Lungu Radu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "lupean-timi",
+  "name": "Lupean Timi",
+  "sex": "M",
+  "aliases": [],
+  "club": "FLUX Sibiu",
+  "city": "Sibiu"
+ },
+ {
+  "id": "lupsa-dragos",
+  "name": "Lupsa Dragos",
+  "sex": "M",
+  "aliases": [],
+  "club": "FLUX Sibiu",
+  "city": "Sibiu"
+ },
+ {
+  "id": "lupu-lucian",
+  "name": "Lupu Lucian",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti",
+  "nwr": true
+ },
+ {
+  "id": "lupu-stefan",
+  "name": "Lupu Stefan",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "macari-constantin",
+  "name": "Macari Constantin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "macari-daria",
+  "name": "Macari Daria",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "macari-vlad",
+  "name": "Macari Vlad",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "macarie-daria",
+  "name": "Macarie Daria",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "macrea-alexandru",
+  "name": "Macrea Alexandru",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ozaki Arena",
+  "city": "Sibiu",
+  "nwr": true
+ },
+ {
+  "id": "manciu-alexandru",
+  "name": "Manciu Alexandru",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mara-caldarus",
+  "name": "Mara Caldarus",
+  "sex": "F",
+  "aliases": [
+   "Caldarus Mara"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "marinescu-maria",
+  "name": "Marinescu Maria",
+  "sex": "F",
+  "aliases": [
+   "MARINESCU MARIA"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "matache",
+  "name": "Matache",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "matache-cristinel-nicusor",
+  "name": "Matache Cristinel Nicusor",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "matache-diana-elena",
+  "name": "Matache Diana Elena",
+  "sex": "F",
+  "aliases": [
+   "Diana Matache",
+   "Matache Diana-Elena"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "matache-georgica",
+  "name": "Matache Georgica",
+  "sex": "F",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "matache-sofia-maria",
+  "name": "Matache Sofia Maria",
+  "sex": "F",
+  "aliases": [
+   "Matache Sofia",
+   "Matache Sofia-Maria",
+   "Sofia Matache"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mateescu-stefan",
+  "name": "Mateescu Ștefan",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mathyas",
+  "name": "Mathyas",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "maticiuc-andrei-marius",
+  "name": "Maticiuc Andrei Marius",
+  "sex": "M",
+  "aliases": [
+   "Maticiuc Andrei"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "melnic-dumitru",
+  "name": "Melnic Dumitru",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti",
+  "nwr": true
+ },
+ {
+  "id": "micu-alexandra",
+  "name": "Micu Alexandra",
+  "sex": "F",
+  "aliases": [
+   "Alexandra Micu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mihai-r",
+  "name": "Mihai R",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "mihai-v",
+  "name": "Mihai V",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mihai-vasilescu",
+  "name": "Mihai Vasilescu",
+  "sex": "M",
+  "aliases": [
+   "Vasilescu Mihai"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mihai-vlad",
+  "name": "Mihai Vlad",
+  "sex": "M",
+  "aliases": [
+   "Vlad Mihai"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mihaita",
+  "name": "Mihaita",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "mihalachi-mihai",
+  "name": "Mihalachi Mihai",
+  "sex": "M",
+  "aliases": [
+   "Mihai Mihalachi"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mircea-patrick-stefan",
+  "name": "Mircea Patrick Stefan",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "mitran-filip-alexis",
+  "name": "Mitran Filip Alexis",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "muntean-daniel",
+  "name": "Muntean Daniel",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ozaki Arena",
+  "city": "Sibiu"
+ },
+ {
+  "id": "muntean-remus",
+  "name": "Muntean Remus",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "madalin-colezea",
+  "name": "Mădălin Colezea",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "neagoe-dragos",
+  "name": "Neagoe Dragos",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "neagu-ioana",
+  "name": "Neagu Ioana",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "neculau-rebeca",
+  "name": "Neculau Rebeca",
+  "sex": "F",
+  "aliases": []
+ },
+ {
+  "id": "nedelcu-rares",
+  "name": "Nedelcu Rares",
+  "sex": "M",
+  "aliases": [
+   "Rares Nedelcu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "nedelea-sara",
+  "name": "Nedelea Sara",
+  "sex": "F",
+  "aliases": []
+ },
+ {
+  "id": "nedelea-taisia",
+  "name": "Nedelea Taisia",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "nitulescu-toma",
+  "name": "Nitulescu Toma",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "noam-chizik",
+  "name": "Noam Chizik",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "norris-irimia",
+  "name": "Norris Irimia",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "onuta-sophia",
+  "name": "Onuța Sophia",
+  "sex": "F",
+  "aliases": [
+   "Onuta Sophia",
+   "Sophia Onuta"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "opra-dora",
+  "name": "Opra Dora",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "panduru-david-jason",
+  "name": "Panduru David-Jason",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "pellegrini-fabio",
+  "name": "Pellegrini Fabio",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "pelllegrini-fabio",
+  "name": "Pelllegrini Fabio",
+  "sex": "M",
+  "aliases": [
+   "PELLLEGRINI FABIO"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "petre-razvan-alexandru",
+  "name": "Petre Razvan Alexandru",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "poienaru-andrei-alin",
+  "name": "Poienaru Andrei Alin",
+  "sex": "M",
+  "aliases": [],
+  "club": "FLUX Sibiu",
+  "city": "Sibiu"
+ },
+ {
+  "id": "popescu-anastasia",
+  "name": "Popescu Anastasia",
+  "sex": "F",
+  "aliases": [
+   "Anastasia Popescu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "popescu-bogdan",
+  "name": "Popescu Bogdan",
+  "sex": "M",
+  "aliases": [
+   "Bogdan Popescu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "poroineanu-maria",
+  "name": "Poroineanu Maria",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "presecan-alex",
+  "name": "Presecan Alex",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ozaki Arena",
+  "city": "Sibiu"
+ },
+ {
+  "id": "purda-nicoara-elena-luna-maria",
+  "name": "Purda Nicoară Elena Luna Maria",
+  "sex": "F",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "racu-dima",
+  "name": "Racu Dima",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "racu-otilia",
+  "name": "Racu Otilia",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "radi-alma",
+  "name": "Radi Alma",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "radi-magda",
+  "name": "Radi Magda",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "radu-alexandru-ionescu",
+  "name": "Radu-Alexandru Ionescu",
+  "sex": "M",
+  "aliases": [
+   "Ionescu Radu"
+  ],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "radulescu-cristina",
+  "name": "Radulescu Cristina",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "ramona-cuciuch",
+  "name": "Ramona Cuciuch",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "rukina-tatiana",
+  "name": "Rukina Tatiana",
+  "sex": "F",
+  "aliases": []
+ },
+ {
+  "id": "radulescu-mihai",
+  "name": "Rădulescu Mihai",
+  "sex": "M",
+  "aliases": [
+   "Radulescu Mihai"
+  ],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "sabrina-ioana-bunescu",
+  "name": "Sabrina Ioana Bunescu",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "sacal-alexandra",
+  "name": "Sacal Alexandra",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "sacal-antonia-lorelai",
+  "name": "Sacal Antonia-Lorelai",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "sarkany-regina",
+  "name": "Sarkany Regina",
+  "sex": "F",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "sarkany-soma",
+  "name": "Sarkany Soma",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "savoiu-sasha",
+  "name": "Savoiu Sasha",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "savoiu-seba",
+  "name": "Savoiu Seba",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "simina-irimia",
+  "name": "Simina Irimia",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "spataru-andreea",
+  "name": "Spătaru Andreea",
+  "sex": "F",
+  "aliases": [
+   "Andreea Spătaru",
+   "Spataru Andreea"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "stan-ionut-laurentiu",
+  "name": "Stan Ionut Laurentiu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "stavar-andreea",
+  "name": "Stavar Andreea",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "stefan-capatineanu",
+  "name": "Stefan Capatineanu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "stefan-ciprian-popescu",
+  "name": "Stefan-Ciprian Popescu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "stoica-diana-andreea",
+  "name": "Stoica Diana-Andreea",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "stoichitescu-lara",
+  "name": "Stoichitescu Lara",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "stoiciu-costin-valentin",
+  "name": "Stoiciu Costin Valentin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "sarkany-flora",
+  "name": "Sárkány Flora",
+  "sex": "F",
+  "aliases": [
+   "Sarkany Flora"
+  ],
+  "club": "Szekler Ninja Club"
+ },
+ {
+  "id": "sarkany-roza",
+  "name": "Sárkány Róza",
+  "sex": "F",
+  "aliases": [
+   "Sarkany Roza"
+  ]
+ },
+ {
+  "id": "teodor-alexandru-neagu",
+  "name": "Teodor Alexandru Neagu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "theodor-meirosu",
+  "name": "Theodor Meirosu",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "tiganila-eric-adrian",
+  "name": "Tiganila Eric Adrian",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "toma-neagu",
+  "name": "Toma Neagu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudor",
+  "name": "Tudor",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "tudor-eusebio-george",
+  "name": "Tudor Eusebio George",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Otopeni"
+ },
+ {
+  "id": "tudor-moga",
+  "name": "Tudor Moga",
+  "sex": "M",
+  "aliases": [
+   "Tudor moga"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudor-radu-alexandru",
+  "name": "Tudor Radu Alexandru",
+  "sex": "M",
+  "aliases": [
+   "Radu Tudor",
+   "Tudor Radu"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudor-stefan-dacian",
+  "name": "Tudor Ștefan Dacian",
+  "sex": "M",
+  "aliases": [
+   "Tudor Dacian",
+   "Tudor Stefan Dacian"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudorica-amza",
+  "name": "Tudorică Amza",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudorica-beatrix",
+  "name": "Tudorică Beatrix",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudorica-eliza",
+  "name": "Tudorică Eliza",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "tudorica-florin",
+  "name": "Tudorică Florin",
+  "sex": "M",
+  "aliases": [
+   "Florin Tudorica"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "ursu-ema",
+  "name": "Ursu Ema",
+  "sex": "F",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "ursu-petru",
+  "name": "Ursu Petru",
+  "sex": "M",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "varvara-holliak",
+  "name": "Varvara Holliak",
+  "sex": "F",
+  "aliases": []
+ },
+ {
+  "id": "vasilescu-dragos-gabriel",
+  "name": "Vasilescu Dragoș Gabriel",
+  "sex": "M",
+  "aliases": [
+   "Vasilescu Dragos",
+   "Vasilescu Dragoș"
+  ],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "ver-ervin",
+  "name": "Ver Ervin",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club",
+  "city": "Tg. Secuiesc"
+ },
+ {
+  "id": "vera",
+  "name": "Vera",
+  "sex": "F",
+  "aliases": []
+ },
+ {
+  "id": "vera-zamsa",
+  "name": "Vera Zamsa",
+  "sex": "F",
+  "aliases": []
+ },
+ {
+  "id": "vlad",
+  "name": "Vlad",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "vlad-ariana",
+  "name": "Vlad Ariana",
+  "sex": "F",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "vlad-macarie",
+  "name": "Vlad Macarie",
+  "sex": "M",
+  "aliases": []
+ },
+ {
+  "id": "vlad-nicoleta",
+  "name": "Vlad Nicoleta",
+  "sex": "F",
+  "aliases": [],
+  "club": "Neafiliat"
+ },
+ {
+  "id": "vladimir-pavel-slovoiu",
+  "name": "Vladimir Pavel-Slovoiu",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "voicu-lucian",
+  "name": "Voicu Lucian",
+  "sex": "M",
+  "aliases": [],
+  "club": "GET Warrior",
+  "city": "Bucuresti"
+ },
+ {
+  "id": "vornicescu-lucas",
+  "name": "Vornicescu Lucas",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "zian-gheorghita",
+  "name": "Zian Gheorghita",
+  "sex": "M",
+  "aliases": [],
+  "club": "Ninja Sport România"
+ },
+ {
+  "id": "zold-borbath-milan",
+  "name": "Zold Borbath Milan",
+  "sex": "M",
+  "aliases": [],
+  "club": "Szekler Ninja Club"
+ }
+]

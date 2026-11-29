@@ -1,0 +1,270 @@
+[
+ {
+  "id": "2026-e5",
+  "season": 2026,
+  "stage": 5,
+  "type": "etapa",
+  "date": "2026-10-24",
+  "name": "Campionatul Ninja Sport 2026 – Etapa 5",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2026-e4",
+  "season": 2026,
+  "stage": 4,
+  "type": "etapa",
+  "date": "2026-09-12",
+  "name": "Campionatul Ninja Sport 2026 – Etapa 4",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2026-e3",
+  "season": 2026,
+  "stage": 3,
+  "type": "etapa",
+  "date": "2026-05-16",
+  "name": "Campionatul Ninja Sport 2026 – Etapa 3",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2026-e2",
+  "season": 2026,
+  "stage": 2,
+  "type": "etapa",
+  "date": "2026-03-28",
+  "name": "Campionatul Ninja Sport 2026 – Etapa 2",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2026-e1",
+  "season": 2026,
+  "stage": 1,
+  "type": "etapa",
+  "date": "2026-02-07",
+  "name": "Campionatul Ninja Sport 2026 – Etapa 1",
+  "location": "Sala Ninja Sport, București",
+  "note": "La adulți și U15 etapa s-a desfășurat pe stații (Stage 1). Punctajul afișat este cel de la Stage 1 și nu se poate compara cu cel de la celelalte etape. Etapa a avut și o finală, încă neintrodusă."
+ },
+ {
+  "id": "2025-e5",
+  "season": 2025,
+  "stage": 5,
+  "type": "etapa",
+  "date": "2025-12-13",
+  "name": "Campionatul Ninja Sport 2025 – Etapa 5",
+  "location": "Sala Ninja Sport, București",
+  "note": "Pentru U15 și adulți, punctajele acestei etape nu sunt completate în foaia de punctaj."
+ },
+ {
+  "id": "2025-e4",
+  "season": 2025,
+  "stage": 4,
+  "type": "etapa",
+  "date": "2025-09-20",
+  "name": "Campionatul Ninja Sport 2025 – Etapa 4",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2025-e3",
+  "season": 2025,
+  "stage": 3,
+  "type": "etapa",
+  "date": "2025-04-17",
+  "name": "Campionatul Ninja Sport 2025 – Etapa 3",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2025-e2",
+  "season": 2025,
+  "stage": 2,
+  "type": "etapa",
+  "date": "2025-03-29",
+  "name": "Campionatul Ninja Sport 2025 – Etapa 2",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2025-e1",
+  "season": 2025,
+  "stage": 1,
+  "type": "etapa",
+  "date": "2025-02-08",
+  "name": "Campionatul Ninja Sport 2025 – Etapa 1",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2024-e6",
+  "season": 2024,
+  "stage": 6,
+  "type": "etapa",
+  "date": "2024-12-14",
+  "name": "Campionatul Ninja Sport 2024 – Etapa 6",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2024-e5",
+  "season": 2024,
+  "stage": 5,
+  "type": "etapa",
+  "date": "2024-10-26",
+  "name": "Campionatul Ninja Sport 2024 – Etapa 5",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2024-e4",
+  "season": 2024,
+  "stage": 4,
+  "type": "etapa",
+  "date": "2024-08-10",
+  "name": "Campionatul Ninja Sport 2024 – Etapa 4",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2024-e3",
+  "season": 2024,
+  "stage": 3,
+  "type": "etapa",
+  "date": "2024-06-01",
+  "name": "Campionatul Ninja Sport 2024 – Etapa 3",
+  "location": "Sala Ninja Sport, București",
+  "note": "Pe foaia de punctaj nu s-au trecut timpii, așa că la puncte egale locul este împărțit."
+ },
+ {
+  "id": "2024-e2",
+  "season": 2024,
+  "stage": 2,
+  "type": "etapa",
+  "date": "2024-04-20",
+  "name": "Campionatul Ninja Sport 2024 – Etapa 2",
+  "location": "",
+  "note": "Rezultatele acestei etape nu au fost încă găsite. Data este aproximativă."
+ },
+ {
+  "id": "2024-e1",
+  "season": 2024,
+  "stage": 1,
+  "type": "etapa",
+  "date": "2024-02-03",
+  "name": "Campionatul Ninja Sport 2024 – Etapa 1",
+  "location": "Sala Ninja Sport, București"
+ },
+ {
+  "id": "2023-xmas",
+  "season": 2023,
+  "type": "open",
+  "date": "2023-12-17",
+  "name": "GET Warrior X-mas Challenge 2023",
+  "location": "București"
+ },
+ {
+  "id": "2023-women",
+  "season": 2023,
+  "type": "open",
+  "date": "2023-10-21",
+  "name": "GET Warrior Women Empowered",
+  "location": "București"
+ },
+ {
+  "id": "2023-junior2",
+  "season": 2023,
+  "type": "open",
+  "date": "2023-10-07",
+  "name": "GET Warrior Junior 2",
+  "location": "București"
+ },
+ {
+  "id": "2023-junior",
+  "season": 2023,
+  "type": "open",
+  "date": "2023-06-24",
+  "name": "GET Warrior Junior 2023",
+  "location": "București"
+ },
+ {
+  "id": "2022-get-warrior",
+  "season": 2022,
+  "type": "open",
+  "date": "2022-07-23",
+  "name": "GET Warrior Ninja Challenge 2022",
+  "location": "București"
+ },
+ {
+  "id": "2022-szekler",
+  "season": 2022,
+  "type": "open",
+  "date": "2022-05-28",
+  "name": "Szekler Ninja Challenge 2022",
+  "location": "Târgu Secuiesc"
+ },
+ {
+  "id": "2021-szekler-halloween",
+  "season": 2021,
+  "type": "open",
+  "date": "2021-10-30",
+  "name": "Szekler Ninja – Halloween",
+  "location": "Târgu Secuiesc"
+ },
+ {
+  "id": "2021-world-ninja-challenge",
+  "season": 2021,
+  "type": "open",
+  "date": "2021-03-13",
+  "name": "World Ninja Challenge 2021",
+  "location": "Ozaki Arena, Sibiu"
+ },
+ {
+  "id": "2019-ozaki-autumn",
+  "season": 2019,
+  "type": "liga",
+  "date": "2019-11-23",
+  "name": "Ozaki Autumn Ninja Challenge 2019",
+  "location": "Ozaki Arena, Sibiu"
+ },
+ {
+  "id": "2019-get-warrior",
+  "season": 2019,
+  "type": "liga",
+  "date": "2019-07-07",
+  "name": "GET Warrior Challenge",
+  "location": "Otopeni"
+ },
+ {
+  "id": "2019-romanian-ninja-challenge",
+  "season": 2019,
+  "type": "liga",
+  "date": "2019-05-04",
+  "name": "Romanian Ninja Challenge",
+  "location": "Târgu Secuiesc"
+ },
+ {
+  "id": "2019-ozaki-arena",
+  "season": 2019,
+  "type": "liga",
+  "date": "2019-03-30",
+  "name": "Ozaki Arena Ninja Challenge",
+  "location": "Ozaki Arena, Sibiu"
+ },
+ {
+  "id": "2016-backyard-2",
+  "season": 2016,
+  "type": "open",
+  "date": "2016-09-25",
+  "name": "NWR Backyard – ediția a II-a",
+  "location": "București"
+ },
+ {
+  "id": "2016-backyard-1",
+  "season": 2016,
+  "type": "open",
+  "date": "2016-08-20",
+  "name": "NWR Backyard – ediția I",
+  "location": "București"
+ },
+ {
+  "id": "2015-prima-competitie",
+  "season": 2015,
+  "type": "open",
+  "date": "2015-02-14",
+  "name": "Prima competiție în stil Ninja Warrior",
+  "location": "Sala CrossFit Groove, București"
+ }
+]

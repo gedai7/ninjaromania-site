@@ -1,0 +1,349 @@
+{
+ "competition": "2024-e6",
+ "source": "Foaie de punctaj (Google Drive)",
+ "results": [
+  {
+   "athlete": "matache-diana-elena",
+   "div": "U7",
+   "sex": "F",
+   "pts": 7,
+   "time": 301.63
+  },
+  {
+   "athlete": "onuta-sophia",
+   "div": "U7",
+   "sex": "F",
+   "pts": 13,
+   "time": 259.53
+  },
+  {
+   "athlete": "nedelea-taisia",
+   "div": "U7",
+   "sex": "F",
+   "pts": 11,
+   "time": 319.06
+  },
+  {
+   "athlete": "matache-sofia-maria",
+   "div": "U7",
+   "sex": "F",
+   "pts": 14,
+   "time": 174.42
+  },
+  {
+   "athlete": "sabrina-ioana-bunescu",
+   "div": "U7",
+   "sex": "F",
+   "pts": 14,
+   "time": 153.16
+  },
+  {
+   "athlete": "borisov-axel",
+   "div": "U7",
+   "sex": "M",
+   "pts": 13,
+   "time": 295.84
+  },
+  {
+   "athlete": "grama-filip-matei",
+   "div": "U7",
+   "sex": "M",
+   "pts": 13,
+   "time": 184.39
+  },
+  {
+   "athlete": "haidu-darius-matei",
+   "div": "U7",
+   "sex": "M",
+   "pts": 14,
+   "time": 183.62
+  },
+  {
+   "athlete": "dumitru-albert",
+   "div": "U7",
+   "sex": "M",
+   "pts": 13,
+   "time": 183.93
+  },
+  {
+   "athlete": "capatina-mihai",
+   "div": "U7",
+   "sex": "M",
+   "pts": 13,
+   "time": 194.24
+  },
+  {
+   "athlete": "capatina-toma",
+   "div": "U7",
+   "sex": "M",
+   "pts": 6,
+   "time": 397.0
+  },
+  {
+   "athlete": "iannone-nathan",
+   "div": "U7",
+   "sex": "M",
+   "pts": 8,
+   "time": 268.05
+  },
+  {
+   "athlete": "daria-scutaru",
+   "div": "U9",
+   "sex": "F",
+   "pts": 14,
+   "time": 189.1
+  },
+  {
+   "athlete": "alexe-catalina",
+   "div": "U9",
+   "sex": "F",
+   "pts": 14,
+   "time": 130.45
+  },
+  {
+   "athlete": "bandi-dorka",
+   "div": "U9",
+   "sex": "F",
+   "pts": 9,
+   "time": 211.01
+  },
+  {
+   "athlete": "mihai-vlad",
+   "div": "U9",
+   "sex": "M",
+   "pts": 14,
+   "time": 159.83
+  },
+  {
+   "athlete": "dumitru-eduard",
+   "div": "U9",
+   "sex": "M",
+   "pts": 14,
+   "time": 146.32
+  },
+  {
+   "athlete": "macari-vlad",
+   "div": "U9",
+   "sex": "M",
+   "pts": 13,
+   "time": 198.28
+  },
+  {
+   "athlete": "savoiu-seba",
+   "div": "U9",
+   "sex": "M",
+   "pts": 13,
+   "time": 102.41
+  },
+  {
+   "athlete": "iannone-eddie",
+   "div": "U9",
+   "sex": "M",
+   "pts": 13,
+   "time": 186.5
+  },
+  {
+   "athlete": "savoiu-sasha",
+   "div": "U9",
+   "sex": "M",
+   "pts": 14,
+   "time": 119.8
+  },
+  {
+   "athlete": "poroineanu-maria",
+   "div": "U11",
+   "sex": "F",
+   "pts": 14,
+   "time": 151.32
+  },
+  {
+   "athlete": "radi-alma",
+   "div": "U11",
+   "sex": "F",
+   "pts": 13,
+   "time": 116.2
+  },
+  {
+   "athlete": "haidu-daria-maria",
+   "div": "U11",
+   "sex": "F",
+   "pts": 14,
+   "time": 162.0
+  },
+  {
+   "athlete": "iannone-siria",
+   "div": "U11",
+   "sex": "F",
+   "pts": 8,
+   "time": 157.38
+  },
+  {
+   "athlete": "toma-neagu",
+   "div": "U11",
+   "sex": "M",
+   "pts": 8,
+   "time": 185.53
+  },
+  {
+   "athlete": "bara-victor",
+   "div": "U11",
+   "sex": "M",
+   "pts": 9,
+   "time": 158.39
+  },
+  {
+   "athlete": "neagu-ioana",
+   "div": "U13",
+   "sex": "F",
+   "pts": 12,
+   "time": 235.95
+  },
+  {
+   "athlete": "lungu-iris",
+   "div": "U13",
+   "sex": "F",
+   "pts": 14,
+   "time": 105.73
+  },
+  {
+   "athlete": "radi-magda",
+   "div": "U13",
+   "sex": "F",
+   "pts": 10,
+   "time": 203.86
+  },
+  {
+   "athlete": "micu-alexandra",
+   "div": "U13",
+   "sex": "F",
+   "pts": 12,
+   "time": 147.49
+  },
+  {
+   "athlete": "duica-ana",
+   "div": "U13",
+   "sex": "F",
+   "pts": 13,
+   "time": 93.12
+  },
+  {
+   "athlete": "zold-borbath-milan",
+   "div": "U15",
+   "sex": "M",
+   "pts": 11,
+   "time": 156.82
+  },
+  {
+   "athlete": "vasilescu-dragos-gabriel",
+   "div": "U15",
+   "sex": "M",
+   "pts": 12,
+   "time": 79.43
+  },
+  {
+   "athlete": "dumitru-luca",
+   "div": "U15",
+   "sex": "M",
+   "pts": 13,
+   "time": 82.33
+  },
+  {
+   "athlete": "cristea-iarina",
+   "div": "ADULT",
+   "sex": "F",
+   "pts": 13,
+   "time": 264.52
+  },
+  {
+   "athlete": "dumitru-alexandra",
+   "div": "ADULT",
+   "sex": "F",
+   "pts": 17,
+   "time": 0.0
+  },
+  {
+   "athlete": "ana-maria-vladescu",
+   "div": "ADULT",
+   "sex": "F",
+   "pts": 16,
+   "time": 279.76
+  },
+  {
+   "athlete": "lungu-iris",
+   "div": "ADULT",
+   "sex": "F",
+   "pts": 16,
+   "time": 221.15
+  },
+  {
+   "athlete": "florin-dovleac",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 14,
+   "time": 180.23
+  },
+  {
+   "athlete": "alex-manciu",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 16,
+   "time": 275.5
+  },
+  {
+   "athlete": "neagoe-dragos",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 14,
+   "time": 322.44
+  },
+  {
+   "athlete": "petre-razvan-alexandru",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 11,
+   "time": 261.08
+  },
+  {
+   "athlete": "vasilescu-dragos-gabriel",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 17,
+   "time": 0.0
+  },
+  {
+   "athlete": "georgescu-vlad",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 17,
+   "time": 0.0
+  },
+  {
+   "athlete": "cristi-matache",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 13,
+   "time": 148.29
+  },
+  {
+   "athlete": "dumitru-luca",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 13,
+   "time": 171.16
+  },
+  {
+   "athlete": "macari-constantin",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 15,
+   "time": 0.0
+  },
+  {
+   "athlete": "dacian",
+   "div": "ADULT",
+   "sex": "M",
+   "pts": 15,
+   "time": 138.96
+  }
+ ]
+}

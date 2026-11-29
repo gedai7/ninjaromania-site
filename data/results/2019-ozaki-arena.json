@@ -1,0 +1,111 @@
+{
+ "competition": "2019-ozaki-arena",
+ "source": "Liga Română de Ninja Sport – Clasamente 2019 (Google Drive)",
+ "results": [
+  {
+   "athlete": "muntean-daniel",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 1,
+   "lpts": 10
+  },
+  {
+   "athlete": "cristi-matache",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 2,
+   "lpts": 9
+  },
+  {
+   "athlete": "chitu-andrei",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 3,
+   "lpts": 8
+  },
+  {
+   "athlete": "lupean-timi",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 4,
+   "lpts": 7
+  },
+  {
+   "athlete": "kerekes-roland",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 5,
+   "lpts": 6
+  },
+  {
+   "athlete": "bartis-akos",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 6,
+   "lpts": 5
+  },
+  {
+   "athlete": "ionescu-cezar",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 7,
+   "lpts": 4
+  },
+  {
+   "athlete": "ilinca-florin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 8,
+   "lpts": 3
+  },
+  {
+   "athlete": "lupu-lucian",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 9,
+   "lpts": 2
+  },
+  {
+   "athlete": "kis-ilka",
+   "div": "OPEN",
+   "sex": "F",
+   "place": 10,
+   "lpts": 1
+  },
+  {
+   "athlete": "lupu-stefan",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 11,
+   "lpts": 0
+  },
+  {
+   "athlete": "voicu-lucian",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 12,
+   "lpts": 0
+  },
+  {
+   "athlete": "chitu-ioan",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 13,
+   "lpts": 0
+  },
+  {
+   "athlete": "bende-robert",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 14,
+   "lpts": 0
+  },
+  {
+   "athlete": "poienaru-andrei-alin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 15,
+   "lpts": 0
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+[
+ {
+  "id": "2025-caen-enc2",
+  "date": "2025-01-18",
+  "name": "European Ninja Challenge 2",
+  "location": "Caen, Franța",
+  "type": "ninja",
+  "results": [
+   {
+    "athlete": "budurusi-nadia",
+    "div": "Master F",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "Master F",
+    "sex": "F",
+    "place": 3
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Master M",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "florin-dovleac",
+    "div": "Master M",
+    "sex": "M",
+    "place": 3
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "",
+    "sex": "F",
+    "place": null
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "alex-manciu",
+    "div": "",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "cristi-matache",
+    "div": "Elite",
+    "sex": "M",
+    "place": 32
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "",
+    "sex": "M",
+    "place": null
+   }
+  ],
+  "source": "Google Keep – comunicate Ninja Sport România"
+ },
+ {
+  "id": "2025-krakow-nec",
+  "date": "2025-11-16",
+  "name": "Ninja European Championship 2025",
+  "location": "Cracovia, Polonia",
+  "type": "ninja",
+  "results": [
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "Women 35–39",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "Women 40–44",
+    "sex": "F",
+    "place": 5
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "Men 45–49",
+    "sex": "M",
+    "place": 4
+   },
+   {
+    "athlete": "cristi-matache",
+    "div": "Men 45–49",
+    "sex": "M",
+    "place": 5
+   },
+   {
+    "athlete": "macari-constantin",
+    "div": "Men 35–39",
+    "sex": "M",
+    "place": 4
+   },
+   {
+    "athlete": "stefan-ciprian-popescu",
+    "div": "Men 25–29",
+    "sex": "M",
+    "place": 7
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "Men 18–24",
+    "sex": "M",
+    "place": 12
+   },
+   {
+    "athlete": "elena-spataru",
+    "div": "Junior 16–17",
+    "sex": "F",
+    "place": 6
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "Junior 16–17",
+    "sex": "F",
+    "place": 9
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "Junior 16–17",
+    "sex": "M",
+    "place": 19
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "Junior 16–17",
+    "sex": "M",
+    "place": 24
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "Youth 14–15",
+    "sex": "F",
+    "place": 16
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "div": "Youth 14–15",
+    "sex": "M",
+    "place": 27
+   },
+   {
+    "athlete": "dumitru-eduard",
+    "div": "Youth 10–11",
+    "sex": "M",
+    "place": 24
+   },
+   {
+    "athlete": "lucas-dragnea",
+    "div": "Youth 10–11",
+    "sex": "M",
+    "place": 27
+   }
+  ],
+  "source": "Google Keep – comunicate Ninja Sport România"
+ },
+ {
+  "id": "2026-caen-gnc",
+  "date": "2026-01-17",
+  "name": "Global Ninja Challenge",
+  "location": "Caen, Franța",
+  "type": "ninja",
+  "results": [
+   {
+    "athlete": "budurusi-nadia",
+    "div": "Master F (40+)",
+    "sex": "F",
+    "place": 1
+   },
+   {
+    "athlete": "duica-ana",
+    "div": "Teens F (12–15)",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "Adults F (16–39)",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "Adults M (16–39)",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "limbovici-florin",
+    "div": "Master M (40+)",
+    "sex": "M",
+    "place": 2
+   },
+   {
+    "athlete": "cristi-matache",
+    "div": "Master M (40+)",
+    "sex": "M",
+    "place": 3
+   },
+   {
+    "athlete": "dumitru-luca",
+    "div": "Adults M (16–39)",
+    "sex": "M",
+    "place": 8
+   }
+  ],
+  "source": "Google Keep – comunicate Ninja Sport România"
+ },
+ {
+  "id": "2025-hvar-spartan",
+  "date": "2025-10-11",
+  "name": "Campionatul Mondial Spartan 100 m & Sprint",
+  "location": "Hvar, Croația",
+  "type": "ocr",
+  "results": [
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "100 m",
+    "sex": "M",
+    "place": 60
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "100 m",
+    "sex": "M",
+    "place": 65
+   },
+   {
+    "athlete": "alex-manciu",
+    "div": "100 m",
+    "sex": "M",
+    "place": 76
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "100 m",
+    "sex": "F",
+    "place": 44
+   },
+   {
+    "athlete": "alex-manciu",
+    "div": "Beast AG",
+    "sex": "M",
+    "place": 7
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "Beast AG",
+    "sex": "F",
+    "place": 11
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "Sprint AG",
+    "sex": "F",
+    "place": 9
+   },
+   {
+    "athlete": "alex-manciu",
+    "div": "Sprint AG",
+    "sex": "M",
+    "place": 26
+   },
+   {
+    "athlete": "tudor-radu-alexandru",
+    "div": "Sprint AG",
+    "sex": "M",
+    "place": 11
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "Sprint AG",
+    "sex": "M",
+    "place": 13
+   }
+  ],
+  "source": "Google Keep – comunicate Ninja Sport România"
+ }
+]

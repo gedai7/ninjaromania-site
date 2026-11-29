@@ -1,0 +1,6 @@
+dist/
+node_modules/
+.DS_Store
+# date brute (conțin date personale) – nu se urcă niciodată în repo
+raw/
+*.xlsx

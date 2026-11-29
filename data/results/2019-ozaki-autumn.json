@@ -1,0 +1,90 @@
+{
+ "competition": "2019-ozaki-autumn",
+ "source": "Liga Română de Ninja Sport – Clasamente 2019 (Google Drive)",
+ "results": [
+  {
+   "athlete": "cismaru-bacanu-florentin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 1,
+   "lpts": 10
+  },
+  {
+   "athlete": "poienaru-andrei-alin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 2,
+   "lpts": 9
+  },
+  {
+   "athlete": "macrea-alexandru",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 3,
+   "lpts": 8
+  },
+  {
+   "athlete": "kerekes-roland",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 4,
+   "lpts": 7
+  },
+  {
+   "athlete": "cristi-matache",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 5,
+   "lpts": 6
+  },
+  {
+   "athlete": "adrian-nistor",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 6,
+   "lpts": 5
+  },
+  {
+   "athlete": "mathyas",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 7,
+   "lpts": 4
+  },
+  {
+   "athlete": "andrei-canciu",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 8,
+   "lpts": 3
+  },
+  {
+   "athlete": "bartalis-henrietta",
+   "div": "OPEN",
+   "sex": "F",
+   "place": 9,
+   "lpts": 2
+  },
+  {
+   "athlete": "tudor-eusebio-george",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 10,
+   "lpts": 1
+  },
+  {
+   "athlete": "matache-georgica",
+   "div": "OPEN",
+   "sex": "F",
+   "place": 11,
+   "lpts": 0
+  },
+  {
+   "athlete": "grigorescu-razvan",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 12,
+   "lpts": 0
+  }
+ ]
+}

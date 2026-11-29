@@ -1,0 +1,17 @@
+{
+  "_info": "Reguli pentru clasamentul pe sezon (Puncte LRNS). Locul la o etapă: puncte de traseu, apoi timp. Pe sezon contează cele mai bune N−1 etape din N ținute; o etapă marcată final: true se înmulțește cu final_multiplier și intră mereu în calcul.",
+  "scale": [100, 80, 65, 55, 50, 45, 40, 36, 32, 29, 26, 24, 22, 20, 18, 16, 14, 12, 10, 8],
+  "scale_rest": 5,
+  "drop_worst": 1,
+  "final_multiplier": 1.5,
+  "divisions": [
+    { "id": "U7", "label": "Copii U7" },
+    { "id": "U9", "label": "Copii U9" },
+    { "id": "U11", "label": "Copii U11" },
+    { "id": "U13", "label": "Copii U13" },
+    { "id": "U15", "label": "U15" },
+    { "id": "ADULT", "label": "Adulți" },
+    { "id": "ELITE", "label": "Elite" }
+  ],
+  "international_coef": { "mondial": 3, "european": 2, "international": 1.5 }
+}

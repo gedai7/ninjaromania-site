@@ -1,0 +1,76 @@
+{
+ "competition": "2019-get-warrior",
+ "source": "Liga Română de Ninja Sport – Clasamente 2019 (Google Drive)",
+ "results": [
+  {
+   "athlete": "muntean-remus",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 1,
+   "lpts": 10
+  },
+  {
+   "athlete": "atomei-cosmin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 2,
+   "lpts": 9
+  },
+  {
+   "athlete": "macrea-alexandru",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 3,
+   "lpts": 8
+  },
+  {
+   "athlete": "poienaru-andrei-alin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 4,
+   "lpts": 7
+  },
+  {
+   "athlete": "ionescu-cezar",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 5,
+   "lpts": 6
+  },
+  {
+   "athlete": "chitu-andrei",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 6,
+   "lpts": 5
+  },
+  {
+   "athlete": "cristi-matache",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 7,
+   "lpts": 4
+  },
+  {
+   "athlete": "lupsa-dragos",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 8,
+   "lpts": 3
+  },
+  {
+   "athlete": "cismaru-bacanu-florentin",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 9,
+   "lpts": 2
+  },
+  {
+   "athlete": "melnic-dumitru",
+   "div": "OPEN",
+   "sex": "M",
+   "place": 10,
+   "lpts": 1
+  }
+ ]
+}

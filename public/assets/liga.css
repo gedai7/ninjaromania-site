@@ -1,0 +1,83 @@
+/* Stiluri specifice ninjaromania.ro (peste style.css preluat de la ninjasport.ro) */
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-txt{font-size:13px;line-height:1.15;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.nav.nav-liga{grid-template-columns:repeat(8,1fr)}
+@media (max-width:760px){.nav.nav-liga{grid-template-columns:repeat(4,1fr)}.logo-txt{display:none}}
+.preview-bar{background:#3a2a00;color:#ffd77a;text-align:center;font-size:13px;padding:6px 10px;font-weight:400}
+.sub{font-size:1.2em;text-transform:uppercase;letter-spacing:.03em;margin:28px 0 12px;border-left:4px solid var(--red);padding-left:10px}
+.sub small{font-size:.65em;color:var(--muted);font-weight:400;text-transform:none;margin-left:8px}
+.crumbs{font-size:.85em;color:var(--muted);font-weight:400;margin:0 0 6px}.crumbs a{color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.facts span{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:8px 12px;font-weight:400}
+.facts b{display:block;font-size:.72em;text-transform:uppercase;color:var(--red);letter-spacing:.05em}
+.note{background:#1f1606;border-left:4px solid #e0a100;padding:10px 14px;font-weight:400}
+.empty,.src,.rules{color:var(--muted);font-weight:400;font-size:.92em}
+.rules{background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:4px}
+.jump,.tabs,.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.jump a,.tabs a,.filters button{background:#2b2b2b;color:#fff;text-decoration:none;padding:6px 10px;border-radius:3px;font-size:.82em;border:0;font-family:inherit;font-weight:700;cursor:pointer}
+.tabs a.on,.filters button.on,.jump a:hover,.tabs a:hover{background:var(--btn)}
+.tw{overflow-x:auto;margin:0 0 10px}
+table.res{width:100%;border-collapse:collapse;font-size:.92em}
+table.res th{background:#1c1c1c;text-align:left;padding:8px;font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+table.res th a{color:var(--muted)}
+table.res td{padding:7px 8px;border-bottom:1px solid #222;font-weight:400}
+table.res td a{text-decoration:none}table.res td a:hover{color:var(--red)}
+table.res tr:hover td{background:#141414}
+table.res .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.res .tot{font-weight:700;color:#fff}
+table.res .club{color:var(--muted);font-size:.9em}
+table.res .pl{width:64px;font-weight:700;white-space:nowrap}
+table.res td.drop span{text-decoration:line-through;opacity:.45}
+.m{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center;font-size:.85em;color:#000}
+.m1{background:#f2c230}.m2{background:#c9ccd1}.m3{background:#d08a4e}
+.stats,.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 22px}
+.stats div,.kpis div{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px;font-weight:400;font-size:.85em;color:var(--muted);text-transform:uppercase}
+.stats b,.kpis b{display:block;font-size:1.9em;color:#fff;line-height:1.1}
+.kpis b{color:var(--red)}
+.search{display:flex;gap:12px;align-items:center;margin:0 0 12px}
+.search input{flex:1;max-width:420px;background:#111;border:1px solid var(--line);color:#fff;padding:10px 12px;border-radius:4px;font-family:inherit;font-size:1em}
+#qn{color:var(--muted);font-weight:400;font-size:.9em}
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.ev-card,.intl-card{display:flex;flex-direction:column;gap:3px;background:var(--panel);border:1px solid var(--line);border-left:4px solid #555;border-radius:4px;padding:12px;text-decoration:none;font-weight:400}
+.ev-card:hover{border-color:var(--red)}
+.ev-card .d,.intl-card .d{color:var(--red);font-size:.85em;font-weight:700}
+.ev-card b,.intl-card b{font-weight:700}
+.ev-card small,.intl-card small{color:var(--muted)}
+.ev-card .tag{margin-top:6px;font-size:.72em;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.t-etapa{border-left-color:var(--red)}.t-international,.t-international-ocr{border-left-color:#2f7fd6}.t-liga{border-left-color:#e0a100}
+.intl-card{border-left-color:#2f7fd6}.intl-card a{text-decoration:none}.intl-card ul{list-style:none;padding:0;margin:8px 0 0}.intl-card li{margin:4px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.year[hidden],.ev-card[hidden]{display:none}
+.leaders{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:0 0 14px}
+.lead-card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px}
+.lead-card h3{margin:0 0 6px;font-size:.85em;text-transform:uppercase;color:var(--red);letter-spacing:.04em}
+.lead-card ol{margin:0;padding-left:20px;font-weight:400}.lead-card li{margin:3px 0}.lead-card li span{float:right;color:var(--muted)}
+.lead-card a,.winners a{text-decoration:none}
+.winners{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.winners div{background:var(--panel);border:1px solid var(--line);padding:10px;border-radius:4px}
+.winners small{display:block;color:var(--muted);font-weight:400;font-size:.78em;text-transform:uppercase}
+.lead-in{font-weight:400;color:var(--muted);margin-top:-12px}
+.hero-liga{--hero:url('../media/hero.jpg')}
+.hist-teaser p{font-weight:400}
+.eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:20px 0}
+.eras div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--red);padding:12px;font-weight:400}
+.eras b{display:block;color:var(--red)}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid #333;margin-left:30px}
+.timeline li{position:relative;display:flex;gap:16px;padding:0 0 22px 22px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.timeline .y{position:absolute;left:-74px;top:2px;width:56px;text-align:right;color:var(--muted);font-size:.85em}
+.timeline small{color:var(--red);text-transform:uppercase;font-size:.72em;letter-spacing:.05em}
+.timeline h3{margin:2px 0 4px;font-size:1.05em}.timeline h3 a{text-decoration-color:var(--red)}
+.timeline p{margin:0;font-weight:400;color:#ddd}
+.tl-internațional::before{background:#2f7fd6!important}.tl-tv::before{background:#e0a100!important}
+@media (min-width:700px){.timeline{margin-left:80px}}
+@media (max-width:699px){.timeline .y{position:static;width:auto;text-align:left}.timeline li{flex-direction:column;gap:0}}
+.bars{display:flex;align-items:flex-end;gap:8px;height:180px;padding:10px 0;border-bottom:1px solid #333}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar span{width:100%;max-width:46px;background:linear-gradient(var(--red),var(--btn));border-radius:3px 3px 0 0;position:relative}
+.bar i{position:absolute;top:-20px;left:0;right:0;text-align:center;font-style:normal;font-size:.8em}
+.bar b{font-size:.75em;color:var(--muted);margin-top:4px}
+.draft-note{background:#1f1606;border-left:4px solid #e0a100;padding:10px 14px}
+.tbd{background:#3a2a00;color:#ffd77a;padding:1px 6px;border-radius:3px;font-size:.85em;font-weight:700}
+.cta-row{margin-top:20px}
+.next{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);padding:4px 16px 12px;border-radius:4px}
+.next p{font-weight:400}

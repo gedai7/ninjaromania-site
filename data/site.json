@@ -1,0 +1,30 @@
+{
+  "name": "Ninja Sport România",
+  "tagline": "Liga Română de Ninja Sport – sportivi, competiții, clasamente",
+  "url": "https://ninjaromania.ro",
+  "email": "ninjasport.ro@gmail.com",
+  "phone": "0721.012.130",
+  "phone_href": "tel:+40721012130",
+  "gym_url": "https://ninjasport.ro",
+  "registration_url": "",
+  "social": {
+    "facebook": "https://www.facebook.com/NinjaSportRomania",
+    "instagram": "https://www.instagram.com/ninjasport.ro/",
+    "tiktok": "https://www.tiktok.com/@ninjasport.ro"
+  },
+  "nav": [
+    { "label": "Acasă", "href": "/" },
+    { "label": "Competiții", "href": "/competitii/" },
+    { "label": "Clasamente", "href": "/clasamente/" },
+    { "label": "Sportivi", "href": "/sportivi/" },
+    { "label": "Istorie", "href": "/istorie/" },
+    { "label": "Liga", "href": "/liga/" },
+    { "label": "Regulament", "href": "/liga/regulament/" },
+    { "label": "Înscriere", "href": "/inscriere/" }
+  ],
+  "redirects": {
+    "/leaderboard/": "/clasamente/",
+    "/calendar-competitional-2025/": "/competitii/",
+    "/regulament/": "/liga/regulament/"
+  }
+}
