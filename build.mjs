@@ -41,7 +41,7 @@ const displayName = (a) => {
 const ath = Object.fromEntries(athletesArr.filter((a) => mergeTo(a.id) === a.id).map((a) => [a.id, { ...a, name: displayName(a), aliases: [...a.aliases], results: [] }]));
 for (const a of athletesArr) if (mergeTo(a.id) !== a.id) { const t = ath[mergeTo(a.id)]; if (t) { t.aliases.push(a.name, ...a.aliases); t.club ||= a.club; t.nwr ||= a.nwr; } }
 // GET Warrior = numele sub care a concurat Ninja Sport până în 2023
-const clubFor = (id, year) => { const c = ath[id]?.club || ''; return year && +year <= 2023 && /^(GET Warrior|Ninja Sport România)$/.test(c) ? 'Ninja Sport [GET Warrior]' : c === 'GET Warrior' ? 'Ninja Sport [GET Warrior]' : c; };
+const clubFor = (id, year) => { const c = ath[id]?.club || ''; return year && +year <= 2023 && /^(GET Warrior|Ninja Sport România)$/.test(c) ? 'Ninja Sport [GET Warrior]' : c === 'GET Warrior' ? (year ? 'Ninja Sport România' : 'Ninja Sport [GET Warrior]') : c; };
 const compById = Object.fromEntries(comps.map((c) => [c.id, c]));
 
 // rezultatele fiecărei competiții, cu locurile calculate (puncte, apoi timp)
