@@ -2235,5 +2235,149 @@
    0,
    1
   ]
+ },
+ {
+  "id": "alex-40-sibiu",
+  "name": "Alex",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "tiberiu-vl",
+  "name": "Vl Tiberiu",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "ion-40-sibiu",
+  "name": "Ion",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "popsor-iosif-pascu",
+  "name": "Popșor Iosif-Pașcu",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "popa-ionut",
+  "name": "Popa Ionuț",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "okos-zsolt",
+  "name": "Okos Zsolt",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "grig-sibiu",
+  "name": "Grig",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "cs-lehel",
+  "name": "Cs. Lehel",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "sabau-loredana",
+  "name": "Sabău Loredana",
+  "sex": "F",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "cercea-marcela",
+  "name": "Cercea Marcela",
+  "sex": "F",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "persa-alisia",
+  "name": "Persa Alisia",
+  "sex": "F",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "seba-sibiu",
+  "name": "Seba",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "usu-sibiu",
+  "name": "Usu",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "parichi-sara-alexandra",
+  "name": "Parichi Sara Alexandra",
+  "sex": "F",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "cs-david",
+  "name": "Cs. David",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
+ },
+ {
+  "id": "dulinszky-elias",
+  "name": "Dulinszky Elias",
+  "sex": "M",
+  "aliases": [],
+  "family": [
+   0
+  ]
  }
 ]

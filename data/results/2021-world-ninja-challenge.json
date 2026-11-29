@@ -1,0 +1,160 @@
+{
+ "competition": "2021-world-ninja-challenge",
+ "source": "Ninja Master App – leaderboard World Ninja Challenge (OCR Romania | Ozaki Arena), capturi 13.03.2021. Traseu ADULTS (Pro, Master 40+, Amatori) și traseu KIDS. „Seba” apare de două ori la 7U (7 p și 1 p) – păstrat rezultatul mai bun; „Ak” (0 p, fără timp) omis.",
+ "results": [
+  {
+   "athlete": "macrea-alexandru",
+   "div": "PRO",
+   "sex": "M",
+   "pts": 24,
+   "time": 277.36
+  },
+  {
+   "athlete": "muntean-daniel",
+   "div": "PRO",
+   "sex": "M",
+   "pts": 24,
+   "time": 286.39
+  },
+  {
+   "athlete": "alex-40-sibiu",
+   "div": "M40",
+   "sex": "M",
+   "pts": 24,
+   "time": 340.83
+  },
+  {
+   "athlete": "muntean-remus",
+   "div": "PRO",
+   "sex": "M",
+   "pts": 22,
+   "time": 292.18
+  },
+  {
+   "athlete": "cismaru-bacanu-florentin",
+   "div": "PRO",
+   "sex": "M",
+   "pts": 22,
+   "time": 393.01
+  },
+  {
+   "athlete": "tiberiu-vl",
+   "div": "PRO",
+   "sex": "M",
+   "pts": 21,
+   "time": 361.26
+  },
+  {
+   "athlete": "ion-40-sibiu",
+   "div": "M40",
+   "sex": "M",
+   "pts": 21,
+   "time": 450.06
+  },
+  {
+   "athlete": "popsor-iosif-pascu",
+   "div": "AMATEUR",
+   "sex": "M",
+   "pts": 20,
+   "time": 493.5
+  },
+  {
+   "athlete": "popa-ionut",
+   "div": "PRO",
+   "sex": "M",
+   "pts": 19,
+   "time": 329.47
+  },
+  {
+   "athlete": "okos-zsolt",
+   "div": "AMATEUR",
+   "sex": "M",
+   "pts": 18,
+   "time": 363.32
+  },
+  {
+   "athlete": "grig-sibiu",
+   "div": "AMATEUR",
+   "sex": "M",
+   "pts": 16,
+   "time": 361.38
+  },
+  {
+   "athlete": "cs-lehel",
+   "div": "AMATEUR",
+   "sex": "M",
+   "pts": 7,
+   "time": 127.02
+  },
+  {
+   "athlete": "sabau-loredana",
+   "div": "PRO",
+   "sex": "F",
+   "pts": 6,
+   "time": 133.94
+  },
+  {
+   "athlete": "cercea-marcela",
+   "div": "U11",
+   "sex": "F",
+   "pts": 23,
+   "time": 543.43
+  },
+  {
+   "athlete": "persa-alisia",
+   "div": "U15",
+   "sex": "F",
+   "pts": 10,
+   "time": 235.53
+  },
+  {
+   "athlete": "seba-sibiu",
+   "div": "U7",
+   "sex": "M",
+   "pts": 7,
+   "time": 157.46
+  },
+  {
+   "athlete": "usu-sibiu",
+   "div": "KIDSOPEN",
+   "sex": "M",
+   "pts": 6,
+   "time": 157.63
+  },
+  {
+   "athlete": "parichi-sara-alexandra",
+   "div": "U7",
+   "sex": "F",
+   "pts": 5,
+   "time": 119.03
+  },
+  {
+   "athlete": "tudor-stefan-dacian",
+   "div": "U15",
+   "sex": "M",
+   "pts": 4,
+   "time": 81.76
+  },
+  {
+   "athlete": "tudor-radu-alexandru",
+   "div": "U13",
+   "sex": "M",
+   "pts": 2,
+   "time": 9.68
+  },
+  {
+   "athlete": "cs-david",
+   "div": "U11",
+   "sex": "M",
+   "pts": 1,
+   "time": 10.98
+  },
+  {
+   "athlete": "dulinszky-elias",
+   "div": "U9",
+   "sex": "M",
+   "pts": 1,
+   "time": 19.32
+  }
+ ]
+}
