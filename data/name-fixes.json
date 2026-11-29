@@ -1,17 +1,1012 @@
 {
- "_info": "Corecturi de nume. fam = pozițiile cuvintelor care formează numele de familie (de la 0); name = scrierea corectă; merge = id-ul persoanei cu care se unește. Se completează din pagina „Corectare nume sportivi”.",
- "pelllegrini-fabio": {
-  "merge": "pellegrini-fabio"
+ "_info": "Corecturi de nume, preluate din pagina „Corectare nume sportivi”. fam = pozițiile cuvintelor care formează numele de familie (de la 0); name = scrierea corectă; merge = id-ul persoanei cu care se unește. La o unire se afișează numele variantei cu cele mai multe rezultate.",
+ "alexe-catalina": {
+  "fam": [
+   0
+  ]
+ },
+ "apostol-mihalache-zia": {
+  "fam": [
+   0
+  ]
+ },
+ "arnautova-stefaniia": {
+  "fam": [
+   0
+  ]
+ },
+ "arnautu-alexandru": {
+  "fam": [
+   0
+  ]
+ },
+ "arnautu-andrei": {
+  "fam": [
+   0
+  ]
+ },
+ "atomei-cosmin": {
+  "fam": [
+   0
+  ]
+ },
+ "baita-ioan-tiberiu": {
+  "fam": [
+   0
+  ]
+ },
+ "balazs-attila": {
+  "fam": [
+   0
+  ]
+ },
+ "baltaru-stefan": {
+  "fam": [
+   0
+  ]
+ },
+ "bandi-dorka": {
+  "fam": [
+   0
+  ]
+ },
+ "banica-nicholas": {
+  "fam": [
+   0
+  ]
+ },
+ "bara-victor": {
+  "fam": [
+   0
+  ]
+ },
+ "baraitarus-ambra-stefania": {
+  "fam": [
+   0
+  ]
+ },
+ "bartalis-henrietta": {
+  "fam": [
+   0
+  ]
+ },
+ "bartis-akos": {
+  "fam": [
+   0
+  ]
+ },
+ "bende-robert": {
+  "fam": [
+   0
+  ]
+ },
+ "bokarev-roman": {
+  "fam": [
+   0
+  ]
+ },
+ "borisov-axel": {
+  "fam": [
+   0
+  ]
+ },
+ "budurusi-nadia": {
+  "fam": [
+   0
+  ]
+ },
+ "butucaru-han": {
+  "fam": [
+   0
+  ]
+ },
+ "capatina-mihai": {
+  "fam": [
+   0
+  ]
+ },
+ "capatina-toma": {
+  "fam": [
+   0
+  ]
+ },
+ "chitu-andrei": {
+  "fam": [
+   0
+  ]
+ },
+ "chitu-ioan": {
+  "fam": [
+   0
+  ]
+ },
+ "cismaru-bacanu-florentin": {
+  "fam": [
+   0
+  ]
+ },
+ "cismas-andrei-cristian": {
+  "fam": [
+   0
+  ]
+ },
+ "coman-robert": {
+  "fam": [
+   0
+  ]
+ },
+ "costache-sorin": {
+  "fam": [
+   0
+  ]
+ },
+ "cristea-iarina": {
+  "fam": [
+   0
+  ]
+ },
+ "dacian": {
+  "fam": [
+   0
+  ],
+  "merge": "tudor-stefan-dacian"
+ },
+ "dancu-matei": {
+  "fam": [
+   0
+  ]
+ },
+ "docze-anita": {
+  "fam": [
+   0
+  ]
+ },
+ "dovleacu-florin": {
+  "fam": [
+   0
+  ]
+ },
+ "duica-ana": {
+  "fam": [
+   0
+  ]
+ },
+ "dumitru-albert": {
+  "fam": [
+   0
+  ]
+ },
+ "dumitru-alexandra": {
+  "fam": [
+   0
+  ]
+ },
+ "dumitru-davic": {
+  "fam": [
+   0
+  ]
+ },
+ "dumitru-eduard": {
+  "fam": [
+   0
+  ]
+ },
+ "dumitru-luca": {
+  "fam": [
+   0
+  ]
+ },
+ "eker-zeki": {
+  "fam": [
+   0
+  ]
+ },
+ "epurescu-eduard": {
+  "fam": [
+   0
+  ]
+ },
+ "farkas-albert": {
+  "fam": [
+   0
+  ]
+ },
+ "fazakas-lara": {
+  "fam": [
+   0
+  ]
+ },
+ "georgescu-emma": {
+  "fam": [
+   0
+  ]
+ },
+ "georgescu-vlad": {
+  "fam": [
+   0
+  ]
+ },
+ "gherman-eduard-constantin": {
+  "fam": [
+   0
+  ]
+ },
+ "goroaia-vlad-mihai": {
+  "fam": [
+   0
+  ]
+ },
+ "grama-filip-matei": {
+  "fam": [
+   0
+  ]
+ },
+ "grigorescu-razvan": {
+  "fam": [
+   0
+  ]
+ },
+ "grosu-mihaita": {
+  "fam": [
+   0
+  ]
+ },
+ "haidu-daria-maria": {
+  "fam": [
+   0
+  ]
+ },
+ "haidu-darius-matei": {
+  "fam": [
+   0
+  ]
+ },
+ "iannone-eddie": {
+  "fam": [
+   0
+  ]
+ },
+ "iannone-nathan": {
+  "fam": [
+   0
+  ]
+ },
+ "iannone-siria": {
+  "fam": [
+   0
+  ]
+ },
+ "ilinca-florin": {
+  "fam": [
+   0
+  ]
+ },
+ "ilinca-paun": {
+  "fam": [
+   0
+  ]
+ },
+ "ionescu-cezar": {
+  "fam": [
+   0
+  ]
+ },
+ "iordan-dan": {
+  "fam": [
+   0
+  ]
+ },
+ "irimia-noris-borali": {
+  "fam": [
+   0
+  ],
+  "merge": "norris-irimia"
+ },
+ "istvanfi-reka": {
+  "fam": [
+   0
+  ]
+ },
+ "kartis-sarah": {
+  "fam": [
+   0
+  ]
+ },
+ "kerekes-roland": {
+  "fam": [
+   0
+  ]
+ },
+ "kis-ilka": {
+  "fam": [
+   0
+  ]
+ },
+ "laszlo-victoria": {
+  "fam": [
+   0
+  ]
+ },
+ "lesan-valentin": {
+  "fam": [
+   0
+  ]
+ },
+ "limbovici-florin": {
+  "fam": [
+   0
+  ]
+ },
+ "lipan-lucas-andrei": {
+  "fam": [
+   0
+  ]
+ },
+ "lipan-selena-andreea": {
+  "fam": [
+   0
+  ]
+ },
+ "lungu-cristina": {
+  "fam": [
+   0
+  ]
+ },
+ "lungu-iris": {
+  "fam": [
+   0
+  ]
+ },
+ "lungu-iulian": {
+  "fam": [
+   0
+  ]
+ },
+ "lungu-radu-mihai": {
+  "fam": [
+   0
+  ]
+ },
+ "lupean-timi": {
+  "fam": [
+   0
+  ]
+ },
+ "lupsa-dragos": {
+  "fam": [
+   0
+  ]
+ },
+ "lupu-lucian": {
+  "fam": [
+   0
+  ]
+ },
+ "lupu-stefan": {
+  "fam": [
+   0
+  ]
+ },
+ "macari-constantin": {
+  "fam": [
+   0
+  ]
+ },
+ "macari-daria": {
+  "fam": [
+   0
+  ],
+  "merge": "macarie-daria"
+ },
+ "macari-vlad": {
+  "fam": [
+   0
+  ],
+  "merge": "vlad-macarie"
+ },
+ "macarie-daria": {
+  "fam": [
+   0
+  ]
+ },
+ "macrea-alexandru": {
+  "fam": [
+   0
+  ]
+ },
+ "manciu-alexandru": {
+  "fam": [
+   0
+  ]
+ },
+ "marinescu-maria": {
+  "fam": [
+   0
+  ]
+ },
+ "matache": {
+  "fam": [
+   0
+  ],
+  "merge": "matache-cristinel-nicusor"
+ },
+ "matache-cristinel-nicusor": {
+  "fam": [
+   0
+  ]
+ },
+ "matache-diana-elena": {
+  "fam": [
+   0
+  ]
+ },
+ "matache-georgica": {
+  "fam": [
+   0
+  ]
+ },
+ "matache-sofia-maria": {
+  "fam": [
+   0
+  ]
+ },
+ "mateescu-stefan": {
+  "fam": [
+   0
+  ]
+ },
+ "mathyas": {
+  "fam": [
+   0
+  ]
+ },
+ "maticiuc-andrei-marius": {
+  "fam": [
+   0
+  ]
+ },
+ "melnic-dumitru": {
+  "fam": [
+   0
+  ]
+ },
+ "micu-alexandra": {
+  "fam": [
+   0
+  ]
+ },
+ "mihai-vlad": {
+  "fam": [
+   0
+  ]
+ },
+ "mihaita": {
+  "fam": [
+   0
+  ],
+  "merge": "grosu-mihaita"
+ },
+ "mihalachi-mihai": {
+  "fam": [
+   0
+  ]
+ },
+ "mircea-patrick-stefan": {
+  "fam": [
+   0
+  ]
+ },
+ "mitran-filip-alexis": {
+  "fam": [
+   0
+  ]
+ },
+ "muntean-daniel": {
+  "fam": [
+   0
+  ]
+ },
+ "muntean-remus": {
+  "fam": [
+   0
+  ]
+ },
+ "neagoe-dragos": {
+  "fam": [
+   0
+  ]
+ },
+ "neagu-ioana": {
+  "fam": [
+   0
+  ]
+ },
+ "neculau-rebeca": {
+  "fam": [
+   0
+  ]
+ },
+ "nedelcu-rares": {
+  "fam": [
+   0
+  ]
+ },
+ "nedelea-sara": {
+  "fam": [
+   0
+  ]
+ },
+ "nedelea-taisia": {
+  "fam": [
+   0
+  ]
+ },
+ "nitulescu-toma": {
+  "fam": [
+   0
+  ]
+ },
+ "onuta-sophia": {
+  "fam": [
+   0
+  ]
+ },
+ "opra-dora": {
+  "fam": [
+   0
+  ]
+ },
+ "panduru-david-jason": {
+  "fam": [
+   0
+  ]
+ },
+ "pellegrini-fabio": {
+  "fam": [
+   0
+  ],
+  "merge": "pelllegrini-fabio"
+ },
+ "petre-razvan-alexandru": {
+  "fam": [
+   0
+  ]
+ },
+ "poienaru-andrei-alin": {
+  "fam": [
+   0
+  ]
+ },
+ "popescu-anastasia": {
+  "fam": [
+   0
+  ]
+ },
+ "popescu-bogdan": {
+  "fam": [
+   0
+  ]
+ },
+ "poroineanu-maria": {
+  "fam": [
+   0
+  ]
+ },
+ "presecan-alex": {
+  "fam": [
+   0
+  ]
+ },
+ "racu-dima": {
+  "fam": [
+   0
+  ]
+ },
+ "racu-otilia": {
+  "fam": [
+   0
+  ]
+ },
+ "radi-alma": {
+  "fam": [
+   0
+  ]
+ },
+ "radi-magda": {
+  "fam": [
+   0
+  ]
+ },
+ "radulescu-cristina": {
+  "fam": [
+   0
+  ]
+ },
+ "radulescu-mihai": {
+  "fam": [
+   0
+  ]
+ },
+ "ramona-cuciuch": {
+  "fam": [
+   0
+  ]
+ },
+ "rukina-tatiana": {
+  "fam": [
+   0
+  ]
+ },
+ "sacal-alexandra": {
+  "fam": [
+   0
+  ]
+ },
+ "sacal-antonia-lorelai": {
+  "fam": [
+   0
+  ]
+ },
+ "sarkany-flora": {
+  "fam": [
+   0
+  ]
+ },
+ "sarkany-regina": {
+  "fam": [
+   0
+  ]
+ },
+ "sarkany-roza": {
+  "fam": [
+   0
+  ]
+ },
+ "sarkany-soma": {
+  "fam": [
+   0
+  ]
+ },
+ "savoiu-sasha": {
+  "fam": [
+   0
+  ]
+ },
+ "savoiu-seba": {
+  "fam": [
+   0
+  ]
+ },
+ "spataru-andreea": {
+  "fam": [
+   0
+  ]
+ },
+ "stan-ionut-laurentiu": {
+  "fam": [
+   0
+  ]
+ },
+ "stavar-andreea": {
+  "fam": [
+   0
+  ]
+ },
+ "stoica-diana-andreea": {
+  "fam": [
+   0
+  ]
+ },
+ "stoichitescu-lara": {
+  "fam": [
+   0
+  ]
+ },
+ "stoiciu-costin-valentin": {
+  "fam": [
+   0
+  ]
+ },
+ "tiganila-eric-adrian": {
+  "fam": [
+   0
+  ]
+ },
+ "tudor-eusebio-george": {
+  "fam": [
+   0
+  ]
+ },
+ "tudor-moga": {
+  "fam": [
+   0
+  ]
+ },
+ "tudor-radu-alexandru": {
+  "fam": [
+   0
+  ]
+ },
+ "tudor-stefan-dacian": {
+  "fam": [
+   0
+  ]
+ },
+ "tudorica-amza": {
+  "fam": [
+   0
+  ]
+ },
+ "tudorica-beatrix": {
+  "fam": [
+   0
+  ]
+ },
+ "tudorica-eliza": {
+  "fam": [
+   0
+  ]
+ },
+ "tudorica-florin": {
+  "fam": [
+   0
+  ]
+ },
+ "ursu-ema": {
+  "fam": [
+   0
+  ]
+ },
+ "ursu-petru": {
+  "fam": [
+   0
+  ]
+ },
+ "vasilescu-dragos-gabriel": {
+  "fam": [
+   0
+  ]
+ },
+ "vlad-ariana": {
+  "fam": [
+   0
+  ]
+ },
+ "vlad-nicoleta": {
+  "fam": [
+   0
+  ]
+ },
+ "voicu-lucian": {
+  "fam": [
+   0
+  ]
+ },
+ "vornicescu-lucas": {
+  "fam": [
+   0
+  ]
+ },
+ "adam-ghitiu": {
+  "fam": [
+   1
+  ]
+ },
+ "adrian-nistor": {
+  "fam": [
+   1
+  ]
+ },
+ "aleksandr-rukin": {
+  "fam": [
+   1
+  ]
+ },
+ "alex-m": {
+  "fam": [
+   1
+  ],
+  "merge": "alex-manciu"
+ },
+ "alex-manciu": {
+  "fam": [
+   0
+  ],
+  "merge": "manciu-alexandru",
+  "name": "Manciu Alexandru"
+ },
+ "alexandru-andrei": {
+  "fam": [
+   1
+  ]
+ },
+ "ana-maria-vladescu": {
+  "fam": [
+   1
+  ]
+ },
+ "anastasiia-sidorkina": {
+  "fam": [
+   1
+  ]
+ },
+ "anca-rosca": {
+  "fam": [
+   1
+  ]
+ },
+ "andrei-canciu": {
+  "fam": [
+   1
+  ]
+ },
+ "andrei-deyu": {
+  "fam": [
+   1
+  ]
+ },
+ "cristi-matache": {
+  "fam": [
+   1
+  ],
+  "merge": "matache"
+ },
+ "daniel-crintea": {
+  "fam": [
+   1
+  ]
+ },
+ "daria-scutaru": {
+  "fam": [
+   1
+  ]
  },
  "elena-spataru": {
   "fam": [
    1
   ]
  },
- "alex-m": {
-  "merge": "manciu-alexandru"
+ "florin-dovleac": {
+  "fam": [
+   1
+  ],
+  "merge": "dovleacu-florin"
  },
- "alex-manciu": {
-  "merge": "manciu-alexandru"
+ "georgescu-pavel": {
+  "fam": [
+   1
+  ]
+ },
+ "ghitiu-bratescu-filip": {
+  "fam": [
+   1
+  ]
+ },
+ "iulia-raducea": {
+  "fam": [
+   1
+  ]
+ },
+ "iulian-ivanus": {
+  "fam": [
+   1
+  ]
+ },
+ "leon-arnautov": {
+  "fam": [
+   1
+  ]
+ },
+ "lucas-dragnea": {
+  "fam": [
+   1
+  ]
+ },
+ "madalin-colezea": {
+  "fam": [
+   1
+  ]
+ },
+ "mara-caldarus": {
+  "fam": [
+   1
+  ]
+ },
+ "mihai-vasilescu": {
+  "fam": [
+   1
+  ],
+  "merge": "mihai-v"
+ },
+ "noam-chizik": {
+  "fam": [
+   1
+  ]
+ },
+ "norris-irimia": {
+  "fam": [
+   1
+  ]
+ },
+ "purda-nicoara-elena-luna-maria": {
+  "fam": [
+   1
+  ]
+ },
+ "radu-alexandru-ionescu": {
+  "fam": [
+   1
+  ]
+ },
+ "simina-irimia": {
+  "fam": [
+   1
+  ]
+ },
+ "stefan-capatineanu": {
+  "fam": [
+   1
+  ]
+ },
+ "stefan-ciprian-popescu": {
+  "fam": [
+   1
+  ]
+ },
+ "theodor-meirosu": {
+  "fam": [
+   1
+  ]
+ },
+ "toma-neagu": {
+  "fam": [
+   1
+  ]
+ },
+ "varvara-holliak": {
+  "fam": [
+   1
+  ]
+ },
+ "vera-zamsa": {
+  "fam": [
+   1
+  ]
+ },
+ "vlad-macarie": {
+  "fam": [
+   1
+  ]
+ },
+ "vladimir-pavel-slovoiu": {
+  "fam": [
+   1
+  ]
+ },
+ "zian-gheorghita": {
+  "fam": [
+   1
+  ]
+ },
+ "zold-borbath-milan": {
+  "fam": [
+   1
+  ]
+ },
+ "sabrina-ioana-bunescu": {
+  "fam": [
+   2
+  ]
+ },
+ "teodor-alexandru-neagu": {
+  "fam": [
+   2
+  ]
+ },
+ "pelllegrini-fabio": {
+  "name": "Pellegrini Fabio",
+  "fam": [
+   0
+  ]
  }
 }

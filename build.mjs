@@ -38,7 +38,18 @@ const displayName = (a) => {
   const fam = (f.fam ?? a.family ?? [0]).filter((i) => i < w.length);
   return [...fam.map((i) => w[i]), ...w.filter((_, i) => !fam.includes(i))].join(' ');
 };
-const ath = Object.fromEntries(athletesArr.filter((a) => mergeTo(a.id) === a.id).map((a) => [a.id, { ...a, name: displayName(a), aliases: [...a.aliases], results: [] }]));
+// la o unire, numele afișat e al variantei cu cele mai multe rezultate (la egalitate, cel mai complet)
+const rawCount = {};
+for (const f of fs.readdirSync('data/results')) for (const r of R('data/results/' + f).results) rawCount[r.athlete] = (rawCount[r.athlete] || 0) + 1;
+for (const e of intl) for (const r of e.results) rawCount[r.athlete] = (rawCount[r.athlete] || 0) + 1;
+const groupBest = {};
+for (const a of athletesArr) {
+  const root = mergeTo(a.id), cur = groupBest[root];
+  const score = (x) => [fixes[x.id]?.name ? 1 : 0, rawCount[x.id] || 0, x.name.split(/\s+/).length];
+  const better = !cur || (() => { const A = score(a), B = score(cur); for (let i = 0; i < 3; i++) if (A[i] !== B[i]) return A[i] > B[i]; return false; })();
+  if (better) groupBest[root] = a;
+}
+const ath = Object.fromEntries(athletesArr.filter((a) => mergeTo(a.id) === a.id).map((a) => [a.id, { ...a, name: displayName(groupBest[a.id] || a), aliases: [...a.aliases], results: [] }]));
 for (const a of athletesArr) if (mergeTo(a.id) !== a.id) { const t = ath[mergeTo(a.id)]; if (t) { t.aliases.push(a.name, ...a.aliases); t.club ||= a.club; t.nwr ||= a.nwr; } }
 // GET Warrior = numele sub care a concurat Ninja Sport până în 2023
 const clubFor = (id, year) => { const c = ath[id]?.club || ''; return year && +year <= 2023 && /^(GET Warrior|Ninja Sport România)$/.test(c) ? 'Ninja Sport [GET Warrior]' : c === 'GET Warrior' ? (year ? 'Ninja Sport România' : 'Ninja Sport [GET Warrior]') : c; };
