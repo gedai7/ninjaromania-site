@@ -42,8 +42,7 @@
   "type": "etapa",
   "date": "2026-02-07",
   "name": "Campionatul Ninja Sport 2026 – Etapa 1",
-  "location": "Sala Ninja Sport, București",
-  "note": "La adulți și U15 etapa s-a desfășurat pe stații (Stage 1). Punctajul afișat este cel de la Stage 1 și nu se poate compara cu cel de la celelalte etape. Etapa a avut și o finală, încă neintrodusă."
+  "location": "Sala Ninja Sport, București"
  },
  {
   "id": "2025-e5",
@@ -52,8 +51,7 @@
   "type": "etapa",
   "date": "2025-12-13",
   "name": "Campionatul Ninja Sport 2025 – Etapa 5",
-  "location": "Sala Ninja Sport, București",
-  "note": "Pentru U15 și adulți, punctajele acestei etape nu sunt completate în foaia de punctaj."
+  "location": "Sala Ninja Sport, București"
  },
  {
   "id": "2025-e4",
@@ -125,8 +123,7 @@
   "type": "etapa",
   "date": "2024-06-01",
   "name": "Campionatul Ninja Sport 2024 – Etapa 3",
-  "location": "Sala Ninja Sport, București",
-  "note": "Pe foaia de punctaj nu s-au trecut timpii, așa că la puncte egale locul este împărțit."
+  "location": "Sala Ninja Sport, București"
  },
  {
   "id": "2024-e2",
@@ -135,8 +132,7 @@
   "type": "etapa",
   "date": "2024-04-20",
   "name": "Campionatul Ninja Sport 2024 – Etapa 2",
-  "location": "",
-  "note": "Rezultatele acestei etape nu au fost încă găsite. Data este aproximativă."
+  "location": ""
  },
  {
   "id": "2024-e1",

@@ -222,6 +222,45 @@
   "source": "Google Keep – comunicate Ninja Sport România"
  },
  {
+  "id": "2025-jamor-ocr-ec",
+  "date": "2025-06-25",
+  "name": "Campionatul European OCR 2025",
+  "location": "Jamor (Lisabona), Portugalia",
+  "type": "ocr",
+  "results": [
+   {
+    "athlete": "elena-spataru",
+    "div": "Standard 5 km – grupa de vârstă",
+    "sex": "F",
+    "place": 2
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "Standard 5 km – grupa de vârstă",
+    "sex": "F",
+    "place": 3
+   }
+  ],
+  "source": "Google Keep – comunicate Ninja Sport România"
+ },
+ {
+  "date_approx": true,
+  "id": "2026-mantova-ocr-400",
+  "date": "2026-06-01",
+  "name": "Campionatul European OCR 400 m",
+  "location": "Mantova, Italia",
+  "type": "ocr",
+  "results": [
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "400 m – grupa de vârstă",
+    "sex": "M",
+    "place": 3
+   }
+  ],
+  "source": "Google Keep – comunicate Ninja Sport România"
+ },
+ {
   "id": "2025-hvar-spartan",
   "date": "2025-10-11",
   "name": "Campionatul Mondial Spartan 100 m & Sprint",

@@ -20,7 +20,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const L = (p) => (p.startsWith('/') ? BASE + p : p);
 const ver = (u) => { try { return L(u) + '?v=' + createHash('md5').update(fs.readFileSync('public' + u)).digest('hex').slice(0, 8); } catch { return L(u); } };
 const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
-const fdate = (d) => { const [y, m, z] = d.split('-').map(Number); return `${z} ${LUNI[m - 1]} ${y}`; };
+const fdate = (d, approx) => { const [y, m, z] = d.split('-').map(Number); return approx ? `${LUNI[m - 1]} ${y}` : `${z} ${LUNI[m - 1]} ${y}`; };
 const ftime = (s) => { if (s == null) return '–'; const m = Math.floor(s / 60), r = s - m * 60; return `${m}:${r.toFixed(2).padStart(5, '0')}`; };
 const DIVS = Object.fromEntries(seasonsCfg.divisions.map((d) => [d.id, d.label]));
 const divLabel = (div, sex) => (div === 'OPEN' ? 'Open' : `${DIVS[div] || div} ${sex === 'F' ? 'fete' : 'băieți'}`).replace(/(Adulți|Elite) fete/, '$1 – femei').replace(/(Adulți|Elite) băieți/, '$1 – bărbați');
@@ -161,7 +161,6 @@ for (const c of comps) {
     body: `<p class="crumbs"><a href="/competitii/">Competiții</a> › ${c.season}</p>
 <h1 class="page-title">${esc(c.name)}</h1>
 <div class="facts"><span><b>Data</b>${fdate(c.date)}</span>${c.location ? `<span><b>Locație</b>${esc(c.location)}</span>` : ''}<span><b>Tip</b>${typeLabel[c.type]}</span>${n ? `<span><b>Participanți</b>${n}</span>` : ''}</div>
-${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
 ${groups.length ? `<div class="jump">${groups.map(([k]) => `<a href="#${k.replace('|', '-')}">${divLabel(...k.split('|'))}</a>`).join('')}</div>` + groups.map(([k, list]) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))} <small>${list.length} sportivi</small></h2>${resultsTable(c, list, k)}</section>`).join('') : `<p class="empty">Rezultatele acestei competiții nu au fost încă introduse în baza de date.</p>`}`,
   });
 }
@@ -170,7 +169,7 @@ for (const ev of intl) {
     title: ev.name, active: '/competitii/', desc: `${ev.name}, ${ev.location} – rezultatele sportivilor români.`,
     body: `<p class="crumbs"><a href="/competitii/">Competiții</a> › Internațional</p>
 <h1 class="page-title">${esc(ev.name)}</h1>
-<div class="facts"><span><b>Data</b>${fdate(ev.date)}</span><span><b>Locație</b>${esc(ev.location)}</span><span><b>Tip</b>${typeLabel[ev.type]}</span><span><b>Sportivi români</b>${new Set(ev.results.map((r) => r.athlete)).size}</span></div>
+<div class="facts"><span><b>Data</b>${fdate(ev.date, ev.date_approx)}</span><span><b>Locație</b>${esc(ev.location)}</span><span><b>Tip</b>${typeLabel[ev.type]}</span><span><b>Sportivi români</b>${new Set(ev.results.map((r) => r.athlete)).size}</span></div>
 <div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th>Categorie / probă</th></tr></thead><tbody>${[...ev.results].sort((a, b) => (a.place ?? 999) - (b.place ?? 999)).map((r) => `<tr><td class="pl">${medal(r.place)}</td><td>${aLink(r.athlete)}</td><td>${esc(r.div || '')}</td></tr>`).join('')}</tbody></table></div>
 <p class="src">Sursa: ${esc(ev.source)}. Clasamentul complet se găsește la organizator.</p>`,
   });
@@ -178,7 +177,7 @@ for (const ev of intl) {
 {
   const byYear = {};
   for (const e of allEvents) (byYear[e.date.slice(0, 4)] ||= []).push(e);
-  const card = (e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${fdate(e.date)}</span><b>${esc(e.name)}</b><small>${esc(e.location || '')}</small><span class="tag">${typeLabel[e.type]}</span></a>`;
+  const card = (e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${fdate(e.date, e.date_approx)}</span><b>${esc(e.name)}</b><small>${esc(e.location || '')}</small><span class="tag">${typeLabel[e.type]}</span></a>`;
   page('/competitii/', {
     title: 'Competiții', active: '/competitii/', desc: 'Calendarul și arhiva competițiilor de ninja din România, plus participările echipei României la competiții internaționale.',
     body: `<h1 class="page-title">Competiții</h1>
@@ -300,7 +299,7 @@ ${site.registration_url ? `<p><a class="btn" href="${site.registration_url}" tar
 <div class="kpis"><div><b>${athList.length}</b>sportivi</div><div><b>${comps.filter((c) => c.hasResults).length + intl.length}</b>competiții cu rezultate</div><div><b>${seasons.length}</b>sezoane de ligă</div><div><b>${intl.length}</b>competiții internaționale</div></div>
 ${lastStage ? `<section><h2 class="page-title">Ultima etapă</h2><p class="lead-in">${cLink(lastStage)} · ${fdate(lastStage.date)}</p><div class="winners">${Object.entries(lastStage.groups).sort((a, b) => divKey(a[0]) - divKey(b[0])).map(([k, l]) => `<div><small>${divLabel(...k.split('|'))}</small>${aLink(l[0].athlete)}</div>`).join('')}</div></section>` : ''}
 <section><h2 class="page-title">Liderii sezonului ${seasons[0]}</h2><div class="leaders">${leaders}</div><p><a class="btn" href="/clasamente/">Clasamentul complet</a></p></section>
-<section><h2 class="page-title">Echipa României</h2><div class="ev-grid">${intlLatest.map((ev) => `<div class="intl-card"><span class="d">${fdate(ev.date)}</span><a href="/competitii/${ev.id}/"><b>${esc(ev.name)}</b></a><small>${esc(ev.location)}</small><ul>${podium(ev)}</ul></div>`).join('')}</div><p><a class="btn btn-dark" href="/clasamente/international/">Lotul internațional</a></p></section>
+<section><h2 class="page-title">Echipa României</h2><div class="ev-grid">${intlLatest.map((ev) => `<div class="intl-card"><span class="d">${fdate(ev.date, ev.date_approx)}</span><a href="/competitii/${ev.id}/"><b>${esc(ev.name)}</b></a><small>${esc(ev.location)}</small><ul>${podium(ev)}</ul></div>`).join('')}</div><p><a class="btn btn-dark" href="/clasamente/international/">Lotul internațional</a></p></section>
 <section class="hist-teaser"><h2 class="page-title">Din 2014</h2><p>De la prima structură de obstacole construită într-o curte, la emisiunea Ninja Warrior România și la podiumuri europene. <a href="/istorie/">Citește istoria ninja în România →</a></p></section>`,
   });
 }

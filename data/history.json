@@ -1,32 +1,194 @@
 {
-  "intro": "Sportul ninja a ajuns în România în 2014 ca un proiect de curte: câteva obstacole construite de mână, după modelul emisiunilor japoneze SASUKE și American Ninja Warrior. Între timp au apărut săli dedicate, o ligă națională cu etape în fiecare sezon și sportivi români pe podiumurile competițiilor europene.",
-  "eras": [
-    { "years": "2014–2017", "title": "Începuturile: GET Warrior și competițiile din curte" },
-    { "years": "2018–2021", "title": "Televiziunea, prima sală și Liga Română de Ninja Sport" },
-    { "years": "2022–2023", "title": "Sala Ninja Sport și primele competiții internaționale" },
-    { "years": "2024–azi", "title": "Campionatul Ninja Sport și echipa României" }
-  ],
-  "events": [
-    { "year": 2014, "date": "octombrie", "title": "Prima structură de obstacole în stil Ninja Warrior", "text": "Sub numele GET Warrior se construiește prima structură modulară de obstacole ninja din România. Inițiatorul ei este George Eusebio Tudor, antrenor și practicant de arte marțiale.", "tag": "pionierat" },
-    { "year": 2015, "date": "14 februarie", "title": "Prima competiție", "text": "Primul concurs în stil Ninja Warrior are loc în sala CrossFit Groove din București.", "tag": "competiție", "link": "/competitii/2015-prima-competitie/" },
-    { "year": 2015, "date": "mai", "title": "Showroom în Piața Constituției", "text": "Obstacolele sunt prezentate publicului larg într-un eveniment organizat împreună cu Mega Image.", "tag": "eveniment" },
-    { "year": 2016, "date": "august – septembrie", "title": "NWR Backyard, edițiile I și II", "text": "Au loc primele competiții „de curte”, din care se formează prima comunitate de sportivi ninja din țară.", "tag": "competiție", "link": "/competitii/2016-backyard-1/" },
-    { "year": 2017, "date": "aprilie – septembrie", "title": "Ninja la cursele cu obstacole", "text": "Obstacolele GET Warrior apar la Asaltul Lupilor, Ultimate Mudness și Mud Run, iar sportul ninja ajunge la publicul curselor de tip OCR.", "tag": "eveniment" },
-    { "year": 2018, "date": "martie – decembrie", "title": "Ninja Warrior România la televizor", "text": "Pro TV produce emisiunea Ninja Warrior România, filmată în august și difuzată în decembrie, în 8 episoade. Aproximativ o treime dintre concurenți s-au pregătit pe obstacolele GET Warrior.", "tag": "tv" },
-    { "year": 2019, "date": "2019", "title": "Prima sală de ninja din România", "text": "Într-un depozit din Otopeni se deschide prima sală dedicată sportului ninja.", "tag": "sală" },
-    { "year": 2019, "date": "martie – noiembrie", "title": "Primul clasament al Ligii Române de Ninja Sport", "text": "Patru competiții (Ozaki Arena Sibiu, Romanian Ninja Challenge la Târgu Secuiesc, GET Warrior la Otopeni și Ozaki Autumn Challenge) intră într-un clasament comun pe sezon.", "tag": "ligă", "link": "/clasamente/2019/" },
-    { "year": 2020, "date": "2020", "title": "Imperiul Leilor", "text": "Sportivii ninja participă la emisiunea Imperiul Leilor.", "tag": "tv" },
-    { "year": 2021, "date": "martie", "title": "World Ninja Challenge, Sibiu", "text": "Ozaki Arena găzduiește World Ninja Challenge, organizat împreună cu OCR Romania și Liga Română de Ninja Sport.", "tag": "competiție", "link": "/competitii/2021-world-ninja-challenge/" },
-    { "year": 2022, "date": "26 martie", "title": "Se deschide sala Ninja Sport", "text": "Se deschide cea mai mare sală de sporturi cu obstacole din România.", "tag": "sală" },
-    { "year": 2022, "date": "iunie – iulie", "title": "Primul Campionat European OCR și GET Warrior Ninja Challenge", "text": "Sportivii români concurează la Campionatul European OCR de la Val di Fiemme, iar la București are loc GET Warrior Ninja Challenge.", "tag": "internațional" },
-    { "year": 2023, "date": "mai", "title": "Ninja World Cup, Świecie", "text": "Prima participare a sportivilor români la o etapă a Cupei Mondiale de Ninja, în Polonia.", "tag": "internațional" },
-    { "year": 2023, "date": "iunie – decembrie", "title": "Seria GET Warrior", "text": "GET Warrior Junior, Women Empowered și X-mas Challenge aduc la start copii, femei și adulți începători.", "tag": "competiție" },
-    { "year": 2024, "date": "februarie – decembrie", "title": "Campionatul Ninja Sport: 6 etape", "text": "Se dispută primul campionat în sală, cu etape pe parcursul întregului an și categorii de la U7 la adulți.", "tag": "ligă", "link": "/clasamente/2024/" },
-    { "year": 2024, "date": "martie – octombrie", "title": "Echipa României în străinătate", "text": "Sportivii români concurează la Jungle Ninja European Championship (Płock), la finala mondială UNAA de la Anaheim (SUA), la World Cup OCR 100 m (Montagnana) și la Spartan 100 m (Hvar).", "tag": "internațional" },
-    { "year": 2025, "date": "ianuarie – noiembrie", "title": "Primele podiumuri europene", "text": "Sportivii români urcă pe podium la European Ninja Challenge 2 din Caen. La primul Campionat European de Ninja, de la Cracovia, Alexandra Dumitru devine vicecampioană europeană.", "tag": "internațional", "link": "/competitii/2025-krakow-nec/" },
-    { "year": 2025, "date": "februarie – decembrie", "title": "Campionatul Ninja Sport: 5 etape", "text": "Al doilea sezon al campionatului în sală.", "tag": "ligă", "link": "/clasamente/2025/" },
-    { "year": 2026, "date": "ianuarie", "title": "Global Ninja Challenge, Caen", "text": "Echipa României aduce acasă un titlu (Nadia Buduruși, Master F) și cinci locuri 2–3.", "tag": "internațional", "link": "/competitii/2026-caen-gnc/" },
-    { "year": 2026, "date": "martie", "title": "Global Ninja Challenge UNAA la București", "text": "Pentru prima dată se organizează la București o competiție din circuitul UNAA.", "tag": "competiție" },
-    { "year": 2026, "date": "iulie", "title": "Certificare UNAA pentru antrenori", "text": "Lavinia Filip obține certificarea UNAA Coach Level 1 Ninja.", "tag": "ligă" }
-  ]
+ "intro": "Sportul ninja a ajuns în România în 2014 ca un proiect de curte: câteva obstacole construite de mână, după modelul emisiunilor japoneze SASUKE și American Ninja Warrior. Între timp au apărut săli dedicate, o ligă națională cu etape în fiecare sezon și sportivi români pe podiumurile competițiilor europene.",
+ "eras": [
+  {
+   "years": "2014–2017",
+   "title": "Începuturile: GET Warrior și competițiile din curte"
+  },
+  {
+   "years": "2018–2021",
+   "title": "Televiziunea, prima sală și Liga Română de Ninja Sport"
+  },
+  {
+   "years": "2022–2023",
+   "title": "Sala Ninja Sport și primele competiții internaționale"
+  },
+  {
+   "years": "2024–azi",
+   "title": "Campionatul Ninja Sport și echipa României"
+  }
+ ],
+ "events": [
+  {
+   "year": 2014,
+   "date": "octombrie",
+   "title": "Prima structură de obstacole în stil Ninja Warrior",
+   "text": "Sub numele GET Warrior se construiește prima structură modulară de obstacole ninja din România. Inițiatorul ei este George Eusebio Tudor, antrenor și practicant de arte marțiale.",
+   "tag": "pionierat"
+  },
+  {
+   "year": 2015,
+   "date": "14 februarie",
+   "title": "Prima competiție",
+   "text": "Primul concurs în stil Ninja Warrior are loc în sala CrossFit Groove din București.",
+   "tag": "competiție",
+   "link": "/competitii/2015-prima-competitie/"
+  },
+  {
+   "year": 2015,
+   "date": "mai",
+   "title": "Showroom în Piața Constituției",
+   "text": "Obstacolele sunt prezentate publicului larg într-un eveniment organizat împreună cu Mega Image.",
+   "tag": "eveniment"
+  },
+  {
+   "year": 2016,
+   "date": "august – septembrie",
+   "title": "NWR Backyard, edițiile I și II",
+   "text": "Au loc primele competiții „de curte”, din care se formează prima comunitate de sportivi ninja din țară.",
+   "tag": "competiție",
+   "link": "/competitii/2016-backyard-1/"
+  },
+  {
+   "year": 2017,
+   "date": "aprilie – septembrie",
+   "title": "Ninja la cursele cu obstacole",
+   "text": "Obstacolele GET Warrior apar la Asaltul Lupilor, Ultimate Mudness și Mud Run, iar sportul ninja ajunge la publicul curselor de tip OCR.",
+   "tag": "eveniment"
+  },
+  {
+   "year": 2018,
+   "date": "martie – decembrie",
+   "title": "Ninja Warrior România la televizor",
+   "text": "Pro TV produce emisiunea Ninja Warrior România, filmată în august și difuzată în decembrie, în 8 episoade. Aproximativ o treime dintre concurenți s-au pregătit pe obstacolele GET Warrior.",
+   "tag": "tv"
+  },
+  {
+   "year": 2019,
+   "date": "2019",
+   "title": "Prima sală de ninja din România",
+   "text": "Într-un depozit din Otopeni se deschide prima sală dedicată sportului ninja.",
+   "tag": "sală"
+  },
+  {
+   "year": 2019,
+   "date": "martie – noiembrie",
+   "title": "Primul clasament al Ligii Române de Ninja Sport",
+   "text": "Patru competiții (Ozaki Arena Sibiu, Romanian Ninja Challenge la Târgu Secuiesc, GET Warrior la Otopeni și Ozaki Autumn Challenge) intră într-un clasament comun pe sezon.",
+   "tag": "ligă",
+   "link": "/clasamente/2019/"
+  },
+  {
+   "year": 2020,
+   "date": "2020",
+   "title": "Imperiul Leilor",
+   "text": "Sportivii ninja participă la emisiunea Imperiul Leilor.",
+   "tag": "tv"
+  },
+  {
+   "year": 2021,
+   "date": "martie",
+   "title": "World Ninja Challenge, Sibiu",
+   "text": "Ozaki Arena găzduiește World Ninja Challenge, organizat împreună cu OCR Romania și Liga Română de Ninja Sport.",
+   "tag": "competiție",
+   "link": "/competitii/2021-world-ninja-challenge/"
+  },
+  {
+   "year": 2022,
+   "date": "26 martie",
+   "title": "Se deschide sala Ninja Sport",
+   "text": "Se deschide cea mai mare sală de sporturi cu obstacole din România.",
+   "tag": "sală"
+  },
+  {
+   "year": 2022,
+   "date": "iunie – iulie",
+   "title": "Primul Campionat European OCR și GET Warrior Ninja Challenge",
+   "text": "Sportivii români concurează la Campionatul European OCR de la Val di Fiemme, iar la București are loc GET Warrior Ninja Challenge.",
+   "tag": "internațional"
+  },
+  {
+   "year": 2023,
+   "date": "mai",
+   "title": "Ninja World Cup, Świecie",
+   "text": "Prima participare a sportivilor români la o etapă a Cupei Mondiale de Ninja, în Polonia.",
+   "tag": "internațional"
+  },
+  {
+   "year": 2023,
+   "date": "iunie – decembrie",
+   "title": "Seria GET Warrior",
+   "text": "GET Warrior Junior, Women Empowered și X-mas Challenge aduc la start copii, femei și adulți începători.",
+   "tag": "competiție"
+  },
+  {
+   "year": 2024,
+   "date": "februarie – decembrie",
+   "title": "Campionatul Ninja Sport: 6 etape",
+   "text": "Se dispută primul campionat în sală, cu etape pe parcursul întregului an și categorii de la U7 la adulți.",
+   "tag": "ligă",
+   "link": "/clasamente/2024/"
+  },
+  {
+   "year": 2024,
+   "date": "martie – octombrie",
+   "title": "Echipa României în străinătate",
+   "text": "Sportivii români concurează la Jungle Ninja European Championship (Płock), la finala mondială UNAA de la Anaheim (SUA), la World Cup OCR 100 m (Montagnana) și la Spartan 100 m (Hvar).",
+   "tag": "internațional"
+  },
+  {
+   "year": 2025,
+   "date": "iunie",
+   "title": "Podium la Campionatul European OCR, Jamor",
+   "text": "La Campionatul European OCR de la Jamor (Lisabona), surorile Elena și Andreea Spătaru urcă pe locurile 2 și 3 la proba Standard (5 km), în grupa lor de vârstă.",
+   "tag": "internațional",
+   "link": "/competitii/2025-jamor-ocr-ec/"
+  },
+  {
+   "year": 2025,
+   "date": "ianuarie – noiembrie",
+   "title": "Primele podiumuri europene",
+   "text": "Sportivii români urcă pe podium la European Ninja Challenge 2 din Caen. La primul Campionat European de Ninja, de la Cracovia, Alexandra Dumitru devine vicecampioană europeană.",
+   "tag": "internațional",
+   "link": "/competitii/2025-krakow-nec/"
+  },
+  {
+   "year": 2025,
+   "date": "februarie – decembrie",
+   "title": "Campionatul Ninja Sport: 5 etape",
+   "text": "Al doilea sezon al campionatului în sală.",
+   "tag": "ligă",
+   "link": "/clasamente/2025/"
+  },
+  {
+   "year": 2026,
+   "date": "ianuarie",
+   "title": "Global Ninja Challenge, Caen",
+   "text": "Echipa României aduce acasă un titlu (Nadia Buduruși, Master F) și cinci locuri 2–3.",
+   "tag": "internațional",
+   "link": "/competitii/2026-caen-gnc/"
+  },
+  {
+   "year": 2026,
+   "date": "martie",
+   "title": "Global Ninja Challenge UNAA la București",
+   "text": "Pentru prima dată se organizează la București o competiție din circuitul UNAA.",
+   "tag": "competiție"
+  },
+  {
+   "year": 2026,
+   "date": "iunie",
+   "title": "Bronz la Europenele OCR 400 m, Mantova",
+   "text": "Ștefan Dacian Tudor câștigă bronzul în grupa sa de vârstă la Campionatul European OCR 400 m de la Mantova.",
+   "tag": "internațional",
+   "link": "/competitii/2026-mantova-ocr-400/"
+  },
+  {
+   "year": 2026,
+   "date": "iulie",
+   "title": "Certificare UNAA pentru antrenori",
+   "text": "Lavinia Filip obține certificarea UNAA Coach Level 1 Ninja.",
+   "tag": "ligă"
+  }
+ ]
 }
