@@ -29,7 +29,19 @@ const divKey = (k) => { const [d, s] = k.split('|'); return DIV_ORDER.indexOf(d)
 const leaguePts = (place) => seasonsCfg.scale[place - 1] ?? seasonsCfg.scale_rest;
 
 /* ---------- date: sportivi, rezultate, clasamente ---------- */
-const ath = Object.fromEntries(athletesArr.map((a) => [a.id, { ...a, results: [] }]));
+// corecturi de nume (data/name-fixes.json): ordinea numelui de familie, scriere, unificare duplicate
+const fixes = fs.existsSync('data/name-fixes.json') ? R('data/name-fixes.json') : {};
+const mergeTo = (id) => { let x = id, n = 0; while (fixes[x]?.merge && n++ < 10) x = fixes[x].merge; return x; };
+const displayName = (a) => {
+  const f = fixes[a.id] || {};
+  const w = (f.name || a.name).replace(/\s+-\s+/g, '-').split(/\s+/).filter(Boolean);
+  const fam = (f.fam ?? a.family ?? [0]).filter((i) => i < w.length);
+  return [...fam.map((i) => w[i]), ...w.filter((_, i) => !fam.includes(i))].join(' ');
+};
+const ath = Object.fromEntries(athletesArr.filter((a) => mergeTo(a.id) === a.id).map((a) => [a.id, { ...a, name: displayName(a), aliases: [...a.aliases], results: [] }]));
+for (const a of athletesArr) if (mergeTo(a.id) !== a.id) { const t = ath[mergeTo(a.id)]; if (t) { t.aliases.push(a.name, ...a.aliases); t.club ||= a.club; t.nwr ||= a.nwr; } }
+// GET Warrior = numele sub care a concurat Ninja Sport până în 2023
+const clubFor = (id, year) => { const c = ath[id]?.club || ''; return year && +year <= 2023 && /^(GET Warrior|Ninja Sport România)$/.test(c) ? 'Ninja Sport [GET Warrior]' : c === 'GET Warrior' ? 'Ninja Sport [GET Warrior]' : c; };
 const compById = Object.fromEntries(comps.map((c) => [c.id, c]));
 
 // rezultatele fiecărei competiții, cu locurile calculate (puncte, apoi timp)
@@ -38,7 +50,7 @@ for (const c of comps) {
   c.groups = {};
   if (!fs.existsSync(f)) continue;
   const data = R(f);
-  for (const r of data.results) (c.groups[`${r.div}|${r.sex}`] ||= []).push({ ...r });
+  for (const r of data.results) (c.groups[`${r.div}|${r.sex}`] ||= []).push({ ...r, athlete: mergeTo(r.athlete) });
   for (const [k, list] of Object.entries(c.groups)) {
     if (list[0].place != null) list.sort((a, b) => a.place - b.place);
     else {
@@ -57,7 +69,7 @@ for (const c of comps) {
 }
 for (const ev of intl) {
   ev.type = ev.type === 'ocr' ? 'international-ocr' : 'international';
-  for (const r of ev.results) ath[r.athlete]?.results.push({ comp: ev, ...r, intl: true });
+  for (const r of ev.results) { r.athlete = mergeTo(r.athlete); ath[r.athlete]?.results.push({ comp: ev, ...r, intl: true }); }
 }
 
 // clasament pe sezon
@@ -150,7 +162,7 @@ const typeLabel = { etapa: 'Etapă campionat', liga: 'Etapă LRNS', open: 'Compe
 /* ---------- pagini: competiții ---------- */
 function resultsTable(c, list, k) {
   const etapa = c.type === 'etapa', liga = c.type === 'liga';
-  return `<div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th>Club</th>${etapa ? '<th>Puncte traseu</th><th>Timp</th>' : ''}${etapa || liga ? '<th title="Puncte pentru clasamentul pe sezon">Puncte LRNS</th>' : ''}</tr></thead><tbody>${list.map((r) => `<tr><td class="pl">${medal(r.place)}</td><td>${aLink(r.athlete)}</td><td class="club">${esc(ath[r.athlete]?.club || '')}</td>${etapa ? `<td class="num">${r.pts}</td><td class="num">${ftime(r.time)}</td>` : ''}${etapa || liga ? `<td class="num">${r.lpts ?? '–'}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Sportiv</th><th>Club</th>${etapa ? '<th>Puncte traseu</th><th>Timp</th>' : ''}${etapa || liga ? '<th title="Puncte pentru clasamentul pe sezon">Puncte LRNS</th>' : ''}</tr></thead><tbody>${list.map((r) => `<tr><td class="pl">${medal(r.place)}</td><td>${aLink(r.athlete)}</td><td class="club">${esc(clubFor(r.athlete, c.season))}</td>${etapa ? `<td class="num">${r.pts}</td><td class="num">${ftime(r.time)}</td>` : ''}${etapa || liga ? `<td class="num">${r.lpts ?? '–'}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
 }
 const allEvents = [...comps, ...intl].sort((a, b) => b.date.localeCompare(a.date));
 for (const c of comps) {
@@ -195,7 +207,7 @@ function standingsHTML(season) {
   const head = S.stages.map((s, i) => `<th class="num"><a href="/competitii/${s.id}/" title="${esc(s.name)}">${isLiga ? esc(s.name.split(' ')[0]) : 'E' + (s.stage ?? i + 1)}</a></th>`).join('');
   return `<p class="rules">${isLiga ? 'Sezonul 2019 a folosit sistemul vechi: 10 puncte pentru locul 1, 9 pentru locul 2 … 1 punct pentru locul 10, adunate pe toate competițiile.' : `Puncte LRNS pe loc (100 – 80 – 65 – 55 – 50 …). Contează cele mai bune <b>${S.counted}</b> din ${S.held} etape; rezultatul eliminat apare tăiat. La egalitate decide numărul de victorii, apoi cel mai bun loc.`}</p>
 <div class="jump">${keys.map((k) => `<a href="#${k.replace('|', '-')}">${divLabel(...k.split('|'))}</a>`).join('')}</div>
-${keys.map((k) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))}</h2><div class="tw"><table class="res stand"><thead><tr><th>Loc</th><th>Sportiv</th><th>Club</th>${head}<th class="num">Total</th></tr></thead><tbody>${S.tables[k].map((r) => `<tr${r.rank <= 3 ? ` class="top${r.rank}"` : ''}><td class="pl">${medal(r.rank)}</td><td>${aLink(r.athlete)}</td><td class="club">${esc(ath[r.athlete]?.club || '')}</td>${S.stages.map((s) => { const x = r.per[s.id]; return `<td class="num${r.dropped.has(s.id) ? ' drop' : ''}">${x ? `<span title="Locul ${x.place}">${x.lpts}</span>` : '·'}</td>`; }).join('')}<td class="num tot">${r.total}</td></tr>`).join('')}</tbody></table></div></section>`).join('')}`;
+${keys.map((k) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))}</h2><div class="tw"><table class="res stand"><thead><tr><th>Loc</th><th>Sportiv</th><th>Club</th>${head}<th class="num">Total</th></tr></thead><tbody>${S.tables[k].map((r) => `<tr${r.rank <= 3 ? ` class="top${r.rank}"` : ''}><td class="pl">${medal(r.rank)}</td><td>${aLink(r.athlete)}</td><td class="club">${esc(clubFor(r.athlete, season))}</td>${S.stages.map((s) => { const x = r.per[s.id]; return `<td class="num${r.dropped.has(s.id) ? ' drop' : ''}">${x ? `<span title="Locul ${x.place}">${x.lpts}</span>` : '·'}</td>`; }).join('')}<td class="num tot">${r.total}</td></tr>`).join('')}</tbody></table></div></section>`).join('')}`;
 }
 const tabs = (cur) => `<div class="tabs">${seasons.map((s) => `<a href="/clasamente/${s}/"${s === cur ? ' class="on"' : ''}>${s}</a>`).join('')}<a href="/clasamente/cluburi/"${cur === 'cluburi' ? ' class="on"' : ''}>Cluburi</a><a href="/clasamente/international/"${cur === 'intl' ? ' class="on"' : ''}>Lotul internațional</a></div>`;
 for (const s of seasons) {
@@ -206,7 +218,7 @@ page('/clasamente/', { title: 'Clasamente', active: '/clasamente/', body: `<h1 c
 { // cluburi: suma punctelor LRNS ale sportivilor, pe sezon
   const rows = seasons.filter((s) => standings[s].stages[0]?.type === 'etapa').map((s) => {
     const t = {};
-    for (const list of Object.values(standings[s].tables)) for (const r of list) { const c = ath[r.athlete]?.club || 'Neafiliat'; (t[c] ||= { pts: 0, n: 0 }); t[c].pts += r.total; t[c].n++; }
+    for (const list of Object.values(standings[s].tables)) for (const r of list) { const c = clubFor(r.athlete, s) || 'Neafiliat'; (t[c] ||= { pts: 0, n: 0 }); t[c].pts += r.total; t[c].n++; }
     return `<section><h2 class="sub">${s}</h2><div class="tw"><table class="res"><thead><tr><th>Loc</th><th>Club</th><th class="num">Sportivi</th><th class="num">Puncte LRNS</th></tr></thead><tbody>${Object.entries(t).sort((a, b) => b[1].pts - a[1].pts).map(([c, v], i) => `<tr><td class="pl">${medal(i + 1)}</td><td>${esc(c)}</td><td class="num">${v.n}</td><td class="num tot">${Math.round(v.pts)}</td></tr>`).join('')}</tbody></table></div></section>`;
   }).join('');
   page('/clasamente/cluburi/', { title: 'Clasament cluburi', active: '/clasamente/', body: `<h1 class="page-title">Clasament cluburi</h1>${tabs('cluburi')}<p class="rules">Suma punctelor LRNS strânse de sportivii fiecărui club în clasamentul pe sezon.</p>${rows}` });
@@ -239,7 +251,7 @@ for (const a of athList) {
     title: a.name, active: '/sportivi/', desc: `${a.name} – rezultate la competițiile de ninja${a.club ? ', ' + a.club : ''}.`,
     body: `<p class="crumbs"><a href="/sportivi/">Sportivi</a></p>
 <h1 class="page-title">${esc(a.name)}</h1>
-<div class="facts">${a.club ? `<span><b>Club</b>${esc(a.club)}</span>` : ''}${a.lastDiv ? `<span><b>Categorie</b>${esc(a.lastDiv)}</span>` : ''}<span><b>Activ</b>${a.years[0]}${a.years.length > 1 ? '–' + a.years.at(-1) : ''}</span>${a.nwr ? '<span><b>TV</b>Ninja Warrior România</span>' : ''}</div>
+<div class="facts">${a.club ? `<span><b>Club</b>${esc(clubFor(a.id, a.years.at(-1)))}</span>` : ''}${a.lastDiv ? `<span><b>Categorie</b>${esc(a.lastDiv)}</span>` : ''}<span><b>Activ</b>${a.years[0]}${a.years.length > 1 ? '–' + a.years.at(-1) : ''}</span>${a.nwr ? '<span><b>TV</b>Ninja Warrior România</span>' : ''}</div>
 <div class="stats"><div><b>${a.results.length}</b>competiții</div><div><b>${wins}</b>victorii</div><div><b>${pod}</b>podiumuri</div><div><b>${a.results.filter((r) => r.intl).length}</b>internaționale</div>${a.perf != null ? `<div title="Media procentului din punctajul câștigătorului categoriei, la etapele de campionat"><b>${a.perf}%</b>indice de performanță</div>` : ''}</div>
 <div class="tw"><table class="res"><thead><tr><th>Data</th><th>Competiție</th><th>Categorie</th><th>Loc</th><th class="num">Puncte</th><th class="num">Timp</th></tr></thead><tbody>${a.results.map(row).join('')}</tbody></table></div>`,
   });
@@ -248,7 +260,12 @@ page('/sportivi/', {
   title: 'Sportivi', active: '/sportivi/', desc: 'Sportivii care au concurat în competițiile de ninja din România: rezultate, cluburi, categorii.',
   body: `<h1 class="page-title">Sportivi</h1>
 <div class="search"><input type="search" id="q" placeholder="Caută după nume sau club…" aria-label="Caută sportivi"><span id="qn"></span></div>
-<div class="tw"><table class="res" id="athletes"><thead><tr><th>Sportiv</th><th>Club</th><th>Categorie</th><th class="num">Competiții</th><th class="num">Podiumuri</th><th>Ani</th></tr></thead><tbody>${athList.sort((a, b) => a.name.localeCompare(b.name, 'ro')).map((a) => `<tr><td>${aLink(a.id)}</td><td class="club">${esc(a.club || '')}</td><td>${esc(a.lastDiv)}</td><td class="num">${a.results.length}</td><td class="num">${a.results.filter((r) => r.place && r.place <= 3).length}</td><td>${a.years[0]}${a.years.length > 1 ? '–' + a.years.at(-1) : ''}</td></tr>`).join('')}</tbody></table></div>`,
+${(() => {
+  const groups = {};
+  for (const a of athList) (groups[a.years.at(-1)] ||= []).push(a);
+  const head = '<thead><tr><th>Sportiv</th><th>Club</th><th>Categorie</th><th class="num">Competiții</th><th class="num">Podiumuri</th><th>Ani</th></tr></thead>';
+  return Object.keys(groups).sort().reverse().map((y) => `<section class="ath-group"><h2 class="sub">Ultima participare: ${y} <small>${groups[y].length} sportivi</small></h2><div class="tw"><table class="res athletes">${head}<tbody>${groups[y].sort((a, b) => a.name.localeCompare(b.name, 'ro')).map((a) => `<tr><td>${aLink(a.id)}</td><td class="club">${esc(clubFor(a.id, y))}</td><td>${esc(a.lastDiv)}</td><td class="num">${a.results.length}</td><td class="num">${a.results.filter((r) => r.place && r.place <= 3).length}</td><td>${a.years.join(', ')}</td></tr>`).join('')}</tbody></table></div></section>`).join('');
+})()}`,
 });
 
 /* ---------- istorie ---------- */

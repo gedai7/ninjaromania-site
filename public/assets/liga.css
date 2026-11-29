@@ -81,3 +81,4 @@ table.res td.drop span{text-decoration:line-through;opacity:.45}
 .cta-row{margin-top:20px}
 .next{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);padding:4px 16px 12px;border-radius:4px}
 .next p{font-weight:400}
+.ath-group[hidden]{display:none}

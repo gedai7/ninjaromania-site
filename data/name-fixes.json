@@ -1,0 +1,17 @@
+{
+ "_info": "Corecturi de nume. fam = pozițiile cuvintelor care formează numele de familie (de la 0); name = scrierea corectă; merge = id-ul persoanei cu care se unește. Se completează din pagina „Corectare nume sportivi”.",
+ "pelllegrini-fabio": {
+  "merge": "pellegrini-fabio"
+ },
+ "elena-spataru": {
+  "fam": [
+   1
+  ]
+ },
+ "alex-m": {
+  "merge": "manciu-alexandru"
+ },
+ "alex-manciu": {
+  "merge": "manciu-alexandru"
+ }
+}

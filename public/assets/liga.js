@@ -3,11 +3,12 @@
   const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const q = document.getElementById('q');
   if (q) {
-    const rows = [...document.querySelectorAll('#athletes tbody tr')];
+    const rows = [...document.querySelectorAll('table.athletes tbody tr')];
     const n = document.getElementById('qn');
     const run = () => {
       const v = norm(q.value.trim()); let k = 0;
       rows.forEach((r) => { const ok = !v || norm(r.textContent).includes(v); r.hidden = !ok; if (ok) k++; });
+      document.querySelectorAll('.ath-group').forEach((g) => (g.hidden = ![...g.querySelectorAll('tbody tr')].some((r) => !r.hidden)));
       n.textContent = `${k} sportivi`;
     };
     q.addEventListener('input', run); run();
