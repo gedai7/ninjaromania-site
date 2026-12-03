@@ -221,11 +221,12 @@ const calendar = calFiles.length ? R('data/' + calFiles.at(-1)) : null;
 const icsFiles = {};
 if (calendar) {
   const CY = calendar.year;
-  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic' };
+  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic', AE: 'Emiratele Arabe Unite', CN: 'China' };
+  const OTHER = new Set(['AE', 'CN']);
   const AMERICA = new Set(['US', 'MX', 'CA']);
   const FMT = { ninja: 'Ninja', ocr: 'OCR', spartan: 'Spartan' };
   const LS = ['ian', 'feb', 'mar', 'apr', 'mai', 'iun', 'iul', 'aug', 'sep', 'oct', 'noi', 'dec'];
-  const region = (c) => (c === 'RO' ? 'ro' : AMERICA.has(c) ? 'america' : 'europa');
+  const region = (c) => (c === 'RO' ? 'ro' : AMERICA.has(c) ? 'america' : OTHER.has(c) ? 'alte' : 'europa');
   const cls = (e) => ['cal-card', `f-${e.format}`, `r-${region(e.country)}`, e.champ ? 'f-champ' : ''].filter(Boolean).join(' ');
   const place = (e) => [e.city, TARI[e.country] || e.country].filter(Boolean).join(', ') + (e.tentative_place ? ' (de confirmat)' : '');
   const badge = (e) => {
@@ -256,12 +257,12 @@ ${e.note ? `<p class="cal-note">${esc(e.note)}</p>` : ''}
   const countries = [...new Set(all.map((e) => e.country))].sort((a, b) => (TARI[a] || a).localeCompare(TARI[b] || b, 'ro'));
   page('/calendar/', {
     title: `Calendar ${CY} – Ninja & OCR`, active: '/calendar/',
-    desc: `Calendarul competițiilor de Ninja, OCR și Spartan din ${CY}: România, Europa și America, cu campionatele europene și mondiale.`,
+    desc: `Calendarul competițiilor de Ninja, OCR și Spartan din ${CY}: România, Europa, America și Asia, cu campionatele europene și mondiale.`,
     body: `<h1 class="page-title">Calendar ${CY}</h1>
-<p class="lead-in" style="margin-top:0">Competițiile de Ninja, OCR și Spartan din ${CY}, în România, Europa și America. Datele sunt cele anunțate de organizatori până la ${fdate(calendar.updated)} – verifică-le pe site-ul fiecărui organizator înainte să te înscrii.</p>
+<p class="lead-in" style="margin-top:0">Competițiile de Ninja, OCR și Spartan din ${CY}, în România, Europa, America și Asia. Datele sunt cele anunțate de organizatori până la ${fdate(calendar.updated)} – verifică-le pe site-ul fiecărui organizator înainte să te înscrii.</p>
 <p class="cta-row"><a class="btn" href="/calendar/ninja-ocr-${CY}.ics" download>Adaugă tot calendarul în telefon (.ics)</a></p>
 <div class="cal-filters" data-group="f"><span>Format</span><button class="on" data-v="">Toate</button><button data-v="f-ninja">Ninja</button><button data-v="f-ocr">OCR</button><button data-v="f-spartan">Spartan</button><button data-v="f-champ">Campionate</button></div>
-<div class="cal-filters" data-group="r"><span>Unde</span><button class="on" data-v="">Toate</button><button data-v="r-ro">România</button><button data-v="r-europa">Europa</button><button data-v="r-america">America</button></div>
+<div class="cal-filters" data-group="r"><span>Unde</span><button class="on" data-v="">Toate</button><button data-v="r-ro">România</button><button data-v="r-europa">Europa</button><button data-v="r-america">America</button><button data-v="r-alte">Asia</button></div>
 <div class="cal-filters" data-group="c"><span>Țara</span><button class="on" data-v="">Toate</button>${countries.map((c) => `<button data-v="c-${c}">${esc(TARI[c] || c)}</button>`).join('')}</div>
 <p class="cal-count" id="calN"></p>
 ${Object.keys(byMonth).map(Number).sort((a, b) => a - b).map((m) => `<section class="cal-month"><h2 class="sub">${LUNI[m - 1]} ${CY}</h2><div class="cal-list">${byMonth[m].map((e) => card(e).replace('class="cal-card', `data-c="c-${e.country}" class="cal-card`)).join('')}</div></section>`).join('')}
