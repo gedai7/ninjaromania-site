@@ -353,6 +353,17 @@
       "format": "ocr",
       "note": "Competiție de obstacole pe echipe. Echipele internaționale concurează la Battle of the Cities.",
       "url": "https://gulfnews.com/sport/dubai-games-2027-dates-announced-for-eighth-edition-1.500745148"
+    },
+    {
+      "id": "wnag-ninja-sport",
+      "name": "WNAG – etapă la Ninja Sport",
+      "date": "2027-03-06",
+      "date_end": "2027-03-07",
+      "city": "București (sala Ninja Sport)",
+      "country": "RO",
+      "format": "ninja",
+      "note": "Etapă World Ninja Athlete Games. Primii 5 se califică la UNAA World Series Finals.",
+      "url": "https://www.ultimateninja.net/wnag"
     }
   ],
   "tba": [
