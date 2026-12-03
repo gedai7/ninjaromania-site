@@ -209,9 +209,65 @@ ${ev.type === 'international-ocr' ? '<p class="rules">Competiție de OCR / curse
   page('/competitii/', {
     title: 'Competiții', active: '/competitii/', desc: 'Calendarul și arhiva competițiilor de ninja din România, plus participările echipei României la competiții internaționale.',
     body: `<h1 class="page-title">Competiții</h1>
-<section class="next"><h2 class="sub">Calendar 2027</h2><p>Calendarul sezonului 2027 se publică în curând. Între timp, aici găsești arhiva tuturor competițiilor, din 2015 până azi.</p></section>
+<section class="next"><h2 class="sub">Calendar 2027</h2><p>Competițiile de Ninja, OCR și Spartan din 2027, din România, Europa și America, sunt în <a href="/calendar/">calendarul 2027</a>. Mai jos găsești arhiva tuturor competițiilor, din 2015 până azi.</p><p><a class="btn" href="/calendar/">Vezi calendarul 2027</a></p></section>
 <div class="filters" data-filter="ev-card"><button class="on" data-f="">Toate</button><button data-f="t-etapa">Campionat</button><button data-f="t-international">Internațional – Ninja</button><button data-f="t-international-ocr">OCR / Spartan</button><button data-f="t-open">Open / arhivă</button><button data-f="t-liga">Liga 2019</button></div>
 ${Object.keys(byYear).sort().reverse().map((y) => `<section class="year"><h2 class="sub">${y}</h2><div class="ev-grid">${byYear[y].map(card).join('')}</div></section>`).join('')}`,
+  });
+}
+
+/* ---------- calendar competițional (data/calendar-<an>.json) ---------- */
+const calFiles = fs.readdirSync('data').filter((f) => /^calendar-\d{4}\.json$/.test(f)).sort();
+const calendar = calFiles.length ? R('data/' + calFiles.at(-1)) : null;
+const icsFiles = {};
+if (calendar) {
+  const CY = calendar.year;
+  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic' };
+  const AMERICA = new Set(['US', 'MX', 'CA']);
+  const FMT = { ninja: 'Ninja', ocr: 'OCR', spartan: 'Spartan' };
+  const LS = ['ian', 'feb', 'mar', 'apr', 'mai', 'iun', 'iul', 'aug', 'sep', 'oct', 'noi', 'dec'];
+  const region = (c) => (c === 'RO' ? 'ro' : AMERICA.has(c) ? 'america' : 'europa');
+  const cls = (e) => ['cal-card', `f-${e.format}`, `r-${region(e.country)}`, e.champ ? 'f-champ' : ''].filter(Boolean).join(' ');
+  const place = (e) => [e.city, TARI[e.country] || e.country].filter(Boolean).join(', ') + (e.tentative_place ? ' (de confirmat)' : '');
+  const badge = (e) => {
+    const [, m, d] = e.date.split('-').map(Number);
+    if (!e.date_end) return `<b>${d}</b><span>${LS[m - 1]}</span>`;
+    const [, m2, d2] = e.date_end.split('-').map(Number);
+    return m === m2 ? `<b>${d}–${d2}</b><span>${LS[m - 1]}</span>` : `<b>${d} ${LS[m - 1]}</b><span>– ${d2} ${LS[m2 - 1]}</span>`;
+  };
+  // fișiere .ics (calendar de telefon): un eveniment pe zi întreagă, DTEND = ziua de după
+  const icsDate = (d) => d.replace(/-/g, '');
+  const nextDay = (d) => { const t = new Date(d + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + 1); return t.toISOString().slice(0, 10); };
+  const icsEsc = (s) => String(s).replace(/[\\;,]/g, (c) => '\\' + c).replace(/\n/g, '\\n');
+  const vevent = (e) => ['BEGIN:VEVENT', `UID:${e.id}-${CY}@ninjaromania.ro`, `DTSTAMP:${icsDate(calendar.updated)}T000000Z`, `DTSTART;VALUE=DATE:${icsDate(e.date)}`, `DTEND;VALUE=DATE:${icsDate(nextDay(e.date_end || e.date))}`, `SUMMARY:${icsEsc(e.name + (e.tentative ? ' (dată de confirmat)' : ''))}`, `LOCATION:${icsEsc(place(e))}`, `DESCRIPTION:${icsEsc([FMT[e.format], e.champ ? 'Campionat' : '', e.note || '', e.url || ''].filter(Boolean).join(' · '))}`, e.url ? `URL:${e.url}` : '', 'END:VEVENT'].filter(Boolean).join('\r\n');
+  const ics = (list, name) => ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ninjaromania.ro//Calendar//RO', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${icsEsc(name)}`, ...list.map(vevent), 'END:VCALENDAR', ''].join('\r\n');
+  const all = [...calendar.events].sort((a, b) => a.date.localeCompare(b.date) || a.name.localeCompare(b.name));
+  icsFiles[`calendar/ninja-ocr-${CY}.ics`] = ics(all, `Ninja & OCR ${CY} – ninjaromania.ro`);
+  for (const e of all) icsFiles[`calendar/ics/${e.id}.ics`] = ics([e], e.name);
+
+  const card = (e) => `<article class="${cls(e)}"><div class="cal-date">${badge(e)}</div><div class="cal-body">
+<h3>${esc(e.name)}${e.tentative ? ' <span class="cal-q" title="Dată de confirmat">?</span>' : ''}</h3>
+<p class="cal-place">${esc(place(e))}</p>
+<p class="cal-tags"><span class="tg tg-${e.format}">${FMT[e.format]}</span>${e.champ ? '<span class="tg tg-champ">Campionat</span>' : ''}${e.country === 'RO' ? '<span class="tg tg-ro">În România</span>' : ''}${e.tentative ? '<span class="tg tg-tba">De confirmat</span>' : ''}</p>
+${e.note ? `<p class="cal-note">${esc(e.note)}</p>` : ''}
+<p class="cal-links">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">Site organizator ↗</a>` : ''}<a href="/calendar/ics/${e.id}.ics" download>+ În calendar</a></p>
+</div></article>`;
+  const byMonth = {};
+  for (const e of all) (byMonth[+e.date.slice(5, 7)] ||= []).push(e);
+  const countries = [...new Set(all.map((e) => e.country))].sort((a, b) => (TARI[a] || a).localeCompare(TARI[b] || b, 'ro'));
+  page('/calendar/', {
+    title: `Calendar ${CY} – Ninja & OCR`, active: '/calendar/',
+    desc: `Calendarul competițiilor de Ninja, OCR și Spartan din ${CY}: România, Europa și America, cu campionatele europene și mondiale.`,
+    body: `<h1 class="page-title">Calendar ${CY}</h1>
+<p class="lead-in" style="margin-top:0">Competițiile de Ninja, OCR și Spartan din ${CY}, în România, Europa și America. Datele sunt cele anunțate de organizatori până la ${fdate(calendar.updated)} – verifică-le pe site-ul fiecărui organizator înainte să te înscrii.</p>
+<p class="cta-row"><a class="btn" href="/calendar/ninja-ocr-${CY}.ics" download>Adaugă tot calendarul în telefon (.ics)</a></p>
+<div class="cal-filters" data-group="f"><span>Format</span><button class="on" data-v="">Toate</button><button data-v="f-ninja">Ninja</button><button data-v="f-ocr">OCR</button><button data-v="f-spartan">Spartan</button><button data-v="f-champ">Campionate</button></div>
+<div class="cal-filters" data-group="r"><span>Unde</span><button class="on" data-v="">Toate</button><button data-v="r-ro">România</button><button data-v="r-europa">Europa</button><button data-v="r-america">America</button></div>
+<div class="cal-filters" data-group="c"><span>Țara</span><button class="on" data-v="">Toate</button>${countries.map((c) => `<button data-v="c-${c}">${esc(TARI[c] || c)}</button>`).join('')}</div>
+<p class="cal-count" id="calN"></p>
+${Object.keys(byMonth).map(Number).sort((a, b) => a - b).map((m) => `<section class="cal-month"><h2 class="sub">${LUNI[m - 1]} ${CY}</h2><div class="cal-list">${byMonth[m].map((e) => card(e).replace('class="cal-card', `data-c="c-${e.country}" class="cal-card`)).join('')}</div></section>`).join('')}
+<p class="empty cal-none" id="calNone" hidden>Nicio competiție pentru filtrele alese.</p>
+<section class="cal-tba"><h2 class="sub">Fără dată anunțată</h2><ul>${calendar.tba.map((t) => `<li><b>${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>` : esc(t.name)}</b> <span class="tg tg-${t.format}">${FMT[t.format]}</span>${t.champ ? '<span class="tg tg-champ">Campionat</span>' : ''}<small>${esc(t.when)}</small></li>`).join('')}</ul></section>
+<p class="src">Ai un concurs care lipsește sau o dată schimbată? Scrie-ne la <a href="mailto:${site.email}">${esc(site.email)}</a>.</p>`,
   });
 }
 
@@ -392,6 +448,7 @@ for (const [p, html] of Object.entries(pages)) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
 }
+for (const [f, txt] of Object.entries(icsFiles)) { fs.mkdirSync(path.dirname(path.join(OUT, f)), { recursive: true }); fs.writeFileSync(path.join(OUT, f), txt); }
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.keys(pages).filter((p) => p !== '/404/' && !site.redirects[p]).map((p) => `<url><loc>${site.url}${p}</loc></url>`).join('')}</urlset>\n`);
 fs.writeFileSync(path.join(OUT, 'robots.txt'), BASE ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 // .htaccess pentru hosting Apache (ninjaromania.ro): redirecționări 301 de la adresele vechi WordPress

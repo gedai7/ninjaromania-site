@@ -1,8 +1,8 @@
 /* Stiluri specifice ninjaromania.ro (peste style.css preluat de la ninjasport.ro) */
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo-txt{font-size:13px;line-height:1.15;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.nav.nav-liga{grid-template-columns:repeat(8,1fr)}
-@media (max-width:760px){.nav.nav-liga{grid-template-columns:repeat(4,1fr)}.logo-txt{display:none}}
+.nav.nav-liga{grid-template-columns:repeat(9,1fr)}
+@media (max-width:760px){.nav.nav-liga{grid-template-columns:repeat(3,1fr)}.logo-txt{display:none}}
 .preview-bar{background:#3a2a00;color:#ffd77a;text-align:center;font-size:13px;padding:6px 10px;font-weight:400}
 .sub{font-size:1.2em;text-transform:uppercase;letter-spacing:.03em;margin:28px 0 12px;border-left:4px solid var(--red);padding-left:10px}
 .sub small{font-size:.65em;color:var(--muted);font-weight:400;text-transform:none;margin-left:8px}
@@ -94,3 +94,31 @@ table.res td.drop span{text-decoration:line-through;opacity:.45}
 .news-body .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
 .news-body h3{color:#fff}
 .news-body img{max-height:75vh;width:auto;margin-left:auto;margin-right:auto;display:block}
+
+/* calendar competițional */
+.cal-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px}
+.cal-filters span{color:var(--muted);font-weight:400;font-size:.82em;text-transform:uppercase;letter-spacing:.05em;min-width:64px}
+.cal-filters button{background:#2b2b2b;color:#fff;padding:8px 12px;border-radius:3px;font-size:.82em;border:0;font-family:inherit;font-weight:700;cursor:pointer;min-height:36px}
+.cal-filters button.on,.cal-filters button:hover{background:var(--btn)}
+.cal-count{color:var(--muted);font-weight:400;font-size:.9em;margin:4px 0 0}
+.cal-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.cal-card{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px}
+.cal-card.f-champ{border-color:#b8941f;background:linear-gradient(#17140a,var(--panel))}
+.cal-card.r-ro{border-color:var(--green)}
+.cal-date{flex:none;width:78px;min-height:70px;background:var(--btn);border-radius:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px 4px;line-height:1.1}
+.cal-date b{font-size:1.25em}.cal-date span{font-size:.78em;text-transform:uppercase;letter-spacing:.05em}
+.cal-body{min-width:0;flex:1}
+.cal-body h3{margin:0 0 2px;font-size:1.02em;line-height:1.25}
+.cal-q{display:inline-block;background:#4a4a4a;border-radius:50%;width:20px;height:20px;line-height:20px;text-align:center;font-size:.75em}
+.cal-place{margin:0;color:var(--muted);font-weight:400;font-size:.9em}
+.cal-tags{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 0}
+.tg{display:inline-block;font-size:.68em;text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:3px;background:#2b2b2b;color:#fff;margin-right:4px}
+.tg-ninja{background:#fff;color:#000}.tg-ocr{background:#c2410c}.tg-spartan{background:var(--btn)}.tg-champ{background:#e0b62a;color:#000}.tg-ro{background:#1f7a33}.tg-tba{background:#4a4a4a}
+.cal-note{margin:6px 0 0;font-weight:400;font-size:.85em;color:#ddd}
+.cal-links{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0 0;font-size:.85em}
+.cal-links a{color:#fff;text-decoration-color:var(--red)}.cal-links a:hover{color:var(--red)}
+.cal-card[hidden],.cal-month[hidden]{display:none}
+.cal-tba ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.cal-tba li{background:var(--panel);border:1px dashed var(--line);border-radius:4px;padding:10px 12px}
+.cal-tba li small{display:block;color:var(--muted);font-weight:400}
+@media (max-width:640px){.cal-list{grid-template-columns:1fr}.cal-date{width:66px}.cal-filters span{width:100%}}
