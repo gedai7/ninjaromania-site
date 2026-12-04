@@ -221,7 +221,7 @@ const calendar = calFiles.length ? R('data/' + calFiles.at(-1)) : null;
 const icsFiles = {};
 if (calendar) {
   const CY = calendar.year;
-  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic', AE: 'Emiratele Arabe Unite', CN: 'China' };
+  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic', AE: 'Emiratele Arabe Unite', CN: 'China', TR: 'Turcia' };
   const OTHER = new Set(['AE', 'CN']);
   const AMERICA = new Set(['US', 'MX', 'CA']);
   const FMT = { ninja: 'Ninja', ocr: 'OCR', spartan: 'Spartan' };
