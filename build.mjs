@@ -187,8 +187,8 @@ for (const c of comps) {
     title: cLabel(c), active: '/competitii/', desc: `${c.name} – ${fdate(c.date)}${c.location ? ', ' + c.location : ''}. Rezultate și clasament.`,
     body: `<p class="crumbs"><a href="/competitii/">Competiții</a> › ${c.season}</p>
 <h1 class="page-title">${esc(cLabel(c))}</h1>
-<div class="facts"><span><b>Data</b>${fdate(c.date)}</span>${c.location ? `<span><b>Locație</b>${esc(c.location)}</span>` : ''}<span><b>Tip</b>${typeLabel[c.type]}</span>${n ? `<span><b>Participanți</b>${n}</span>` : ''}</div>
-${groups.length ? `<div class="jump">${groups.map(([k]) => `<a href="#${k.replace('|', '-')}">${divLabel(...k.split('|'))}</a>`).join('')}</div>` + groups.map(([k, list]) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))} <small>${list.length} sportivi</small></h2>${resultsTable(c, list, k)}</section>`).join('') : `<p class="empty">Rezultatele acestei competiții nu au fost încă introduse în baza de date.</p>`}${c.type === 'open' && c.source ? `<p class="src">Sursa: ${esc(c.source)}</p>` : ''}`,
+<div class="facts"><span><b>Data</b>${frange(c)}</span>${c.location ? `<span><b>Locație</b>${esc(c.location)}</span>` : ''}${c.organizer ? `<span><b>Organizator</b>${esc(c.organizer)}</span>` : ''}<span><b>Tip</b>${typeLabel[c.type]}${c.cancelled ? ' – anulat' : ''}</span>${n ? `<span><b>Participanți</b>${n}</span>` : ''}</div>
+${c.about ? `<div class="prose">${c.about}</div>` : ''}${c.cancelled ? '' : groups.length ? `<div class="jump">${groups.map(([k]) => `<a href="#${k.replace('|', '-')}">${divLabel(...k.split('|'))}</a>`).join('')}</div>` + groups.map(([k, list]) => `<section id="${k.replace('|', '-')}"><h2 class="sub">${divLabel(...k.split('|'))} <small>${list.length} sportivi</small></h2>${resultsTable(c, list, k)}</section>`).join('') : `<p class="empty">Rezultatele acestei competiții nu au fost încă introduse în baza de date.</p>`}${c.type === 'open' && c.source ? `<p class="src">Sursa: ${esc(c.source)}</p>` : ''}`,
   });
 }
 for (const ev of intl) {
@@ -205,7 +205,7 @@ ${ev.type === 'international-ocr' ? '<p class="rules">Competiție de OCR / curse
 {
   const byYear = {};
   for (const e of allEvents) (byYear[e.date.slice(0, 4)] ||= []).push(e);
-  const card = (e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${e.date_end ? frange(e) : fdate(e.date, e.date_approx)}</span><b>${esc(e.name)}</b><small>${esc(e.location || '')}</small><span class="tag">${typeLabel[e.type]}</span></a>`;
+  const card = (e) => `<a class="ev-card t-${e.type}" href="/competitii/${e.id}/"><span class="d">${e.date_end ? frange(e) : fdate(e.date, e.date_approx)}</span><b>${esc(e.name)}</b><small>${esc(e.location || '')}</small><span class="tag">${typeLabel[e.type]}${e.cancelled ? ' · anulat' : ''}</span></a>`;
   page('/competitii/', {
     title: 'Competiții', active: '/competitii/', desc: 'Calendarul și arhiva competițiilor de ninja din România, plus participările echipei României la competiții internaționale.',
     body: `<h1 class="page-title">Competiții</h1>
