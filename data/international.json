@@ -974,13 +974,13 @@
    },
    {
     "athlete": "elena-spataru",
-    "div": "Standard – Standard 5 km – grupa de vârstă",
+    "div": "Short Course 3 km+ – grupă vârstă",
     "sex": "F",
     "place": 2
    },
    {
     "athlete": "spataru-andreea",
-    "div": "Standard – Standard 5 km – grupa de vârstă",
+    "div": "Short Course 3 km+ – grupă vârstă",
     "sex": "F",
     "place": 3
    },
@@ -1556,7 +1556,7 @@
     "athlete": "budurusi-nadia",
     "div": "",
     "sex": "F",
-    "place": null
+    "place": 3
    },
    {
     "athlete": "lucas-dragnea",

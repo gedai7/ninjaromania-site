@@ -1,0 +1,45 @@
+[
+ {
+  "athlete": "tudor-stefan-dacian",
+  "comp": "2026-mantova-ocr-400",
+  "place": 3,
+  "cat": "OCR 400 m, grupă de vârstă",
+  "photo": "/media/sportivi/tudor-stefan-dacian.jpg"
+ },
+ {
+  "athlete": "matache-cristinel-nicusor",
+  "comp": "2026-plock-jungle",
+  "place": 3,
+  "cat": ""
+ },
+ {
+  "athlete": "budurusi-nadia",
+  "comp": "2026-plock-jungle",
+  "place": 3,
+  "cat": ""
+ },
+ {
+  "athlete": "dumitru-alexandra",
+  "comp": "2025-krakow-nec",
+  "place": 2,
+  "cat": "Women 35–39"
+ },
+ {
+  "athlete": "elena-spataru",
+  "comp": "2025-jamor-ocr-ec",
+  "place": 2,
+  "cat": "Short Course 3 km+, grupă de vârstă"
+ },
+ {
+  "athlete": "spataru-andreea",
+  "comp": "2025-jamor-ocr-ec",
+  "place": 3,
+  "cat": "Short Course 3 km+, grupă de vârstă"
+ },
+ {
+  "athlete": "tudor-radu-alexandru",
+  "comp": "2025-wnag",
+  "place": 3,
+  "cat": "U17 Open, clasament mondial"
+ }
+]

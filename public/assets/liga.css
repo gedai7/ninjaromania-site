@@ -122,3 +122,10 @@ table.res td.drop span{text-decoration:line-through;opacity:.45}
 .cal-tba li{background:var(--panel);border:1px dashed var(--line);border-radius:4px;padding:10px 12px}
 .cal-tba li small{display:block;color:var(--muted);font-weight:400}
 @media (max-width:640px){.cal-list{grid-template-columns:1fr}.cal-date{width:66px}.cal-filters span{width:100%}}
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin:12px 0 24px}
+.hl-card{display:flex;flex-direction:column;gap:4px;background:#161b22;border:1px solid #2a313c;border-radius:8px;overflow:hidden;color:inherit;text-decoration:none;padding-bottom:12px}
+.hl-card img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#1f2937}
+.hl-card>*:not(img){padding:0 12px}
+.hl-card .hl-pl{margin-top:8px;font-weight:700;color:#f5c518}.hl-card.p2 .hl-pl{color:#cbd5e1}.hl-card.p3 .hl-pl{color:#d08b4a}
+.hl-card b{color:#fff;font-size:1.05em}.hl-card .hl-c{font-size:.88em}.hl-card small{color:var(--muted)}
+.hl-card:hover{border-color:#f5c518}
