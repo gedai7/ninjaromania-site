@@ -1542,19 +1542,19 @@
   "results": [
    {
     "athlete": "duica-ana",
-    "div": "",
+    "div": "cat. 14–24 ani",
     "sex": "F",
-    "place": 2
+    "place": 3
    },
    {
     "athlete": "limbovici-florin",
-    "div": "",
+    "div": "cat. 45–49 ani",
     "sex": "M",
     "place": 2
    },
    {
     "athlete": "tudor-eusebio-george",
-    "div": "",
+    "div": "cat. 50+ ani",
     "sex": "M",
     "place": 2
    },
@@ -1643,7 +1643,7 @@
     "place": null
    }
   ],
-  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep + comunicat WhatsApp „Ninja Sport România – Anunțuri”",
   "date_end": "2026-05-10",
   "date_approx": true
  },
