@@ -53,6 +53,18 @@
     "div": "",
     "sex": "M",
     "place": null
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "",
+    "sex": "F",
+    "place": 3
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "div": "",
+    "sex": "M",
+    "place": 3
    }
   ],
   "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
@@ -1550,13 +1562,13 @@
     "athlete": "matache-cristinel-nicusor",
     "div": "",
     "sex": "M",
-    "place": 3
+    "place": null
    },
    {
     "athlete": "budurusi-nadia",
     "div": "",
     "sex": "F",
-    "place": 3
+    "place": null
    },
    {
     "athlete": "lucas-dragnea",
