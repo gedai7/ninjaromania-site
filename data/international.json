@@ -914,96 +914,124 @@
   "results": [
    {
     "athlete": "macari-constantin",
-    "div": "OCR 100m – grupă vârstă",
+    "div": "OCR 100 m (calificări, cel mai bun timp 0:46.827) – AG 20-39 Senior M",
     "sex": "M",
-    "place": 21
+    "place": 21,
+    "n": 27
    },
    {
     "athlete": "budurusi-nadia",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 1:16.201) – AG 40-59 Master F",
     "sex": "F",
-    "place": null
+    "place": 6,
+    "n": 7
    },
    {
     "athlete": "duica-ana",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 1:05.473) – AG 10-15 Youth F",
     "sex": "F",
-    "place": null
+    "place": 19,
+    "n": 30
    },
    {
     "athlete": "dumitru-alexandra",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 1:10.530) – AG 20-39 Senior F",
     "sex": "F",
-    "place": null
+    "place": 9,
+    "n": 12
    },
    {
     "athlete": "limbovici-florin",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 0:44.232) – AG 40-59 Master M",
     "sex": "M",
-    "place": null
+    "place": 16,
+    "n": 31
    },
    {
     "athlete": "spataru-andreea",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 1:06.914) – AG 16-19 Junior F",
     "sex": "F",
-    "place": null
+    "place": 11,
+    "n": 12
    },
    {
     "athlete": "elena-spataru",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 1:00.641) – AG 16-19 Junior F",
     "sex": "F",
-    "place": null
+    "place": 10,
+    "n": 12
    },
    {
     "athlete": "tudor-eusebio-george",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 2:10.659) – AG 40-59 Master M",
     "sex": "M",
-    "place": null
+    "place": 31,
+    "n": 31
    },
    {
     "athlete": "tudor-radu-alexandru",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 0:55.312) – AG 16-19 Junior M",
     "sex": "M",
-    "place": null
+    "place": 27,
+    "n": 28
    },
    {
     "athlete": "tudor-stefan-dacian",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 0:50.106) – AG 16-19 Junior M",
     "sex": "M",
-    "place": null
+    "place": 25,
+    "n": 28
    },
    {
     "athlete": "vasilescu-dragos-gabriel",
-    "div": "OCR 100m",
+    "div": "OCR 100 m (calificări, cel mai bun timp 0:47.159) – AG 10-15 Youth M",
     "sex": "M",
-    "place": null
+    "place": 23,
+    "n": 37
    },
    {
     "athlete": "macari-constantin",
-    "div": "Short Course 3km+ – grupă vârstă",
+    "div": "Short Course 3 km+ – AG 35-39 M (47:28.717)",
     "sex": "M",
-    "place": 61
+    "place": 60,
+    "n": 101
    },
    {
     "athlete": "elena-spataru",
-    "div": "Short Course 3 km+ – grupă vârstă",
+    "div": "Short Course 3 km+ – AG 16-17 F (42:47.240)",
     "sex": "F",
-    "place": 2
+    "place": 2,
+    "n": 15
    },
    {
     "athlete": "spataru-andreea",
-    "div": "Short Course 3 km+ – grupă vârstă",
+    "div": "Short Course 3 km+ – AG 16-17 F (45:39.857)",
     "sex": "F",
-    "place": 3
+    "place": 3,
+    "n": 15
    },
    {
     "athlete": "macari-constantin",
     "div": "Standard Course 15km+ – grupă vârstă",
     "sex": "M",
     "place": 71
+   },
+   {
+    "athlete": "dumitru-alexandra",
+    "div": "Short Course 3 km+ – AG 35-39 F (54:18.463)",
+    "sex": "F",
+    "place": 14,
+    "n": 42
+   },
+   {
+    "athlete": "tudor-stefan-dacian",
+    "div": "Short Course 3 km+ – AG 18-19 M",
+    "sex": "M",
+    "place": null,
+    "status": "DSQ"
    }
   ],
-  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "source": "Rezultate oficiale Short Race OCREC Portugal 2025 (Final Results); timpi 100 m din foaia „100m Jamor Portugal” (clasament pe categorie după cel mai bun timp din calificări); Google Keep",
   "date_end": "2025-06-29"
  },
  {
