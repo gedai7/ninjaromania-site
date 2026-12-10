@@ -1,428 +1,439 @@
 {
-  "year": 2027,
-  "updated": "2026-12-04",
-  "events": [
-    {
-      "id": "naio-season-one",
-      "name": "NAIO Season One",
-      "date": "2027-01-16",
-      "date_end": "2027-01-17",
-      "city": "Płock",
-      "country": "PL",
-      "format": "ninja",
-      "tentative_place": true
-    },
-    {
-      "id": "ninja-series-finals",
-      "name": "Ninja Series International Finals",
-      "date": "2027-01-23",
-      "date_end": "2027-01-24",
-      "city": "Grodzisk Mazowiecki",
-      "country": "PL",
-      "format": "ninja",
-      "note": "Finala sezonului 2026 al ligii poloneze; străinii se înscriu direct.",
-      "url": "https://ninjaseries.pl/"
-    },
-    {
-      "id": "cesar-2en1-ian",
-      "name": "César Ninja 2 en 1",
-      "date": "2027-01-24",
-      "city": "Fontaine-lès-Dijon",
-      "country": "FR",
-      "format": "ninja",
-      "tentative": true,
-      "note": "Calificare pentru finala WNL Franța. Organizatorul scrie „duminică 23”, dar 23 ianuarie e sâmbătă.",
-      "url": "http://cesarninja.fr/"
-    },
-    {
-      "id": "cesar-2en1-feb",
-      "name": "César Ninja 2 en 1",
-      "date": "2027-02-14",
-      "city": "Fontaine-lès-Dijon",
-      "country": "FR",
-      "format": "ninja",
-      "url": "http://cesarninja.fr/"
-    },
-    {
-      "id": "nbl-1",
-      "name": "Ninja-Bundesliga",
-      "date": "2027-02-27",
-      "date_end": "2027-02-28",
-      "city": "",
-      "country": "DE",
-      "format": "ninja",
-      "note": "Locația se anunță.",
-      "url": "https://www.ninja-bundesliga.de/"
-    },
-    {
-      "id": "spartan-valmorel",
-      "name": "Spartan Valmorel",
-      "date": "2027-03-20",
-      "date_end": "2027-03-21",
-      "city": "Valmorel",
-      "country": "FR",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "spartan-santa-domenica",
-      "name": "Spartan Santa Domenica",
-      "date": "2027-04-03",
-      "date_end": "2027-04-04",
-      "city": "Santa Domenica",
-      "country": "IT",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "spartan-munchen",
-      "name": "Spartan München",
-      "date": "2027-04-09",
-      "date_end": "2027-04-10",
-      "city": "München",
-      "country": "DE",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "ninja-cup-troisdorf",
-      "name": "Ninja Cup Troisdorf 3.0",
-      "date": "2027-04-10",
-      "city": "Troisdorf",
-      "country": "DE",
-      "format": "ninja",
-      "url": "https://id.lets.ninja/kalender/liste/seite/2/"
-    },
-    {
-      "id": "blocker",
-      "name": "BLOCKER",
-      "date": "2027-04-10",
-      "date_end": "2027-04-11",
-      "city": "",
-      "country": "DE",
-      "format": "ninja",
-      "note": "Locația se anunță.",
-      "url": "https://id.lets.ninja/kalender/liste/seite/2/"
-    },
-    {
-      "id": "tough-viking-goteborg",
-      "name": "Tough Viking",
-      "date": "2027-04-24",
-      "city": "Göteborg",
-      "country": "SE",
-      "format": "ocr"
-    },
-    {
-      "id": "spartan-orte",
-      "name": "Spartan Orte – Roma",
-      "date": "2027-04-24",
-      "date_end": "2027-04-26",
-      "city": "Orte",
-      "country": "IT",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "nbl-2",
-      "name": "Ninja-Bundesliga",
-      "date": "2027-05-08",
-      "date_end": "2027-05-09",
-      "city": "",
-      "country": "DE",
-      "format": "ninja",
-      "note": "Locația se anunță.",
-      "url": "https://www.ninja-bundesliga.de/"
-    },
-    {
-      "id": "spartan-carcassonne",
-      "name": "Spartan Carcassonne",
-      "date": "2027-05-08",
-      "date_end": "2027-05-09",
-      "city": "Carcassonne",
-      "country": "FR",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "cesar-mai",
-      "name": "César Ninja",
-      "date": "2027-05-22",
-      "date_end": "2027-05-23",
-      "city": "Fontaine-lès-Dijon",
-      "country": "FR",
-      "format": "ninja",
-      "note": "Concurs deschis, de la 6 ani.",
-      "url": "http://cesarninja.fr/"
-    },
-    {
-      "id": "turnfest-nurnberg",
-      "name": "Turnfest – concurs PRO Ninja",
-      "date": "2027-05-29",
-      "city": "Nürnberg",
-      "country": "DE",
-      "format": "ninja",
-      "url": "https://id.lets.ninja/kalender/liste/seite/2/"
-    },
-    {
-      "id": "spartan-andorra",
-      "name": "Spartan Andorra",
-      "date": "2027-06-05",
-      "date_end": "2027-06-06",
-      "city": "",
-      "country": "AD",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "ninja-skillz-challenge",
-      "name": "Ninja Skillz Challenge",
-      "date": "2027-06-06",
-      "city": "Weiterstadt",
-      "country": "DE",
-      "format": "ninja",
-      "url": "https://id.lets.ninja/kalender/liste/seite/2/"
-    },
-    {
-      "id": "spartan-saint-croix",
-      "name": "Spartan Saint-Croix",
-      "date": "2027-06-11",
-      "date_end": "2027-06-12",
-      "city": "Sainte-Croix",
-      "country": "CH",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "spartan-kulmbach",
-      "name": "Spartan Kulmbach",
-      "date": "2027-06-11",
-      "date_end": "2027-06-13",
-      "city": "Kulmbach",
-      "country": "DE",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "desafio-gernika",
-      "name": "Desafío Gernika",
-      "date": "2027-06-13",
-      "city": "Gernika",
-      "country": "ES",
-      "format": "ocr",
-      "note": "Locuri de calificare pentru OCR World Championships.",
-      "url": "https://running.life/es/carrera/desafio-bizkaia"
-    },
-    {
-      "id": "spartan-st-polten",
-      "name": "Spartan St. Pölten",
-      "date": "2027-06-18",
-      "date_end": "2027-06-20",
-      "city": "St. Pölten",
-      "country": "AT",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "spartan-cheile-gradistei",
-      "name": "Spartan Cheile Grădiștei – Ultra & Trifecta",
-      "date": "2027-06-19",
-      "date_end": "2027-06-20",
-      "city": "Cheile Grădiștei, Brașov",
-      "country": "RO",
-      "format": "spartan",
-      "note": "Prima cursă Ultra (50 km) din România.",
-      "url": "https://ca.spartan.com/en/race/detail/11558/overview"
-    },
-    {
-      "id": "spartan-belluno",
-      "name": "Spartan Belluno",
-      "date": "2027-06-26",
-      "date_end": "2027-06-27",
-      "city": "Belluno",
-      "country": "IT",
-      "format": "spartan",
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "worlds-toughest-mudder",
-      "name": "World's Toughest Mudder",
-      "date": "2027-06-26",
-      "date_end": "2027-06-27",
-      "city": "Belvoir Castle",
-      "country": "UK",
-      "format": "ocr",
-      "note": "Cursă de 24 de ore.",
-      "url": "https://toughmudder.co.uk/?p=67337"
-    },
-    {
-      "id": "ocr-european-championships",
-      "name": "OCR European Championships",
-      "date": "2027-06-30",
-      "date_end": "2027-07-04",
-      "city": "Tartu",
-      "country": "EE",
-      "format": "ocr",
-      "champ": true,
-      "url": "https://worldobstacle.org/continental-championships"
-    },
-    {
-      "id": "spartan-ultra-wc",
-      "name": "Spartan Ultra World Championship",
-      "date": "2027-07-02",
-      "date_end": "2027-07-04",
-      "city": "Morzine",
-      "country": "FR",
-      "format": "spartan",
-      "champ": true,
-      "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
-    },
-    {
-      "id": "unaa-world-finals",
-      "name": "UNAA World Series Finals",
-      "date": "2027-07-14",
-      "date_end": "2027-07-17",
-      "city": "Rosemont (Chicago)",
-      "country": "US",
-      "format": "ninja",
-      "champ": true,
-      "note": "Înscrierile se deschid în mai 2027.",
-      "url": "https://www.ultimateninja.net/unaa-finals"
-    },
-    {
-      "id": "spartan-na-championship",
-      "name": "Spartan North American Championship",
-      "date": "2027-09-18",
-      "date_end": "2027-09-19",
-      "city": "Monroe (Seattle)",
-      "country": "US",
-      "format": "spartan",
-      "champ": true,
-      "url": "https://www.spartan.com/en/races/seattle"
-    },
-    {
-      "id": "nbl-3",
-      "name": "Ninja-Bundesliga",
-      "date": "2027-09-25",
-      "date_end": "2027-09-26",
-      "city": "",
-      "country": "DE",
-      "format": "ninja",
-      "note": "Locația se anunță.",
-      "url": "https://www.ninja-bundesliga.de/"
-    },
-    {
-      "id": "spartan-sprint-100m-wc",
-      "name": "Spartan Sprint & 100M World Championship",
-      "date": "2027-10-08",
-      "date_end": "2027-10-10",
-      "city": "Hvar",
-      "country": "HR",
-      "format": "spartan",
-      "champ": true,
-      "url": "https://www.spartan.com/en/race/championships/sprint"
-    },
-    {
-      "id": "cesar-all-out",
-      "name": "César All Out – Road to Europe",
-      "date": "2027-10-17",
-      "city": "Fontaine-lès-Dijon",
-      "country": "FR",
-      "format": "ninja",
-      "tentative": true,
-      "note": "Organizatorul scrie „duminică 18”, dar 18 octombrie e luni.",
-      "url": "http://cesarninja.fr/"
-    },
-    {
-      "id": "spartan-trifecta-wc",
-      "name": "Spartan Trifecta World Championship",
-      "date": "2027-11-05",
-      "date_end": "2027-11-07",
-      "city": "Sparta",
-      "country": "GR",
-      "format": "spartan",
-      "champ": true,
-      "url": "https://cr.spartan.com/es/race/championships/trifecta"
-    },
-    {
-      "id": "dubai-games",
-      "name": "Dubai Games",
-      "date": "2027-03-25",
-      "date_end": "2027-03-28",
-      "city": "Dubai",
-      "country": "AE",
-      "format": "ocr",
-      "note": "Competiție de obstacole pe echipe. Echipele internaționale concurează la Battle of the Cities.",
-      "url": "https://gulfnews.com/sport/dubai-games-2027-dates-announced-for-eighth-edition-1.500745148"
-    },
-    {
-      "id": "wnag-ninja-sport",
-      "name": "WNAG – etapă la Ninja Sport",
-      "date": "2027-03-06",
-      "date_end": "2027-03-07",
-      "city": "București (sala Ninja Sport)",
-      "country": "RO",
-      "format": "ninja",
-      "note": "Etapă World Ninja Athlete Games. Primii 5 se califică la UNAA World Series Finals.",
-      "url": "https://www.ultimateninja.net/wnag"
-    }
-  ],
-  "tba": [
-    {
-      "name": "Etapele Ligii Române de Ninja Sport 2027",
-      "when": "se anunță",
-      "format": "ninja",
-      "country": "RO"
-    },
-    {
-      "name": "Anatolian Warriors",
-      "when": "iulie 2027, Istanbul, Turcia – ziua exactă neanunțată. Concurs internațional de tip Ninja Warrior, premii de 1.000.000 TRY",
-      "format": "ninja",
-      "country": "TR",
-      "url": "https://www.anatolianwarriors.com.tr/En.html"
-    },
-    {
-      "name": "Campionatul European de Ninja",
-      "when": "toamna 2027, locație neanunțată",
-      "format": "ninja",
-      "champ": true
-    },
-    {
-      "name": "Campionatul Mondial WNL",
-      "when": "iunie 2027, SUA, locație neanunțată",
-      "format": "ninja",
-      "champ": true,
-      "url": "https://laninjas.com/wnl/"
-    },
-    {
-      "name": "Campionatul Mondial UIPM Obstacle (OCR + Ninja)",
-      "when": "Beijing, China, dată neanunțată",
-      "format": "ocr",
-      "champ": true
-    },
-    {
-      "name": "Ninja Challenge Livorno – finala Campionatului Italian",
-      "when": "probabil sfârșitul verii",
-      "format": "ninja",
-      "country": "IT"
-    },
-    {
-      "name": "Ninja Series – liga poloneză, sezonul 2027",
-      "when": "probabil iunie–noiembrie",
-      "format": "ninja",
-      "country": "PL",
-      "url": "https://ninjaseries.pl/"
-    },
-    {
-      "name": "Spartan LATAM Championship",
-      "when": "probabil vara, Ciudad de México",
-      "format": "spartan",
-      "country": "MX"
-    },
-    {
-      "name": "USAOCR National Championships",
-      "when": "dată neanunțată",
-      "format": "ocr",
-      "country": "US"
-    }
-  ]
+ "year": 2027,
+ "updated": "2026-12-10",
+ "events": [
+  {
+   "id": "naio-season-one",
+   "name": "NAIO Season One",
+   "date": "2027-01-16",
+   "date_end": "2027-01-17",
+   "city": "Płock",
+   "country": "PL",
+   "format": "ninja",
+   "tentative_place": true
+  },
+  {
+   "id": "ninja-series-finals",
+   "name": "Ninja Series International Finals",
+   "date": "2027-01-23",
+   "date_end": "2027-01-24",
+   "city": "Grodzisk Mazowiecki",
+   "country": "PL",
+   "format": "ninja",
+   "note": "Finala sezonului 2026 al ligii poloneze; străinii se înscriu direct.",
+   "url": "https://ninjaseries.pl/"
+  },
+  {
+   "id": "cesar-2en1-ian",
+   "name": "César Ninja 2 en 1",
+   "date": "2027-01-24",
+   "city": "Fontaine-lès-Dijon",
+   "country": "FR",
+   "format": "ninja",
+   "tentative": true,
+   "note": "Calificare pentru finala WNL Franța. Organizatorul scrie „duminică 23”, dar 23 ianuarie e sâmbătă.",
+   "url": "http://cesarninja.fr/"
+  },
+  {
+   "id": "cesar-2en1-feb",
+   "name": "César Ninja 2 en 1",
+   "date": "2027-02-14",
+   "city": "Fontaine-lès-Dijon",
+   "country": "FR",
+   "format": "ninja",
+   "url": "http://cesarninja.fr/"
+  },
+  {
+   "id": "nbl-1",
+   "name": "Ninja-Bundesliga",
+   "date": "2027-02-27",
+   "date_end": "2027-02-28",
+   "city": "",
+   "country": "DE",
+   "format": "ninja",
+   "note": "Locația se anunță.",
+   "url": "https://www.ninja-bundesliga.de/"
+  },
+  {
+   "id": "wnag-ninja-sport",
+   "name": "WNAG – etapă la Ninja Sport",
+   "date": "2027-03-06",
+   "date_end": "2027-03-07",
+   "city": "București (sala Ninja Sport)",
+   "country": "RO",
+   "format": "ninja",
+   "note": "Etapă World Ninja Athlete Games. Primii 5 se califică la UNAA World Series Finals.",
+   "url": "https://www.ultimateninja.net/wnag"
+  },
+  {
+   "id": "spartan-valmorel",
+   "name": "Spartan Valmorel",
+   "date": "2027-03-20",
+   "date_end": "2027-03-21",
+   "city": "Valmorel",
+   "country": "FR",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "dubai-games",
+   "name": "Dubai Games",
+   "date": "2027-03-25",
+   "date_end": "2027-03-28",
+   "city": "Dubai",
+   "country": "AE",
+   "format": "ocr",
+   "note": "Competiție de obstacole pe echipe. Echipele internaționale concurează la Battle of the Cities.",
+   "url": "https://gulfnews.com/sport/dubai-games-2027-dates-announced-for-eighth-edition-1.500745148"
+  },
+  {
+   "id": "spartan-santa-domenica",
+   "name": "Spartan Santa Domenica",
+   "date": "2027-04-03",
+   "date_end": "2027-04-04",
+   "city": "Santa Domenica",
+   "country": "IT",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "spartan-munchen",
+   "name": "Spartan München",
+   "date": "2027-04-09",
+   "date_end": "2027-04-10",
+   "city": "München",
+   "country": "DE",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "ninja-cup-troisdorf",
+   "name": "Ninja Cup Troisdorf 3.0",
+   "date": "2027-04-10",
+   "city": "Troisdorf",
+   "country": "DE",
+   "format": "ninja",
+   "url": "https://id.lets.ninja/kalender/liste/seite/2/"
+  },
+  {
+   "id": "blocker",
+   "name": "BLOCKER",
+   "date": "2027-04-10",
+   "date_end": "2027-04-11",
+   "city": "",
+   "country": "DE",
+   "format": "ninja",
+   "note": "Locația se anunță.",
+   "url": "https://id.lets.ninja/kalender/liste/seite/2/"
+  },
+  {
+   "id": "cn-pentatlon-modern",
+   "name": "Campionatul Național de Pentatlon Modern",
+   "date": "2027-04-17",
+   "date_end": "2027-04-18",
+   "city": "București (sala Ninja Sport)",
+   "country": "RO",
+   "format": "pentatlon",
+   "champ": true,
+   "note": "Găzduit în sala Ninja Sport."
+  },
+  {
+   "id": "tough-viking-goteborg",
+   "name": "Tough Viking",
+   "date": "2027-04-24",
+   "city": "Göteborg",
+   "country": "SE",
+   "format": "ocr"
+  },
+  {
+   "id": "spartan-orte",
+   "name": "Spartan Orte – Roma",
+   "date": "2027-04-24",
+   "date_end": "2027-04-26",
+   "city": "Orte",
+   "country": "IT",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "nbl-2",
+   "name": "Ninja-Bundesliga",
+   "date": "2027-05-08",
+   "date_end": "2027-05-09",
+   "city": "",
+   "country": "DE",
+   "format": "ninja",
+   "note": "Locația se anunță.",
+   "url": "https://www.ninja-bundesliga.de/"
+  },
+  {
+   "id": "spartan-carcassonne",
+   "name": "Spartan Carcassonne",
+   "date": "2027-05-08",
+   "date_end": "2027-05-09",
+   "city": "Carcassonne",
+   "country": "FR",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "cesar-mai",
+   "name": "César Ninja",
+   "date": "2027-05-22",
+   "date_end": "2027-05-23",
+   "city": "Fontaine-lès-Dijon",
+   "country": "FR",
+   "format": "ninja",
+   "note": "Concurs deschis, de la 6 ani.",
+   "url": "http://cesarninja.fr/"
+  },
+  {
+   "id": "turnfest-nurnberg",
+   "name": "Turnfest – concurs PRO Ninja",
+   "date": "2027-05-29",
+   "city": "Nürnberg",
+   "country": "DE",
+   "format": "ninja",
+   "url": "https://id.lets.ninja/kalender/liste/seite/2/"
+  },
+  {
+   "id": "spartan-andorra",
+   "name": "Spartan Andorra",
+   "date": "2027-06-05",
+   "date_end": "2027-06-06",
+   "city": "",
+   "country": "AD",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "ninja-skillz-challenge",
+   "name": "Ninja Skillz Challenge",
+   "date": "2027-06-06",
+   "city": "Weiterstadt",
+   "country": "DE",
+   "format": "ninja",
+   "url": "https://id.lets.ninja/kalender/liste/seite/2/"
+  },
+  {
+   "id": "spartan-saint-croix",
+   "name": "Spartan Saint-Croix",
+   "date": "2027-06-11",
+   "date_end": "2027-06-12",
+   "city": "Sainte-Croix",
+   "country": "CH",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "spartan-kulmbach",
+   "name": "Spartan Kulmbach",
+   "date": "2027-06-11",
+   "date_end": "2027-06-13",
+   "city": "Kulmbach",
+   "country": "DE",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "desafio-gernika",
+   "name": "Desafío Gernika",
+   "date": "2027-06-13",
+   "city": "Gernika",
+   "country": "ES",
+   "format": "ocr",
+   "note": "Locuri de calificare pentru OCR World Championships.",
+   "url": "https://running.life/es/carrera/desafio-bizkaia"
+  },
+  {
+   "id": "spartan-st-polten",
+   "name": "Spartan St. Pölten",
+   "date": "2027-06-18",
+   "date_end": "2027-06-20",
+   "city": "St. Pölten",
+   "country": "AT",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "spartan-cheile-gradistei",
+   "name": "Spartan Cheile Grădiștei – Ultra & Trifecta",
+   "date": "2027-06-19",
+   "date_end": "2027-06-20",
+   "city": "Cheile Grădiștei, Brașov",
+   "country": "RO",
+   "format": "spartan",
+   "note": "Prima cursă Ultra (50 km) din România.",
+   "url": "https://ca.spartan.com/en/race/detail/11558/overview"
+  },
+  {
+   "id": "spartan-belluno",
+   "name": "Spartan Belluno",
+   "date": "2027-06-26",
+   "date_end": "2027-06-27",
+   "city": "Belluno",
+   "country": "IT",
+   "format": "spartan",
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "worlds-toughest-mudder",
+   "name": "World's Toughest Mudder",
+   "date": "2027-06-26",
+   "date_end": "2027-06-27",
+   "city": "Belvoir Castle",
+   "country": "UK",
+   "format": "ocr",
+   "note": "Cursă de 24 de ore.",
+   "url": "https://toughmudder.co.uk/?p=67337"
+  },
+  {
+   "id": "ocr-european-championships",
+   "name": "OCR European Championships",
+   "date": "2027-06-30",
+   "date_end": "2027-07-04",
+   "city": "Tartu",
+   "country": "EE",
+   "format": "ocr",
+   "champ": true,
+   "url": "https://worldobstacle.org/continental-championships"
+  },
+  {
+   "id": "spartan-ultra-wc",
+   "name": "Spartan Ultra World Championship",
+   "date": "2027-07-02",
+   "date_end": "2027-07-04",
+   "city": "Morzine",
+   "country": "FR",
+   "format": "spartan",
+   "champ": true,
+   "url": "https://fr.spartan.com/en/life/focus/2027-spartan-race-schedule-dates-details-venues-and-more"
+  },
+  {
+   "id": "unaa-world-finals",
+   "name": "UNAA World Series Finals",
+   "date": "2027-07-14",
+   "date_end": "2027-07-17",
+   "city": "Rosemont (Chicago)",
+   "country": "US",
+   "format": "ninja",
+   "champ": true,
+   "note": "Înscrierile se deschid în mai 2027.",
+   "url": "https://www.ultimateninja.net/unaa-finals"
+  },
+  {
+   "id": "spartan-na-championship",
+   "name": "Spartan North American Championship",
+   "date": "2027-09-18",
+   "date_end": "2027-09-19",
+   "city": "Monroe (Seattle)",
+   "country": "US",
+   "format": "spartan",
+   "champ": true,
+   "url": "https://www.spartan.com/en/races/seattle"
+  },
+  {
+   "id": "nbl-3",
+   "name": "Ninja-Bundesliga",
+   "date": "2027-09-25",
+   "date_end": "2027-09-26",
+   "city": "",
+   "country": "DE",
+   "format": "ninja",
+   "note": "Locația se anunță.",
+   "url": "https://www.ninja-bundesliga.de/"
+  },
+  {
+   "id": "spartan-sprint-100m-wc",
+   "name": "Spartan Sprint & 100M World Championship",
+   "date": "2027-10-08",
+   "date_end": "2027-10-10",
+   "city": "Hvar",
+   "country": "HR",
+   "format": "spartan",
+   "champ": true,
+   "url": "https://www.spartan.com/en/race/championships/sprint"
+  },
+  {
+   "id": "cesar-all-out",
+   "name": "César All Out – Road to Europe",
+   "date": "2027-10-17",
+   "city": "Fontaine-lès-Dijon",
+   "country": "FR",
+   "format": "ninja",
+   "tentative": true,
+   "note": "Organizatorul scrie „duminică 18”, dar 18 octombrie e luni.",
+   "url": "http://cesarninja.fr/"
+  },
+  {
+   "id": "spartan-trifecta-wc",
+   "name": "Spartan Trifecta World Championship",
+   "date": "2027-11-05",
+   "date_end": "2027-11-07",
+   "city": "Sparta",
+   "country": "GR",
+   "format": "spartan",
+   "champ": true,
+   "url": "https://cr.spartan.com/es/race/championships/trifecta"
+  }
+ ],
+ "tba": [
+  {
+   "name": "Etapele Ligii Române de Ninja Sport 2027",
+   "when": "se anunță",
+   "format": "ninja",
+   "country": "RO"
+  },
+  {
+   "name": "Anatolian Warriors",
+   "when": "iulie 2027, Istanbul, Turcia – ziua exactă neanunțată. Concurs internațional de tip Ninja Warrior, premii de 1.000.000 TRY",
+   "format": "ninja",
+   "country": "TR",
+   "url": "https://www.anatolianwarriors.com.tr/En.html"
+  },
+  {
+   "name": "Campionatul European de Ninja",
+   "when": "toamna 2027, locație neanunțată",
+   "format": "ninja",
+   "champ": true
+  },
+  {
+   "name": "Campionatul Mondial WNL",
+   "when": "iunie 2027, SUA, locație neanunțată",
+   "format": "ninja",
+   "champ": true,
+   "url": "https://laninjas.com/wnl/"
+  },
+  {
+   "name": "Campionatul Mondial UIPM Obstacle (OCR + Ninja)",
+   "when": "Beijing, China, dată neanunțată",
+   "format": "ocr",
+   "champ": true
+  },
+  {
+   "name": "Ninja Challenge Livorno – finala Campionatului Italian",
+   "when": "probabil sfârșitul verii",
+   "format": "ninja",
+   "country": "IT"
+  },
+  {
+   "name": "Ninja Series – liga poloneză, sezonul 2027",
+   "when": "probabil iunie–noiembrie",
+   "format": "ninja",
+   "country": "PL",
+   "url": "https://ninjaseries.pl/"
+  },
+  {
+   "name": "Spartan LATAM Championship",
+   "when": "probabil vara, Ciudad de México",
+   "format": "spartan",
+   "country": "MX"
+  },
+  {
+   "name": "USAOCR National Championships",
+   "when": "dată neanunțată",
+   "format": "ocr",
+   "country": "US"
+  }
+ ]
 }

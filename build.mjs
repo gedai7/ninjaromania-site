@@ -224,7 +224,7 @@ if (calendar) {
   const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic', AE: 'Emiratele Arabe Unite', CN: 'China', TR: 'Turcia' };
   const OTHER = new Set(['AE', 'CN']);
   const AMERICA = new Set(['US', 'MX', 'CA']);
-  const FMT = { ninja: 'Ninja', ocr: 'OCR', spartan: 'Spartan' };
+  const FMT = { ninja: 'Ninja', ocr: 'OCR', spartan: 'Spartan', pentatlon: 'Pentatlon modern' };
   const LS = ['ian', 'feb', 'mar', 'apr', 'mai', 'iun', 'iul', 'aug', 'sep', 'oct', 'noi', 'dec'];
   const region = (c) => (c === 'RO' ? 'ro' : AMERICA.has(c) ? 'america' : OTHER.has(c) ? 'alte' : 'europa');
   const cls = (e) => ['cal-card', `f-${e.format}`, `r-${region(e.country)}`, e.champ ? 'f-champ' : ''].filter(Boolean).join(' ');
@@ -261,7 +261,7 @@ ${e.note ? `<p class="cal-note">${esc(e.note)}</p>` : ''}
     body: `<h1 class="page-title">Calendar ${CY}</h1>
 <p class="lead-in" style="margin-top:0">Competițiile de Ninja, OCR și Spartan din ${CY}, în România, Europa, America și Asia. Datele sunt cele anunțate de organizatori până la ${fdate(calendar.updated)} – verifică-le pe site-ul fiecărui organizator înainte să te înscrii.</p>
 <p class="cta-row"><a class="btn" href="/calendar/ninja-ocr-${CY}.ics" download>Adaugă tot calendarul în telefon (.ics)</a></p>
-<div class="cal-filters" data-group="f"><span>Format</span><button class="on" data-v="">Toate</button><button data-v="f-ninja">Ninja</button><button data-v="f-ocr">OCR</button><button data-v="f-spartan">Spartan</button><button data-v="f-champ">Campionate</button></div>
+<div class="cal-filters" data-group="f"><span>Format</span><button class="on" data-v="">Toate</button><button data-v="f-ninja">Ninja</button><button data-v="f-ocr">OCR</button><button data-v="f-spartan">Spartan</button><button data-v="f-pentatlon">Pentatlon</button><button data-v="f-champ">Campionate</button></div>
 <div class="cal-filters" data-group="r"><span>Unde</span><button class="on" data-v="">Toate</button><button data-v="r-ro">România</button><button data-v="r-europa">Europa</button><button data-v="r-america">America</button><button data-v="r-alte">Asia</button></div>
 <div class="cal-filters" data-group="c"><span>Țara</span><button class="on" data-v="">Toate</button>${countries.map((c) => `<button data-v="c-${c}">${esc(TARI[c] || c)}</button>`).join('')}</div>
 <p class="cal-count" id="calN"></p>
