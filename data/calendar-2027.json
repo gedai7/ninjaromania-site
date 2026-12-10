@@ -411,16 +411,6 @@
       "country": "RO",
       "format": "ninja",
       "note": "Etapă a Ligii Române de Ninja Sport. Dată propusă, în curs de confirmare."
-    },
-    {
-      "id": "cn-pentatlon-modern",
-      "name": "Campionatul Național de Pentatlon Modern",
-      "date": "2027-04-17",
-      "date_end": "2027-04-18",
-      "city": "",
-      "country": "RO",
-      "format": "ocr",
-      "note": "Pentatlonul modern include proba de obstacole. Locația se anunță."
     }
   ],
   "tba": [

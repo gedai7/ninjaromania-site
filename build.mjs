@@ -123,7 +123,7 @@ const ICON = {
 const wrapTitles = (html) => html.replace(/<(h1|h2)([^>]*class="page-title"[^>]*)>([\s\S]*?)<\/\1>/g, (m, t, a, inner) => `<${t}${a}><span class="tt">${inner}</span></${t}>`);
 const linkify = (html) => html.replace(/(href|src)="\/(?!\/)/g, `$1="${BASE}/`);
 
-function layout({ title, active, body, desc = '', pathName = '/' }) {
+function layout({ title, active, body, desc = '', pathName = '/', noindex = false }) {
   const nav = site.nav.map(({ label, href }) => `<a href="${L(href)}"${href === active ? ' class="on" aria-current="page"' : ''}>${esc(label)}</a>`).join('');
   const soc = Object.entries(site.social).map(([k, u]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${k}">${ICON[k] || ''}</a>`).join('');
   const full = title ? `${title} – ${site.name}` : `${site.name} – ${site.tagline}`;
@@ -141,7 +141,7 @@ function layout({ title, active, body, desc = '', pathName = '/' }) {
 <meta property="og:type" content="website"><meta property="og:locale" content="ro_RO">
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc || site.tagline)}">
 <meta property="og:url" content="${site.url}${pathName}"><meta property="og:image" content="${site.url}/assets/og.jpg">
-${BASE ? '<meta name="robots" content="noindex">' : ''}
+${BASE || noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="stylesheet" href="${ver('/assets/style.css')}">
 <link rel="stylesheet" href="${ver('/assets/liga.css')}">
 </head>
@@ -216,6 +216,7 @@ ${Object.keys(byYear).sort().reverse().map((y) => `<section class="year"><h2 cla
 }
 
 /* ---------- calendar competițional (data/calendar-<an>.json) ---------- */
+const HIDDEN = new Set();
 const calFiles = fs.readdirSync('data').filter((f) => /^calendar-\d{4}\.json$/.test(f)).sort();
 const calendar = calFiles.length ? R('data/' + calFiles.at(-1)) : null;
 const icsFiles = {};
@@ -270,6 +271,95 @@ ${Object.keys(byMonth).map(Number).sort((a, b) => a - b).map((m) => `<section cl
 <section class="cal-tba"><h2 class="sub">Fără dată anunțată</h2><ul>${calendar.tba.map((t) => `<li><b>${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>` : esc(t.name)}</b> <span class="tg tg-${t.format}">${FMT[t.format]}</span>${t.champ ? '<span class="tg tg-champ">Campionat</span>' : ''}<small>${esc(t.when)}</small></li>`).join('')}</ul></section>
 <p class="src">Ai un concurs care lipsește sau o dată schimbată? Scrie-ne la <a href="mailto:${site.email}">${esc(site.email)}</a>.</p>`,
   });
+  /* ---------- planner privat (/planner/): nu apare în meniu, sitemap sau Google ---------- */
+  const PL = fs.existsSync(`data/planner-${CY}.json`) ? R(`data/planner-${CY}.json`) : null;
+  if (PL) {
+    HIDDEN.add(PL.path);
+    const D0 = Date.UTC(CY, 0, 1), NDAYS = (Date.UTC(CY + 1, 0, 1) - D0) / 864e5;
+    const doy = (s) => Math.round((Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10)) - D0) / 864e5);
+    const span = (x) => [Math.max(0, doy(x.date)), Math.min(NDAYS - 1, doy(x.date_end || x.date))];
+    const pct = (i) => ((i / NDAYS) * 100).toFixed(3);
+    const isoOf = (i) => new Date(D0 + i * 864e5).toISOString().slice(0, 10);
+    const club = (e) => e.country === 'RO' && /Ninja Sport/.test(e.city || '') ;
+    const key = (e) => club(e) || e.country === 'RO' || e.champ;
+    const rangeTxt = (x) => { const [, m, d] = x.date.split('-').map(Number); if (!x.date_end) return `${d} ${LS[m - 1]}`; const [, m2, d2] = x.date_end.split('-').map(Number); return m === m2 ? `${d}–${d2} ${LS[m - 1]}` : `${d} ${LS[m - 1]} – ${d2} ${LS[m2 - 1]}`; };
+    const evCls = (e) => ['pl-ev', `f-${e.format}`, e.champ ? 'is-champ' : '', e.country === 'RO' ? 'is-ro' : '', club(e) ? 'is-club' : ''].filter(Boolean).join(' ');
+    // rânduri pe linia anului
+    const ROWS = [
+      ['Sala Ninja Sport', (e) => club(e)],
+      ['Alte concursuri în România', (e) => e.country === 'RO' && !club(e)],
+      ['Ninja', (e) => e.country !== 'RO' && e.format === 'ninja'],
+      ['OCR', (e) => e.country !== 'RO' && e.format === 'ocr'],
+      ['Spartan', (e) => e.country !== 'RO' && e.format === 'spartan'],
+      ['Pentatlon', (e) => e.country !== 'RO' && e.format === 'pentatlon'],
+    ];
+    const bar = (e) => { const [a, b] = span(e); return `<button type="button" class="${evCls(e)}" data-f="f-${e.format}" data-d="${e.date}" style="left:${pct(a)}%;width:max(6px,${pct(b - a + 1)}%)" aria-label="${esc(e.name)}, ${rangeTxt(e)}"><span>${esc(e.name)}</span></button>`; };
+    const layerBar = (k, x) => { const [a, b] = span(x); return `<button type="button" class="pl-ly ly-${k}" data-d="${b < 0 ? CY + '-01-01' : isoOf(a)}" style="left:${pct(a)}%;width:max(4px,${pct(b - a + 1)}%)" aria-label="${esc(x.name)}, ${rangeTxt(x)}"><span>${esc(x.name)}</span></button>`; };
+    const monthTicks = LUNI.map((m, i) => `<span style="left:${pct(doy(`${CY}-${String(i + 1).padStart(2, '0')}-01`))}%">${m.slice(0, 3)}</span>`).join('');
+    const timeline = `<div class="pl-tl-scroll"><div class="pl-tl">
+<div class="pl-row pl-head"><b></b><div class="pl-track">${monthTicks}</div></div>
+${ROWS.map(([label, f]) => { const l = all.filter(f); return l.length ? `<div class="pl-row"><b>${label}</b><div class="pl-track">${l.map(bar).join('')}</div></div>` : ''; }).join('')}
+${Object.entries(PL.layers).map(([k, ly]) => `<div class="pl-row pl-layer" data-layer="${k}"><b>${esc(ly.label)}</b><div class="pl-track">${ly.items.map((x) => layerBar(k, x)).join('')}</div></div>`).join('')}
+</div></div>`;
+    // zile: evenimente + straturi
+    const dayEv = {}, dayLy = {};
+    for (const e of all) { const [a, b] = span(e); for (let i = a; i <= b; i++) (dayEv[i] ||= []).push(e); }
+    for (const [k, ly] of Object.entries(PL.layers)) for (const x of ly.items) { const [a, b] = span(x); for (let i = a; i <= b; i++) (dayLy[i] ||= []).push([k, x.name]); }
+    const DOW = ['L', 'Ma', 'Mi', 'J', 'V', 'S', 'D'];
+    const months = LUNI.map((m, mi) => {
+      const first = doy(`${CY}-${String(mi + 1).padStart(2, '0')}-01`), n = new Date(Date.UTC(CY, mi + 1, 0)).getUTCDate();
+      const lead = (new Date(D0 + first * 864e5).getUTCDay() + 6) % 7;
+      let cells = '<span class="pl-pad"></span>'.repeat(lead);
+      for (let d = 1; d <= n; d++) {
+        const i = first + d - 1, evs = dayEv[i] || [], lys = (dayLy[i] || []).map(([k]) => 'ly-' + k);
+        const dots = evs.slice(0, 4).map((e) => `<i class="${evCls(e).replace('pl-ev', 'pl-dot')}"></i>`).join('');
+        cells += `<button type="button" class="pl-day ${[...new Set(lys)].join(' ')}${(i + lead - first) % 7 === 6 ? ' is-sun' : ''}${evs.length ? ' has-ev' : ''}" data-d="${isoOf(i)}" data-f="${[...new Set(evs.map((e) => 'f-' + e.format))].join(' ')}" aria-label="${d} ${m}${evs.length ? ', ' + evs.length + ' concursuri' : ''}"><b>${d}</b><span class="pl-dots">${dots}</span></button>`;
+      }
+      return `<section class="pl-month"><h3>${m}</h3><div class="pl-grid">${DOW.map((x) => `<small>${x}</small>`).join('')}${cells}</div></section>`;
+    }).join('');
+    // planul sezonului: evenimente cheie + săptămâni între ele
+    const keyEv = all.filter(key);
+    const plan = keyEv.map((e, i) => { const gap = i ? Math.round((doy(e.date) - doy(keyEv[i - 1].date_end || keyEv[i - 1].date)) / 7) : null; return `${gap !== null && gap > 0 ? `<li class="pl-gap">${gap} ${gap === 1 ? 'săptămână' : 'săptămâni'}</li>` : ''}<li class="${evCls(e)}" data-d="${e.date}"><time>${rangeTxt(e)}</time><b>${esc(e.name)}</b><small>${esc(place(e))}</small></li>`; }).join('');
+    // suprapuneri
+    const conf = [];
+    for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) {
+      const a = all[i], b = all[j], [a1, a2] = span(a), [b1, b2] = span(b);
+      if (a1 <= b2 && b1 <= a2 && ((key(a) && key(b)) || club(a) || club(b))) conf.push([Math.max(a1, b1), `<b>${esc(a.name)}</b> și <b>${esc(b.name)}</b> se suprapun (${rangeTxt(a)} / ${rangeTxt(b)}).`]);
+    }
+    for (const e of all.filter(key)) {
+      const [a, b] = span(e);
+      for (let i = a; i <= b; i++) for (const [k, name] of dayLy[i] || []) {
+        const wd = new Date(D0 + i * 864e5).getUTCDay();
+        if (k === 'sarbatori' || (k === 'examene' && wd > 0 && wd < 6) || (k === 'vacante' && club(e) && /schi/.test(name))) conf.push([i, `<b>${esc(e.name)}</b> (${rangeTxt(e)}) cade ${k === 'sarbatori' ? 'de' : k === 'examene' ? 'în timpul' : 'în'} <b>${esc(name)}</b>.`]);
+      }
+    }
+    const confHtml = [...new Map(conf.sort((x, y) => x[0] - y[0]).map((c) => [c[1], c])).values()].map(([i, t]) => `<li data-d="${isoOf(i)}">${t}</li>`).join('');
+    // date pentru panoul „ziua selectată”
+    const dayData = {};
+    for (let i = 0; i < NDAYS; i++) if (dayEv[i] || dayLy[i]) dayData[isoOf(i)] = { e: (dayEv[i] || []).map((e) => ({ n: e.name, p: place(e), f: FMT[e.format], c: evCls(e), r: rangeTxt(e), u: e.url || '' })), l: [...new Set((dayLy[i] || []).map(([, n]) => n))] };
+    const stats = [[all.length, 'concursuri cu dată'], [all.filter((e) => e.country === 'RO').length, 'în România'], [all.filter((e) => e.champ).length, 'campionate']];
+    const clubNext = all.filter(club).map((e) => ({ d: e.date, n: e.name }));
+    page(PL.path, {
+      title: `Planner ${CY}`, active: '', noindex: true,
+      desc: `Planner privat ${CY}.`,
+      body: `<div class="pl">
+<h1 class="page-title pl-title">Planner ${CY}</h1>
+<div class="pl-kpis">${stats.map(([v, l]) => `<div class="pl-kpi"><b>${v}</b><span>${l}</span></div>`).join('')}<div class="pl-kpi pl-next" id="plNext" data-club='${esc(JSON.stringify(clubNext))}'><b>–</b><span>următoarea etapă Ninja Sport</span></div></div>
+<div class="pl-bar"><div class="cal-filters pl-f" data-group="f"><span>Format</span><button class="on" data-v="">Toate</button><button data-v="f-ninja">Ninja</button><button data-v="f-ocr">OCR</button><button data-v="f-spartan">Spartan</button><button data-v="f-pentatlon">Pentatlon</button></div>
+<div class="cal-filters pl-ly-f"><span>Straturi</span>${Object.entries(PL.layers).map(([k, ly]) => `<button class="on ly-${k}" data-layer="${k}" aria-pressed="true">${esc(ly.label.replace(/ \(.*\)/, ''))}</button>`).join('')}</div></div>
+<section class="pl-panel"><h2 class="sub">Anul pe scurt</h2>${timeline}<p class="pl-legend"><i class="pl-dot f-ninja"></i>Ninja <i class="pl-dot f-ocr"></i>OCR <i class="pl-dot f-spartan"></i>Spartan <i class="pl-dot f-pentatlon"></i>Pentatlon <i class="pl-dot is-champ"></i>Campionat <i class="pl-dot is-ro"></i>România</p></section>
+<div class="pl-cols">
+<section class="pl-panel pl-main"><h2 class="sub">Lunile</h2><div class="pl-detail" id="plDetail" aria-live="polite"><p>Atinge o zi ca să vezi ce e în ea.</p></div><div class="pl-months">${months}</div></section>
+<aside class="pl-side">
+<section class="pl-panel"><h2 class="sub">Planul sezonului</h2><ul class="pl-plan">${plan}</ul></section>
+<section class="pl-panel"><h2 class="sub">Suprapuneri</h2><ul class="pl-conf">${confHtml || '<li>Nicio suprapunere.</li>'}</ul></section>
+<section class="pl-panel"><h2 class="sub">Descărcări</h2><p><a class="btn" href="/calendar/ninja-ocr-${CY}.ics" download>Calendarul în telefon (.ics)</a></p><p><a href="/calendar/">Lista completă a concursurilor</a></p><p class="pl-src">${esc(PL.source)}</p></section>
+</aside></div>
+<script type="application/json" id="plData">${JSON.stringify(dayData).replace(/</g, '\\u003c')}</script>
+</div>`,
+    });
+  }
+
 }
 
 /* ---------- pagini: clasamente ---------- */
@@ -453,7 +543,7 @@ for (const [p, html] of Object.entries(pages)) {
   fs.writeFileSync(file, html);
 }
 for (const [f, txt] of Object.entries(icsFiles)) { fs.mkdirSync(path.dirname(path.join(OUT, f)), { recursive: true }); fs.writeFileSync(path.join(OUT, f), txt); }
-fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.keys(pages).filter((p) => p !== '/404/' && !site.redirects[p]).map((p) => `<url><loc>${site.url}${p}</loc></url>`).join('')}</urlset>\n`);
+fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.keys(pages).filter((p) => p !== '/404/' && !site.redirects[p] && !HIDDEN.has(p)).map((p) => `<url><loc>${site.url}${p}</loc></url>`).join('')}</urlset>\n`);
 fs.writeFileSync(path.join(OUT, 'robots.txt'), BASE ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 // .htaccess pentru hosting Apache (ninjaromania.ro): redirecționări 301 de la adresele vechi WordPress
 fs.writeFileSync(path.join(OUT, '.htaccess'), `ErrorDocument 404 /404.html\nRewriteEngine On\n${Object.entries(site.redirects).map(([f, t]) => `RewriteRule ^${f.replace(/^\//, '').replace(/\/$/, '')}/?$ ${t} [R=301,L]`).join('\n')}\n`);

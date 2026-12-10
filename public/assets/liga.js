@@ -42,4 +42,50 @@
     }));
     run();
   }
+  // planner privat
+  const plData = document.getElementById('plData');
+  if (plData) {
+    const root = document.querySelector('.pl'), data = JSON.parse(plData.textContent || '{}');
+    const detail = document.getElementById('plDetail');
+    const LUN = ['ianuarie','februarie','martie','aprilie','mai','iunie','iulie','august','septembrie','octombrie','noiembrie','decembrie'];
+    const fmt = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${LUN[m - 1]} ${y}`; };
+    const show = (iso) => {
+      const x = data[iso];
+      document.querySelectorAll('.pl-day.sel').forEach((b) => b.classList.remove('sel'));
+      const day = document.querySelector(`.pl-day[data-d="${iso}"]`); if (day) day.classList.add('sel');
+      detail.textContent = '';
+      const h = document.createElement('h4'); h.textContent = fmt(iso); detail.appendChild(h);
+      if (!x) { const p = document.createElement('p'); p.textContent = 'Nimic programat.'; detail.appendChild(p); return; }
+      const ul = document.createElement('ul');
+      x.e.forEach((e) => { const li = document.createElement('li'); li.className = e.c; const b = document.createElement('b'); b.textContent = e.n; li.appendChild(b); li.appendChild(document.createTextNode(` · ${e.r} · ${e.p} · ${e.f}`)); if (e.u) { const a = document.createElement('a'); a.href = e.u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ' ↗'; li.appendChild(a); } ul.appendChild(li); });
+      x.l.forEach((n) => { const li = document.createElement('li'); li.className = 'ly'; li.textContent = n; ul.appendChild(li); });
+      detail.appendChild(ul);
+    };
+    root.addEventListener('click', (ev) => {
+      const t = ev.target.closest('[data-d]'); if (!t || t.closest('#plDetail')) return;
+      show(t.dataset.d);
+      if (!t.classList.contains('pl-day')) detail.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+    // straturi
+    const layers = ['vacante', 'examene', 'sarbatori'];
+    const sync = () => layers.forEach((k) => { const on = root.querySelector(`.pl-ly-f [data-layer="${k}"]`).classList.contains('on'); root.classList.toggle('pl-hide-' + k, !on); root.classList.toggle('pl-on-' + k, on); });
+    root.querySelectorAll('.pl-ly-f button').forEach((b) => b.addEventListener('click', () => { b.classList.toggle('on'); b.setAttribute('aria-pressed', b.classList.contains('on')); sync(); }));
+    sync();
+    // format
+    root.querySelector('.pl-f').addEventListener('click', (ev) => {
+      const b = ev.target.closest('button'); if (!b) return;
+      root.querySelectorAll('.pl-f button').forEach((x) => x.classList.toggle('on', x === b));
+      const v = b.dataset.v;
+      root.querySelectorAll('.pl-ev[data-f], .pl-day').forEach((el) => el.classList.toggle('is-dim', !!v && !(el.dataset.f || '').split(' ').includes(v)));
+      root.querySelectorAll('.pl-plan li.pl-ev').forEach((el) => el.classList.toggle('is-dim', !!v && !el.classList.contains(v)));
+    });
+    // următoarea etapă
+    const nx = document.getElementById('plNext');
+    try {
+      const today = new Date(); today.setHours(0, 0, 0, 0);
+      const list = JSON.parse(nx.dataset.club || '[]').map((c) => ({ ...c, t: new Date(c.d + 'T00:00:00') })).filter((c) => c.t >= today);
+      if (list.length) { const c = list[0], n = Math.round((c.t - today) / 864e5); nx.querySelector('b').textContent = `${c.n.replace(/^.*– /, '')} · ${fmt(c.d)} · ${n === 0 ? 'azi' : 'peste ' + n + (n === 1 ? ' zi' : ' zile')}`; }
+      else nx.querySelector('b').textContent = 'Sezon încheiat';
+    } catch (e) {}
+  }
 })();
