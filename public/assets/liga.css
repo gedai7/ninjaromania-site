@@ -161,7 +161,8 @@ table.res td.drop span{text-decoration:line-through;opacity:.45}
 .pl-ly.ly-vacante{background:repeating-linear-gradient(45deg,#cbbda6 0 4px,#ddd0bb 4px 8px)}
 .pl-ly.ly-examene{background:#B9CDE0}
 .pl-ly.ly-sarbatori{background:#C8102E;top:6px;height:14px}
-.pl-hide-vacante [data-layer=vacante].pl-row,.pl-hide-examene [data-layer=examene].pl-row,.pl-hide-sarbatori [data-layer=sarbatori].pl-row{display:none}
+.pl-hide-vacante .pl-ly.ly-vacante,.pl-hide-examene .pl-ly.ly-examene,.pl-hide-sarbatori .pl-ly.ly-sarbatori{display:none}
+.pl-ly.ly-vacante{z-index:1}.pl-ly.ly-examene{z-index:2}.pl-ly.ly-sarbatori{z-index:3}
 .pl-ev.is-dim,.pl-plan .is-dim{opacity:.15}
 .pl-legend{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:10px 0 0;font-size:.82em;color:var(--mut);font-weight:400}
 .pl-dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid;margin-right:-8px}

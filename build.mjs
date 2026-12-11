@@ -299,7 +299,7 @@ ${Object.keys(byMonth).map(Number).sort((a, b) => a - b).map((m) => `<section cl
     const timeline = `<div class="pl-tl-scroll"><div class="pl-tl">
 <div class="pl-row pl-head"><b></b><div class="pl-track">${monthTicks}</div></div>
 ${ROWS.map(([label, f]) => { const l = all.filter(f); return l.length ? `<div class="pl-row"><b>${label}</b><div class="pl-track">${l.map(bar).join('')}</div></div>` : ''; }).join('')}
-${Object.entries(PL.layers).map(([k, ly]) => `<div class="pl-row pl-layer" data-layer="${k}"><b>${esc(ly.label)}</b><div class="pl-track">${ly.items.map((x) => layerBar(k, x)).join('')}</div></div>`).join('')}
+<div class="pl-row pl-layer"><b>Vacanțe, examene, sărbători</b><div class="pl-track">${['vacante', 'examene', 'sarbatori'].filter((k) => PL.layers[k]).map((k) => PL.layers[k].items.map((x) => layerBar(k, x)).join('')).join('')}</div></div>
 </div></div>`;
     // zile: evenimente + straturi
     const dayEv = {}, dayLy = {};
