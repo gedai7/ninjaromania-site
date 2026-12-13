@@ -102,6 +102,13 @@
     "div": "",
     "sex": "M",
     "place": null
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "div": "40+ female",
+    "sex": "F",
+    "place": 22,
+    "n": 49
    }
   ],
   "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
@@ -506,7 +513,7 @@
    },
    {
     "athlete": "budurusi-nadia",
-    "div": "",
+    "div": "40+ female – locul 1 din 1 în sala Ninja Sport (loc mondial necunoscut)",
     "sex": "F",
     "place": null
    },
@@ -1485,9 +1492,9 @@
   "results": [
    {
     "athlete": "budurusi-nadia",
-    "div": "",
+    "div": "40+ female – clasament mondial (19 p, 05:17.38; locul 1 în sala Ninja Sport); calificată la UNAA Finals",
     "sex": "F",
-    "place": null
+    "place": 10
    },
    {
     "athlete": "cismas-andrei-cristian",
