@@ -1492,79 +1492,91 @@
   "results": [
    {
     "athlete": "budurusi-nadia",
-    "div": "40+ female – clasament mondial (19 p, 05:17.38; locul 1 în sala Ninja Sport); calificată la UNAA Finals",
+    "div": "40+ female – clasament mondial (19 p, 05:17.38), calificat la UNAA Finals",
     "sex": "F",
-    "place": 10
+    "place": 10,
+    "n": 31
    },
    {
     "athlete": "cismas-andrei-cristian",
-    "div": "",
+    "div": "11U male – clasament mondial (16 p, 06:31.23), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 135,
+    "n": 172
    },
    {
     "athlete": "lucas-dragnea",
-    "div": "",
+    "div": "11U male – clasament mondial (19 p, 04:43.18), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 86,
+    "n": 172
    },
    {
     "athlete": "duica-ana",
-    "div": "",
+    "div": "15U female – clasament mondial (20 p, 04:22.27), calificat la UNAA Finals",
     "sex": "F",
-    "place": null
+    "place": 23,
+    "n": 39
    },
    {
     "athlete": "dumitru-alexandra",
-    "div": "",
+    "div": "amateur female – clasament mondial (19 p, 04:57.68), calificat la UNAA Finals",
     "sex": "F",
-    "place": null
+    "place": 18,
+    "n": 34
    },
    {
     "athlete": "dumitru-luca",
-    "div": "",
+    "div": "amateur male – clasament mondial (20 p, 03:34.72), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 14,
+    "n": 65
    },
    {
     "athlete": "macari-constantin",
-    "div": "",
+    "div": "intermediate male – clasament mondial (18 p, 03:48.39), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 29,
+    "n": 32
    },
    {
     "athlete": "matache-cristinel-nicusor",
-    "div": "",
+    "div": "40+ male – clasament mondial (20 p, 02:48.50), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 8,
+    "n": 43
    },
    {
     "athlete": "matache-sofia-maria",
-    "div": "",
+    "div": "9U female – clasament mondial (19 p, 06:30.77), calificat la UNAA Finals",
     "sex": "F",
-    "place": null
+    "place": 28,
+    "n": 79
    },
    {
     "athlete": "tudor-radu-alexandru",
-    "div": "",
+    "div": "amateur male – clasament mondial (19 p, 03:14.54), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 30,
+    "n": 65
    },
    {
     "athlete": "tudor-stefan-dacian",
-    "div": "",
+    "div": "amateur male – clasament mondial (19 p, 03:24.58), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 31,
+    "n": 65
    },
    {
     "athlete": "mihai-v",
-    "div": "",
+    "div": "14+ open – clasament mondial (18 p, 04:14.56), calificat la UNAA Finals",
     "sex": "M",
-    "place": null
+    "place": 2,
+    "n": 2
    }
   ],
-  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
-  "url": "https://www.ultimateninja.net/wnag"
+  "source": "Ninja Master – WNAG Season 11 standings (league_standings/302), toate categoriile",
+  "url": "https://ninjamastersoftware.com/app/league_standings/302"
  },
  {
   "id": "2026-plock-jungle",
