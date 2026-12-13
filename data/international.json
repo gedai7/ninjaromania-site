@@ -489,74 +489,120 @@
   "results": [
    {
     "athlete": "tudor-radu-alexandru",
-    "div": "mondial",
     "sex": "M",
-    "place": 3
+    "div": "14+ open – clasament mondial (19 p, 04:04.28), calificat la UNAA Finals",
+    "place": 3,
+    "n": 6
    },
    {
     "athlete": "tudor-stefan-dacian",
-    "div": "mondial",
     "sex": "M",
-    "place": 5
+    "div": "14+ open – clasament mondial (15 p, 03:52.75), calificat la UNAA Finals",
+    "place": 5,
+    "n": 6
    },
    {
     "athlete": "dumitru-alexandra",
-    "div": "",
     "sex": "F",
-    "place": 10
-   },
-   {
-    "athlete": "macari-constantin",
-    "div": "Intermediate",
-    "sex": "M",
-    "place": 20
-   },
-   {
-    "athlete": "budurusi-nadia",
-    "div": "40+ female – locul 1 din 1 în sala Ninja Sport (loc mondial necunoscut)",
-    "sex": "F",
-    "place": null
-   },
-   {
-    "athlete": "dovleacu-florin",
-    "div": "",
-    "sex": "M",
-    "place": null
-   },
-   {
-    "athlete": "duica-ana",
-    "div": "",
-    "sex": "F",
-    "place": null
-   },
-   {
-    "athlete": "limbovici-florin",
-    "div": "",
-    "sex": "M",
-    "place": null
-   },
-   {
-    "athlete": "manciu-alexandru",
-    "div": "",
-    "sex": "M",
-    "place": null
-   },
-   {
-    "athlete": "vasilescu-dragos-gabriel",
-    "div": "",
-    "sex": "M",
-    "place": null
+    "div": "amateur female – clasament mondial (19 p, 04:38.43), calificat la UNAA Finals",
+    "place": 10,
+    "n": 41
    },
    {
     "athlete": "ana-maria-vladescu",
-    "div": "",
     "sex": "F",
-    "place": null
+    "div": "amateur female – clasament mondial (19 p, 06:26.89), calificat la UNAA Finals",
+    "place": 16,
+    "n": 41
+   },
+   {
+    "athlete": "mihai-v",
+    "sex": "M",
+    "div": "amateur male – clasament mondial (20 p, 03:37.96), calificat la UNAA Finals",
+    "place": 23,
+    "n": 79
+   },
+   {
+    "athlete": "dovleacu-florin",
+    "sex": "M",
+    "div": "amateur male – clasament mondial (20 p, 04:30.21), calificat la UNAA Finals",
+    "place": 28,
+    "n": 79
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "sex": "M",
+    "div": "amateur male – clasament mondial (19 p, 04:07.58), calificat la UNAA Finals",
+    "place": 46,
+    "n": 79
+   },
+   {
+    "athlete": "georgescu-vlad",
+    "sex": "M",
+    "div": "amateur male – clasament mondial (18 p, 04:29.45), calificat la UNAA Finals",
+    "place": 53,
+    "n": 79
+   },
+   {
+    "athlete": "macari-constantin",
+    "sex": "M",
+    "div": "intermediate male – clasament mondial (20 p, 03:50.09), calificat la UNAA Finals",
+    "place": 20,
+    "n": 38
+   },
+   {
+    "athlete": "budurusi-nadia",
+    "sex": "F",
+    "div": "40+ female – clasament mondial (19 p, 05:26.04), calificat la UNAA Finals",
+    "place": 12,
+    "n": 26
+   },
+   {
+    "athlete": "matache-cristinel-nicusor",
+    "sex": "M",
+    "div": "40+ male – clasament mondial (20 p, 03:06.53), calificat la UNAA Finals",
+    "place": 8,
+    "n": 51
+   },
+   {
+    "athlete": "limbovici-florin",
+    "sex": "M",
+    "div": "40+ male – clasament mondial (20 p, 03:09.56), calificat la UNAA Finals",
+    "place": 9,
+    "n": 51
+   },
+   {
+    "athlete": "novozhilova-margarita",
+    "sex": "F",
+    "div": "15U female – clasament mondial (20 p, 03:08.29), calificat la UNAA Finals",
+    "place": 10,
+    "n": 42
+   },
+   {
+    "athlete": "dumitru-luca",
+    "sex": "M",
+    "div": "15U male – clasament mondial (19 p, 03:33.55), calificat la UNAA Finals",
+    "place": 76,
+    "n": 92
+   },
+   {
+    "athlete": "vasilescu-dragos-gabriel",
+    "sex": "M",
+    "div": "13U male – clasament mondial (20 p, 03:39.67)",
+    "place": 50,
+    "n": 128
+   },
+   {
+    "athlete": "duica-ana",
+    "sex": "F",
+    "div": "13U female – clasament mondial (18 p, 04:06.10), calificat la UNAA Finals",
+    "place": 69,
+    "n": 90
    }
   ],
-  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "source": "Ninja Master – WNAG Season 10 standings (league_standings/241), toate categoriile",
   "date_end": "2025-03-09",
-  "url": "https://www.ultimateninja.net/world-ninja-athlete-games"
+  "url": "https://ninjamastersoftware.com/app/league_standings/241"
  },
  {
   "id": "2025-tarquinia-etruscan-1",
