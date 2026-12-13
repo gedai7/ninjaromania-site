@@ -24,7 +24,7 @@ const frange = (ev) => { if (!ev.date_end || ev.date_approx) return fdate(ev.dat
 const fdate = (d, approx) => { const [y, m, z] = d.split('-').map(Number); return approx ? `${LUNI[m - 1]} ${y}` : `${z} ${LUNI[m - 1]} ${y}`; };
 const ftime = (s) => { if (s == null) return '–'; const m = Math.floor(s / 60), r = s - m * 60; return `${m}:${r.toFixed(2).padStart(5, '0')}`; };
 const DIVS = Object.fromEntries(seasonsCfg.divisions.map((d) => [d.id, d.label]));
-const divLabel = (div, sex) => (div === 'OPEN' ? 'Open' : `${DIVS[div] || div} ${sex === 'F' ? 'fete' : 'băieți'}`).replace(/(Adulți|Elite|Pro|Amatori|Master 40\+) fete/, '$1 – femei').replace(/(Adulți|Elite|Pro|Amatori|Master 40\+) băieți/, '$1 – bărbați');
+const divLabel = (div, sex) => (div === 'OPEN' ? 'Open' : `${DIVS[div] || div} ${sex === 'F' ? 'fete' : 'băieți'}`).replace(/(Adulți|Elite|Pro|Amatori|Master 40\+) fete/, '$1 – Feminin').replace(/(Adulți|Elite|Pro|Amatori|Master 40\+) băieți/, '$1 – Masculin');
 const DIV_ORDER = ['U7', 'U9', 'U11', 'U13', 'U15', 'KIDSOPEN', 'AMATEUR', 'ADULT', 'M40', 'PRO', 'ELITE', 'OPEN'];
 Object.assign(DIVS, { PRO: 'Pro', AMATEUR: 'Amatori', M40: 'Master 40+', KIDSOPEN: 'Traseu copii – open' });
 const divKey = (k) => { const [d, s] = k.split('|'); return DIV_ORDER.indexOf(d) * 2 + (s === 'M' ? 1 : 0); };
