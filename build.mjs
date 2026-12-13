@@ -390,7 +390,7 @@ page('/clasamente/', { title: 'Clasamente', active: '/clasamente/', body: `<h1 c
   const coef = (ev) => (/^mondial/i.test(ev.level || '') ? seasonsCfg.international_coef.mondial : /^european/i.test(ev.level || '') ? seasonsCfg.international_coef.european : ev.level ? seasonsCfg.international_coef.international : /mondial|world/i.test(ev.name) ? seasonsCfg.international_coef.mondial : /europe|european/i.test(ev.name) ? seasonsCfg.international_coef.european : seasonsCfg.international_coef.international);
   const t = {};
   for (const ev of intl.filter((e) => e.type === 'international')) for (const r of ev.results) {
-    if (r.place == null) continue;
+    if (r.place == null || ath[r.athlete]?.guest) continue;
     const x = (t[r.athlete] ||= { pts: 0, best: 999, n: 0, bestEv: null }); x.pts += leaguePts(r.place) * coef(ev); x.n++;
     if (r.place < x.best) { x.best = r.place; x.bestEv = ev; }
   }
@@ -442,7 +442,7 @@ const athTabs = (cur) => `<div class="tabs"><a href="/sportivi/"${cur === 'all' 
 { // lotul internațional – sportivii care au concurat la competiții internaționale de ninja
   const lot = athList.map((a) => {
     const nin = a.results.filter((r) => r.comp.type === 'international'), ocr = a.results.filter((r) => r.comp.type === 'international-ocr');
-    if (!nin.length) return null;
+    if (!nin.length || a.guest) return null;
     const placed = nin.filter((r) => r.place);
     const best = placed.sort((x, y) => x.place - y.place)[0];
     return { a, nin, ocr, pod: placed.filter((r) => r.place <= 3).length, best, last: [...nin].sort((x, y) => y.comp.date.localeCompare(x.comp.date))[0] };
