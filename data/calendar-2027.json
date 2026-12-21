@@ -411,6 +411,18 @@
       "country": "RO",
       "format": "ninja",
       "note": "Etapă a Ligii Române de Ninja Sport. Dată propusă, în curs de confirmare."
+    },
+    {
+      "id": "etruscan-race-mai",
+      "name": "Etruscan Race – 100 m, 400 m, 3 km",
+      "date": "2027-05-08",
+      "date_end": "2027-05-09",
+      "city": "Tarquinia",
+      "country": "IT",
+      "format": "ocr",
+      "tentative_place": true,
+      "note": "Două zile de OCR pe trei distanțe: 100 m, 400 m și 3 km. Organizator: ASD Etruscan Castle. Detaliile se anunță.",
+      "url": "https://www.instagram.com/etruscanrace/"
     }
   ],
   "tba": [
