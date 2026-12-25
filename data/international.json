@@ -1248,19 +1248,8 @@
     "athlete": "manciu-alexandru",
     "div": "21 km – grupă vârstă",
     "sex": "M",
-    "place": 7
-   },
-   {
-    "athlete": "ana-maria-vladescu",
-    "div": "21 km – grupă vârstă",
-    "sex": "F",
-    "place": 11
-   },
-   {
-    "athlete": "ana-maria-vladescu",
-    "div": "5K – grupă vârstă",
-    "sex": "F",
-    "place": 9
+    "place": 3,
+    "n": 57
    },
    {
     "athlete": "tudor-radu-alexandru",
@@ -1278,7 +1267,8 @@
     "athlete": "manciu-alexandru",
     "div": "5K – grupă vârstă",
     "sex": "M",
-    "place": 26
+    "place": 13,
+    "n": 111
    },
    {
     "athlete": "madalin-colezea",
@@ -1305,9 +1295,63 @@
     "place": null
    }
   ],
-  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "source": "Rezultate oficiale Spartan (spartan.com/past-results/8768, my.raceresult.com/365882); centralizator participări, Google Keep",
   "date_end": "2025-10-12",
   "url": "https://race.spartan.com/en/race/detail/8768"
+ },
+ {
+  "id": "2026-hvar-spartan",
+  "date": "2026-10-09",
+  "date_end": "2026-10-11",
+  "name": "Spartan 100 m & Sprint World Championship 2026",
+  "label": "Spartan 100 m & Sprint World Championship (Hvar, Croația, octombrie 2026)",
+  "location": "Hvar (HR)",
+  "type": "ocr",
+  "level": "Mondial",
+  "url": "https://my.raceresult.com/417637/",
+  "source": "Rezultate oficiale Spartan (my.raceresult.com/417637)",
+  "results": [
+   {
+    "athlete": "manciu-alexandru",
+    "div": "21 km – grupă vârstă",
+    "sex": "M",
+    "place": 6,
+    "n": 48
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "21 km – grupă vârstă",
+    "sex": "F",
+    "place": 15,
+    "n": 23
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "5K – grupă vârstă",
+    "sex": "M",
+    "place": 22,
+    "n": 100
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "5K – grupă vârstă",
+    "sex": "F",
+    "place": 24,
+    "n": 36
+   },
+   {
+    "athlete": "manciu-alexandru",
+    "div": "10 km",
+    "sex": "M",
+    "place": null
+   },
+   {
+    "athlete": "ana-maria-vladescu",
+    "div": "10 km",
+    "sex": "F",
+    "place": null
+   }
+  ]
  },
  {
   "id": "2025-sovata-spartan",

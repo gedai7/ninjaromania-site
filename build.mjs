@@ -546,5 +546,5 @@ for (const [f, txt] of Object.entries(icsFiles)) { fs.mkdirSync(path.dirname(pat
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.keys(pages).filter((p) => p !== '/404/' && !site.redirects[p] && !HIDDEN.has(p)).map((p) => `<url><loc>${site.url}${p}</loc></url>`).join('')}</urlset>\n`);
 fs.writeFileSync(path.join(OUT, 'robots.txt'), BASE ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 // .htaccess pentru hosting Apache (ninjaromania.ro): redirecționări 301 de la adresele vechi WordPress
-fs.writeFileSync(path.join(OUT, '.htaccess'), `ErrorDocument 404 /404.html\nRewriteEngine On\n${Object.entries(site.redirects).map(([f, t]) => `RewriteRule ^${f.replace(/^\//, '').replace(/\/$/, '')}/?$ ${t} [R=301,L]`).join('\n')}\n`);
+fs.writeFileSync(path.join(OUT, '.htaccess'), `DirectoryIndex index.html index.php\nErrorDocument 404 /404.html\nRewriteEngine On\n${Object.entries(site.redirects).map(([f, t]) => `RewriteRule ^${f.replace(/^\//, '').replace(/\/$/, '')}/?$ ${t} [R=301,L]`).join('\n')}\n`);
 console.log(`OK: ${Object.keys(pages).length} pagini în ${OUT}/ (BASE="${BASE}")`);
