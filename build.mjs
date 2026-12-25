@@ -531,6 +531,58 @@ ${news.length ? `<section><h2 class="page-title">Știri</h2><div class="news-gri
   });
 }
 
+/* ---------- dashboard privat (/dashboard/): protejat cu parolă de folder din cPanel; nu apare în meniu, sitemap sau Google ---------- */
+{
+  const DP = '/dashboard/';
+  HIDDEN.add(DP);
+  const allAth = Object.values(ath);
+  const ocr = intl.filter((e) => e.type === 'international-ocr');
+  const nin = intl.filter((e) => e.type === 'international');
+  const nRes = allAth.reduce((s, a) => s + a.results.length, 0);
+  const clubsN = new Set(allAth.map((a) => a.club).filter(Boolean)).size;
+  const calN = calendar ? calendar.events.length : 0;
+  const sec = (p) => (p === '/' ? 'Acasă' : p.split('/')[1]);
+  const pageList = Object.keys(pages).filter((p) => p !== '/404/' && !site.redirects[p]).concat(DP).sort();
+  const groups = {};
+  for (const p of pageList) (groups[sec(p)] ||= []).push(p);
+  const tbl = (head, rows) => rows.length ? `<div class="tw"><table class="res"><thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="empty">Nimic de semnalat.</p>';
+  const pl = (p) => `<a href="${L(p)}">${esc(p)}</a>`;
+  // verificări de date
+  const noClub = allAth.filter((a) => a.results.length && !a.club).sort((a, b) => a.name.localeCompare(b.name));
+  const noRes = allAth.filter((a) => !a.results.length).sort((a, b) => a.name.localeCompare(b.name));
+  const guests = allAth.filter((a) => a.guest);
+  const evNoPlace = intl.map((e) => ({ e, miss: e.results.filter((r) => r.place == null && !r.status).length })).filter((x) => x.miss).sort((a, b) => b.e.date.localeCompare(a.e.date));
+  const approx = intl.filter((e) => e.date_approx);
+  const compsNoRes = comps.filter((c) => !c.hasResults).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const links = [
+    ['Repo GitHub', 'https://github.com/gedai7/ninjaromania-site'],
+    ['GitHub Actions (urcare FTP, previzualizare)', 'https://github.com/gedai7/ninjaromania-site/actions'],
+    ['Previzualizare GitHub Pages', 'https://gedai7.github.io/ninjaromania-site/'],
+    ['Centralizator (Google Sheets)', 'https://docs.google.com/spreadsheets/d/1xIv3g7RvYf_mBSIF-eGLj7ncAHX6UhLGOnvgVDPNf78/edit'],
+    ['2026 Romania Ninja & OCR qualification events', 'https://docs.google.com/spreadsheets/d/1bWe_cyp3xOJYHilssnYXSmDLeiqOD79uXu2N9--6zcY/edit'],
+    ['cPanel', 'https://ninjaromania.ro/cpanel'],
+    ['Site vechi (WordPress, arhivă)', '/vechi/'],
+  ];
+  const built = new Date().toLocaleString('ro-RO', { timeZone: 'Europe/Bucharest' });
+  page(DP, {
+    title: 'Dashboard', active: '', noindex: true,
+    body: `<h1 class="page-title">Dashboard</h1>
+<p class="rules">Pagină privată, protejată cu parolă din cPanel (Directory Privacy pe folderul <b>dashboard</b>). Nu apare în meniu, în sitemap sau în Google. Generată la ${esc(built)}.</p>
+<div class="kpis"><div><b>${pageList.length}</b>pagini</div><div><b>${athList.length}</b>sportivi cu rezultate</div><div><b>${clubsN}</b>cluburi</div><div><b>${comps.filter((c) => c.hasResults).length}</b>competiții naționale</div><div><b>${nin.length}</b>internaționale ninja</div><div><b>${ocr.length}</b>competiții OCR</div><div><b>${nRes}</b>rezultate</div><div><b>${news.length}</b>știri</div><div><b>${calN}</b>în calendar ${calendar ? calendar.year : ''}</div><div><b>${highlights.length}</b>podiumuri evidențiate</div><div><b>${seasons.length}</b>sezoane</div><div><b>${Object.keys(site.redirects).length}</b>redirecționări</div></div>
+<h2 class="sub">Legături utile</h2><ul>${links.map(([t, u]) => `<li><a href="${u}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${esc(t)}</a></li>`).join('')}</ul>
+<h2 class="sub">Pagini ascunse</h2>${tbl(['Pagina', 'Ce e'], [...HIDDEN].sort().map((p) => [pl(p), p === DP ? 'acest dashboard' : p.startsWith('/planner') ? 'planner privat' : 'ascunsă']))}
+<h2 class="sub">Toate paginile, pe secțiuni</h2>${Object.entries(groups).map(([g, ps]) => `<details><summary><b>${esc(g)}</b> (${ps.length})</summary><ul>${ps.map((p) => `<li>${pl(p)}${HIDDEN.has(p) ? ' <small>(ascunsă)</small>' : ''}</li>`).join('')}</ul></details>`).join('')}
+<h2 class="sub">Redirecționări de la adresele vechi (301, din .htaccess)</h2>${tbl(['De la', 'La'], Object.entries(site.redirects).map(([f, t]) => [esc(f), pl(t)]))}
+<h2 class="sub">De verificat în date</h2>
+<h3>Competiții internaționale cu rezultate fără loc (${evNoPlace.length})</h3>${tbl(['Data', 'Competiție', 'Tip', 'Fără loc / total'], evNoPlace.map(({ e, miss }) => [fdate(e.date, e.date_approx), pl(`/competitii/${e.id}/`) + ' ' + esc(e.name), e.type === 'international-ocr' ? 'OCR' : 'Ninja', `${miss} / ${e.results.length}`]))}
+<h3>Competiții cu dată aproximativă (${approx.length})</h3>${tbl(['Data', 'Competiție'], approx.map((e) => [fdate(e.date, true), pl(`/competitii/${e.id}/`) + ' ' + esc(e.name)]))}
+<h3>Competiții naționale fără rezultate (${compsNoRes.length})</h3>${tbl(['Data', 'Competiție'], compsNoRes.map((c) => [c.date ? fdate(c.date) : '–', esc(c.name || c.id)]))}
+<h3>Sportivi fără club (${noClub.length})</h3>${tbl(['Sportiv', 'Rezultate'], noClub.map((a) => [pl(`/sportivi/${a.id}/`) + ' ' + esc(a.name), a.results.length]))}
+<h3>Sportivi fără niciun rezultat (${noRes.length})</h3>${noRes.length ? `<p class="empty">${noRes.map((a) => esc(a.name)).join(', ')}</p>` : '<p class="empty">Nimic de semnalat.</p>'}
+<h3>Sportivi invitați (excluși din clasamente) (${guests.length})</h3>${tbl(['Sportiv', 'Club'], guests.map((a) => [pl(`/sportivi/${a.id}/`) + ' ' + esc(a.name), esc(a.club || '')]))}`,
+  });
+}
+
 /* ---------- redirecționări, 404, sitemap ---------- */
 // pe hostingul Apache adresele vechi se redirecționează din .htaccess (301), fără foldere în rădăcină; paginile-stub rămân doar pentru previzualizarea GitHub Pages
 if (BASE) for (const [from, to] of Object.entries(site.redirects)) pages[from] = `<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${L(to)}"><link rel="canonical" href="${site.url}${to}"><title>Redirecționare</title><a href="${L(to)}">${site.url}${to}</a>`;
