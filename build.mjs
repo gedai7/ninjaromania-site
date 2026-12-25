@@ -532,7 +532,8 @@ ${news.length ? `<section><h2 class="page-title">Știri</h2><div class="news-gri
 }
 
 /* ---------- redirecționări, 404, sitemap ---------- */
-for (const [from, to] of Object.entries(site.redirects)) pages[from] = `<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${L(to)}"><link rel="canonical" href="${site.url}${to}"><title>Redirecționare</title><a href="${L(to)}">${site.url}${to}</a>`;
+// pe hostingul Apache adresele vechi se redirecționează din .htaccess (301), fără foldere în rădăcină; paginile-stub rămân doar pentru previzualizarea GitHub Pages
+if (BASE) for (const [from, to] of Object.entries(site.redirects)) pages[from] = `<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${L(to)}"><link rel="canonical" href="${site.url}${to}"><title>Redirecționare</title><a href="${L(to)}">${site.url}${to}</a>`;
 page('/404/', { title: 'Pagina nu există', body: `<h1 class="page-title">Pagina nu există</h1><p>Pagina căutată nu există sau a fost mutată. Încearcă <a href="/competitii/">competițiile</a>, <a href="/clasamente/">clasamentele</a> sau <a href="/sportivi/">sportivii</a>.</p>` });
 
 fs.rmSync(OUT, { recursive: true, force: true });
