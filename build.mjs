@@ -36,7 +36,7 @@ const fixes = fs.existsSync('data/name-fixes.json') ? R('data/name-fixes.json') 
 const mergeTo = (id) => { let x = id, n = 0; while (fixes[x]?.merge && n++ < 10) x = fixes[x].merge; return x; };
 const displayName = (a) => {
   const f = fixes[a.id] || {};
-  const w = (f.name || a.name).replace(/\s+-\s+/g, '-').split(/\s+/).filter(Boolean);
+  const w = (f.name || a.name).replace(/\s*-\s*/g, '-').split(/\s+/).filter(Boolean);
   const fam = (f.fam ?? a.family ?? [0]).filter((i) => i < w.length);
   return [...fam.map((i) => w[i]), ...w.filter((_, i) => !fam.includes(i))].join(' ');
 };
