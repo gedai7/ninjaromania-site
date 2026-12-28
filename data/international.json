@@ -249,25 +249,29 @@
     "athlete": "manciu-alexandru",
     "div": "100 M",
     "sex": "M",
-    "place": null
+    "place": 76,
+    "n": 93
    },
    {
     "athlete": "tudor-radu-alexandru",
     "div": "100 M",
     "sex": "M",
-    "place": null
+    "place": 60,
+    "n": 93
    },
    {
     "athlete": "tudor-stefan-dacian",
     "div": "100 M",
     "sex": "M",
-    "place": null
+    "place": 65,
+    "n": 93
    },
    {
     "athlete": "ana-maria-vladescu",
     "div": "100 M",
     "sex": "F",
-    "place": null
+    "place": null,
+    "status": "fără timp"
    },
    {
     "athlete": "madalin-colezea",
@@ -312,7 +316,7 @@
     "place": null
    }
   ],
-  "source": "Centralizator participări (Google Sheets): foaia George, Google Keep",
+  "source": "Rezultate oficiale 100 m: my.raceresult.com/312844; centralizator participări (foaia George), Google Keep",
   "date_end": "2024-10-13",
   "url": "https://race.spartan.com/en/races/hvar"
  },
@@ -1200,25 +1204,25 @@
     "athlete": "ana-maria-vladescu",
     "div": "100 M",
     "sex": "F",
-    "place": 44
+    "place": null
    },
    {
     "athlete": "tudor-radu-alexandru",
     "div": "100 M",
     "sex": "M",
-    "place": 60
+    "place": null
    },
    {
     "athlete": "tudor-stefan-dacian",
     "div": "100 M",
     "sex": "M",
-    "place": 65
+    "place": null
    },
    {
     "athlete": "manciu-alexandru",
     "div": "100 M",
     "sex": "M",
-    "place": 76
+    "place": null
    },
    {
     "athlete": "madalin-colezea",
