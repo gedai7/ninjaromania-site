@@ -1201,52 +1201,46 @@
     "place": null
    },
    {
-    "athlete": "ana-maria-vladescu",
-    "div": "100 M",
-    "sex": "F",
-    "place": null
-   },
-   {
-    "athlete": "tudor-radu-alexandru",
-    "div": "100 M",
-    "sex": "M",
-    "place": null
-   },
-   {
     "athlete": "tudor-stefan-dacian",
-    "div": "100 M",
+    "div": "100 M – calificări",
     "sex": "M",
-    "place": null
-   },
-   {
-    "athlete": "manciu-alexandru",
-    "div": "100 M",
-    "sex": "M",
-    "place": null
+    "place": 67,
+    "n": 72
    },
    {
     "athlete": "madalin-colezea",
-    "div": "100 M",
+    "div": "100 M – calificări",
     "sex": "M",
-    "place": null
+    "place": 61,
+    "n": 72
    },
    {
     "athlete": "dumitru-alexandra",
-    "div": "100 M",
+    "div": "100 M – calificări",
     "sex": "F",
-    "place": null
+    "place": 36,
+    "n": 37
    },
    {
     "athlete": "spataru-andreea",
-    "div": "100 M",
+    "div": "100 M – calificări",
     "sex": "F",
-    "place": null
+    "place": 30,
+    "n": 37
+   },
+   {
+    "athlete": "spataru-andreea",
+    "div": "100 M – faza eliminatorie",
+    "sex": "F",
+    "place": null,
+    "status": "șaisprezecimi"
    },
    {
     "athlete": "elena-spataru",
-    "div": "100 M",
+    "div": "100 M – calificări",
     "sex": "F",
-    "place": null
+    "place": 35,
+    "n": 37
    },
    {
     "athlete": "manciu-alexandru",
@@ -1256,16 +1250,11 @@
     "n": 57
    },
    {
-    "athlete": "tudor-radu-alexandru",
-    "div": "5K – grupă vârstă",
-    "sex": "M",
-    "place": 11
-   },
-   {
     "athlete": "tudor-stefan-dacian",
     "div": "5K – grupă vârstă",
     "sex": "M",
-    "place": 13
+    "place": 26,
+    "n": 39
    },
    {
     "athlete": "manciu-alexandru",
@@ -1276,21 +1265,24 @@
    },
    {
     "athlete": "madalin-colezea",
-    "div": "5K",
+    "div": "5K – grupă vârstă",
     "sex": "M",
-    "place": null
+    "place": 28,
+    "n": 85
    },
    {
     "athlete": "dumitru-alexandra",
-    "div": "5K",
+    "div": "5K – grupă vârstă",
     "sex": "F",
-    "place": null
+    "place": 33,
+    "n": 39
    },
    {
     "athlete": "spataru-andreea",
-    "div": "5K",
+    "div": "5K – grupă vârstă",
     "sex": "F",
-    "place": null
+    "place": 7,
+    "n": 14
    },
    {
     "athlete": "elena-spataru",
@@ -1300,7 +1292,7 @@
     "n": 14
    }
   ],
-  "source": "Rezultate oficiale Spartan (spartan.com/past-results/8768, my.raceresult.com/365882); centralizator participări, Google Keep",
+  "source": "Rezultate oficiale Spartan: 100 m my.raceresult.com/356982 (calificări Q1–Q2, faza eliminatorie); Beast/Sprint/Super spartan.com/past-results/8768, my.raceresult.com/365882",
   "date_end": "2025-10-12",
   "url": "https://race.spartan.com/en/race/detail/8768"
  },
