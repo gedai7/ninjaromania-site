@@ -222,8 +222,8 @@ const calendar = calFiles.length ? R('data/' + calFiles.at(-1)) : null;
 const icsFiles = {};
 if (calendar) {
   const CY = calendar.year;
-  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic', AE: 'Emiratele Arabe Unite', CN: 'China', TR: 'Turcia' };
-  const OTHER = new Set(['AE', 'CN']);
+  const TARI = { RO: 'România', PL: 'Polonia', FR: 'Franța', DE: 'Germania', IT: 'Italia', CH: 'Elveția', AT: 'Austria', ES: 'Spania', SE: 'Suedia', UK: 'Marea Britanie', EE: 'Estonia', AD: 'Andorra', HR: 'Croația', GR: 'Grecia', US: 'SUA', MX: 'Mexic', AE: 'Emiratele Arabe Unite', CN: 'China', TR: 'Turcia', EG: 'Egipt' };
+  const OTHER = new Set(['AE', 'CN', 'TR', 'EG']);
   const AMERICA = new Set(['US', 'MX', 'CA']);
   const FMT = { ninja: 'Ninja', ocr: 'OCR', spartan: 'Spartan', pentatlon: 'Pentatlon modern' };
   const LS = ['ian', 'feb', 'mar', 'apr', 'mai', 'iun', 'iul', 'aug', 'sep', 'oct', 'noi', 'dec'];
@@ -263,7 +263,7 @@ ${e.note ? `<p class="cal-note">${esc(e.note)}</p>` : ''}
 <p class="lead-in" style="margin-top:0">Competițiile de Ninja, OCR și Spartan din ${CY}, în România, Europa, America și Asia. Datele sunt cele anunțate de organizatori până la ${fdate(calendar.updated)} – verifică-le pe site-ul fiecărui organizator înainte să te înscrii.</p>
 <p class="cta-row"><a class="btn" href="/calendar/ninja-ocr-${CY}.ics" download>Adaugă tot calendarul în telefon (.ics)</a></p>
 <div class="cal-filters" data-group="f"><span>Format</span><button class="on" data-v="">Toate</button><button data-v="f-ninja">Ninja</button><button data-v="f-ocr">OCR</button><button data-v="f-spartan">Spartan</button><button data-v="f-pentatlon">Pentatlon</button><button data-v="f-champ">Campionate</button></div>
-<div class="cal-filters" data-group="r"><span>Unde</span><button class="on" data-v="">Toate</button><button data-v="r-ro">România</button><button data-v="r-europa">Europa</button><button data-v="r-america">America</button><button data-v="r-alte">Asia</button></div>
+<div class="cal-filters" data-group="r"><span>Unde</span><button class="on" data-v="">Toate</button><button data-v="r-ro">România</button><button data-v="r-europa">Europa</button><button data-v="r-america">America</button><button data-v="r-alte">Asia și Africa</button></div>
 <div class="cal-filters" data-group="c"><span>Țara</span><button class="on" data-v="">Toate</button>${countries.map((c) => `<button data-v="c-${c}">${esc(TARI[c] || c)}</button>`).join('')}</div>
 <p class="cal-count" id="calN"></p>
 ${Object.keys(byMonth).map(Number).sort((a, b) => a - b).map((m) => `<section class="cal-month"><h2 class="sub">${LUNI[m - 1]} ${CY}</h2><div class="cal-list">${byMonth[m].map((e) => card(e).replace('class="cal-card', `data-c="c-${e.country}" class="cal-card`)).join('')}</div></section>`).join('')}

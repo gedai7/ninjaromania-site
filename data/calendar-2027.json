@@ -423,6 +423,30 @@
       "tentative_place": true,
       "note": "Două zile de OCR pe trei distanțe: 100 m, 400 m și 3 km. Organizator: ASD Etruscan Castle. Detaliile se anunță.",
       "url": "https://www.instagram.com/etruscanrace/"
+    },
+    {
+      "id": "uipm-olr-wc-cairo",
+      "name": "UIPM Obstacle Laser Run World Championships",
+      "date": "2027-03-14",
+      "date_end": "2027-03-16",
+      "city": "Cairo",
+      "country": "EG",
+      "format": "pentatlon",
+      "champ": true,
+      "note": "Prima ediție pilot: obstacole + laser run (tir și alergare), pe formatul pentatlonului, cu probe separate. UIPM testează și o cursă continuă cu obstacole, tir și alergare.",
+      "url": "https://www.uipmworld.org/"
+    },
+    {
+      "id": "uipm-obstacle-wc-beijing",
+      "name": "UIPM Obstacle World Championships",
+      "date": "2027-08-02",
+      "date_end": "2027-08-08",
+      "city": "Beijing",
+      "country": "CN",
+      "format": "ocr",
+      "champ": true,
+      "note": "Campionatul Mondial UIPM de obstacole (OCR), a treia ediție la Beijing.",
+      "url": "https://www.uipmworld.org/sport/uipm-obstacle-sports"
     }
   ],
   "tba": [
@@ -445,12 +469,6 @@
       "format": "ninja",
       "champ": true,
       "url": "https://laninjas.com/wnl/"
-    },
-    {
-      "name": "Campionatul Mondial UIPM Obstacle (OCR + Ninja)",
-      "when": "Beijing, China, dată neanunțată",
-      "format": "ocr",
-      "champ": true
     },
     {
       "name": "Ninja Challenge Livorno – finala Campionatului Italian",
